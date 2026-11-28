@@ -3,37 +3,38 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 1건, 실패 0건, 15초",
+  "summary": "신규 3건, 실패 0건, 14초",
   "counts": {
-    "new": 1,
+    "new": 3,
     "failed": 0,
-    "total": 6863
+    "total": 6866
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 1건, 실패 0건, 15초",
-    "[신규] 안광률 경기도의회 민주당 대표의원, 예산결산특별위원회 격려 방문 — 중앙뉴스타임스",
-    "[정리] 오래된 기록 142건 삭제"
+    "신규 3건, 실패 0건, 14초",
+    "[신규] [인터뷰] '머니볼' 꺼낸 이기인 \"양당이 못한 틈 비집고 들어가야\" — 더팩트",
+    "[신규] [여론조사] 이재명 지지율 33.4%...2028 총선 국힘 50.1% 민주당 28.8% — 펜앤마이크",
+    "[신규] 평택시의회, 4조 예산 코앞에 예결위원장 교체…이향숙 3중 사퇴 — OBC 뉴스"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 46157588090,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46157588090",
-  "request_id": "cron-202611281500",
+  "run_id": 46173515294,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46173515294",
+  "request_id": "cron-202611281800",
   "trigger": "schedule",
-  "started_at": "2026-11-29T00:01:29+09:00",
-  "duration_sec": 15,
+  "started_at": "2026-11-29T03:01:28+09:00",
+  "duration_sec": 14,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 33건"
+      "summary": "검색어 5개에서 32건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 1건 (신규 1건) · 중앙뉴스타임스 1건"
+      "summary": "오늘 4건 (신규 3건) · OBC 뉴스 1건, 더팩트 1건, 중앙뉴스타임스 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-11-29T00:01:45+09:00"
+  "updated_at": "2026-11-29T03:01:43+09:00"
 }
