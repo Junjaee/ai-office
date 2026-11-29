@@ -3,36 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 1건, 실패 0건, 13초",
+  "summary": "신규 5건, 실패 0건, 14초",
   "counts": {
-    "new": 1,
+    "new": 5,
     "failed": 0,
-    "total": 6867
+    "total": 6872
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 1건, 실패 0건, 13초",
-    "[신규] 예결소위 미래기금 심사…여야 중복·예타 면제 지적 : 정치 — 재경일보"
+    "신규 5건, 실패 0건, 14초",
+    "[신규] 법안 발의 '10명의 벽'…군소정당 '입법 도우미'는 누구? — 더팩트",
+    "[신규] 월드인플루언서협회 임태순 회장, ‘글로벌 문화예술리더대상’ 영예 — 외교저널",
+    "[신규] 與곽상언 \"사유도 뭔지 잘 모르는 대법원장 탄핵, 하면 안 돼\" — 조선일보",
+    "[신규] 사흘앞 시한에도 미래기금 평행선…與, 예산안 단독 처리 나서나 — 연합뉴스"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 46189354261,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46189354261",
-  "request_id": "cron-202611282100",
+  "run_id": 46204312470,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46204312470",
+  "request_id": "cron-202611290000",
   "trigger": "schedule",
-  "started_at": "2026-11-29T06:01:26+09:00",
-  "duration_sec": 13,
+  "started_at": "2026-11-29T09:01:31+09:00",
+  "duration_sec": 14,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 32건"
+      "summary": "검색어 5개에서 30건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 5건 (신규 1건) · OBC 뉴스 1건, 더팩트 1건, 재경일보 1건"
+      "summary": "오늘 10건 (신규 5건) · 더팩트 2건, OBC 뉴스 1건, 뉴시스 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-11-29T06:01:40+09:00"
+  "updated_at": "2026-11-29T09:01:46+09:00"
 }
