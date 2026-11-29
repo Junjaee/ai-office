@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 13건, 실패 0건, 14초",
+  "summary": "신규 16건, 실패 0건, 10초",
   "counts": {
-    "new": 13,
+    "new": 16,
     "failed": 0,
-    "total": 6892
+    "total": 6908
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 13건, 실패 0건, 14초",
-    "[신규] 이재명 대통령, 강릉시 연곡면 지하수저류댐 공사 현장 방문 — 시민행정신문",
-    "[신규] 국기원 태권도시범단, 프랑스 파리서 태권도 진수 선보여 — 시민행정신문",
-    "[신규] 이재명 대통령, 강릉 주문진건어물시장 방문 — 시민행정신문",
-    "[신규] 이재명 대통령, 강릉 천연물 바이오 연구소 방문 및 직원 격려 — 시민행정신문"
+    "신규 16건, 실패 0건, 10초",
+    "[신규] 인천 야 3당, 재외동포청 세종 이전 저지 공동 대응 — 기호일보",
+    "[신규] 조국혁신당 \"진보 5당 조희대 탄핵소추안 내달 3일 의결하자\" 제안 — 머니투데이",
+    "[신규] 국힘 예결소위 \"미래대응기금 20.8조, 깜깜이·백지 예산\" — 연합뉴스",
+    "[신규] 국힘 예결위 \"미래기금 신규 사업 20.8조 깜깜이·백지 예산\" — 매일일보"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 46231573005,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46231573005",
-  "request_id": "cron-202611290600",
+  "run_id": 46245289043,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46245289043",
+  "request_id": "cron-202611290900",
   "trigger": "schedule",
-  "started_at": "2026-11-29T15:01:20+09:00",
-  "duration_sec": 14,
+  "started_at": "2026-11-29T18:01:23+09:00",
+  "duration_sec": 10,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 33건"
+      "summary": "검색어 5개에서 41건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 30건 (신규 13건) · 시민행정신문 6건, 한국사회복지저널 3건, 뉴시스 2건"
+      "summary": "오늘 46건 (신규 16건) · 시민행정신문 6건, 뉴시스 3건, 한국사회복지저널 3건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-11-29T15:01:35+09:00"
+  "updated_at": "2026-11-29T18:01:34+09:00"
 }
