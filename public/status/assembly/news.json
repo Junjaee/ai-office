@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 7건, 실패 0건, 18초",
+  "summary": "신규 13건, 실패 0건, 14초",
   "counts": {
-    "new": 7,
+    "new": 13,
     "failed": 0,
-    "total": 6879
+    "total": 6892
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 7건, 실패 0건, 18초",
-    "[신규] '20대 남성이 보수화되지 않았다'는 거짓말 — 현장언론 민플러스",
-    "[신규] 국민의힘 \"'무자격' 대통령에 '무자격' 내각\"…與 \"카더라식 망상\" — 데일리안",
-    "[신규] 차기 총선 ‘국민의힘 찍겠다’ 50.1%…민주당 28.8% ‘경고등’ — 더퍼블릭",
-    "[신규] 국민의힘 \"민주당의 대법원장 탄핵은 사법부 독립 훼손... 당론 즉각 철회해야\" — 한국사회복지저널"
+    "신규 13건, 실패 0건, 14초",
+    "[신규] 이재명 대통령, 강릉시 연곡면 지하수저류댐 공사 현장 방문 — 시민행정신문",
+    "[신규] 국기원 태권도시범단, 프랑스 파리서 태권도 진수 선보여 — 시민행정신문",
+    "[신규] 이재명 대통령, 강릉 주문진건어물시장 방문 — 시민행정신문",
+    "[신규] 이재명 대통령, 강릉 천연물 바이오 연구소 방문 및 직원 격려 — 시민행정신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 46218392908,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46218392908",
-  "request_id": "cron-202611290300",
+  "run_id": 46231573005,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46231573005",
+  "request_id": "cron-202611290600",
   "trigger": "schedule",
-  "started_at": "2026-11-29T12:01:35+09:00",
-  "duration_sec": 18,
+  "started_at": "2026-11-29T15:01:20+09:00",
+  "duration_sec": 14,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 23건"
+      "summary": "검색어 5개에서 33건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 17건 (신규 7건) · 더팩트 2건, 한국사회복지저널 2건, OBC 뉴스 1건"
+      "summary": "오늘 30건 (신규 13건) · 시민행정신문 6건, 한국사회복지저널 3건, 뉴시스 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-11-29T12:01:54+09:00"
+  "updated_at": "2026-11-29T15:01:35+09:00"
 }
