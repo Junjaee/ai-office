@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": true,
+  "ok": false,
   "running": false,
-  "summary": "신규 4건, 실패 0건, 13초",
+  "summary": "신규 11건, 실패 1건, 22초",
   "counts": {
-    "new": 4,
-    "failed": 0,
-    "total": 6803
+    "new": 11,
+    "failed": 1,
+    "total": 6814
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 4건, 실패 0건, 13초",
-    "[신규] 李 \"전월세 대책 지시… 장기적 안정\" — 머니투데이",
-    "[신규] 여야 의원 30여 명, 1박 2일 방일… 오늘 도쿄서 한일·일한의원연맹 합동총회 개막 — 위키리크스한국",
-    "[신규] 예결위 기한 하루전까지 미래기금 대치 — 동아일보",
-    "[신규] 이틀 남은 예산안 처리 시한…여 \"법정시한 내 처리\" 야 \"미래대응기금 폐지\" — 뉴시스"
+    "신규 11건, 실패 1건, 22초",
+    "[신규] 이준석 “삼전닉스 흔들리는데 李대통령, 자국의 핵심산업을 저주” — 문화일보",
+    "[신규] 이준석 \"李대통령, 반도체 미래를 개인의 정치적 승부수로 삼지 말아야\" — 뉴스1",
+    "[신규] 이준석 \"반도체 미래, 정치적 승부수 삼지 말라\" — 데일리메이커",
+    "[신규] 개혁신당, ‘경기남부’ 가속…‘서울시장 후보’ 김정철도 합류 — 채널A"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 46309701806,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46309701806",
-  "request_id": "cron-202611292100",
+  "run_id": 46326369068,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46326369068",
+  "request_id": "cron-202611300000",
   "trigger": "schedule",
-  "started_at": "2026-11-30T06:01:19+09:00",
-  "duration_sec": 13,
+  "started_at": "2026-11-30T09:01:27+09:00",
+  "duration_sec": 22,
   "tasks": [
     {
       "id": "collect",
-      "status": "done",
-      "summary": "검색어 5개에서 71건"
+      "status": "error",
+      "summary": "검색어 5개에서 85건, 실패 1개"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 16건 (신규 4건) · 시민행정신문 4건, 머니투데이 2건, OBS경인TV 1건"
+      "summary": "오늘 27건 (신규 11건) · 시민행정신문 4건, 뉴스1 2건, 뉴시스 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-11-30T06:01:32+09:00"
+  "updated_at": "2026-11-30T09:01:49+09:00"
 }
