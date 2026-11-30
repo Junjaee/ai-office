@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": false,
+  "ok": true,
   "running": false,
-  "summary": "신규 65건, 실패 1건, 17초",
+  "summary": "신규 113건, 실패 0건, 9초",
   "counts": {
-    "new": 65,
-    "failed": 1,
-    "total": 6925
+    "new": 113,
+    "failed": 0,
+    "total": 7038
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 65건, 실패 1건, 17초",
-    "[신규] 김정철 전 최고위원 ‘남부벨트 개혁’ 합류…이준석 “이제 단일대오로” — 경인일보",
-    "[신규] 이준석, 이 대통령 반도체 정책 비판…“경기도 산업 기반 흔들면 경기도 포기” — 뉴스코리아",
-    "[신규] '경기남부 정당' 선언한 개혁신당 \"호남 반도체 클러스터 막겠다\" — OhmyNews",
-    "[신규] 산림청, 산불·산사태 정보, 내 손안에서 확인하세요. — 시민행정신문"
+    "신규 113건, 실패 0건, 9초",
+    "[신규] 이준석 전략 현실로?…‘경기남부 정당’ 선포한 개혁신당 — 중앙일보",
+    "[신규] 이준석 “대통령이 자국 핵심산업 저주하나”… 경기도 산업 기반 흔드는 ‘경기도 포기’ — 천지일보",
+    "[신규] 인사 나누는 배준영-이준석 — 뉴시스",
+    "[신규] '이준석의 동탄' 넘어 '개혁신당의 경기남부'로…총선 플랜 본격 가동 — 이데일리"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 46363387038,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46363387038",
-  "request_id": "cron-202611300600",
+  "run_id": 46386615150,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46386615150",
+  "request_id": "cron-202611300900",
   "trigger": "schedule",
-  "started_at": "2026-11-30T15:01:23+09:00",
-  "duration_sec": 17,
+  "started_at": "2026-11-30T18:01:23+09:00",
+  "duration_sec": 9,
   "tasks": [
     {
       "id": "collect",
-      "status": "error",
-      "summary": "검색어 5개에서 173건, 실패 1개"
+      "status": "done",
+      "summary": "검색어 5개에서 291건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 138건 (신규 65건) · 뉴시스 20건, 뉴스1 12건, 시민행정신문 12건"
+      "summary": "오늘 251건 (신규 113건) · 뉴시스 37건, 시민행정신문 21건, 뉴스1 12건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-11-30T15:01:40+09:00"
+  "updated_at": "2026-11-30T18:01:33+09:00"
 }
