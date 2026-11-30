@@ -1,41 +1,22 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": true,
+  "ok": false,
   "running": false,
-  "summary": "신규 113건, 실패 0건, 9초",
-  "counts": {
-    "new": 113,
-    "failed": 0,
-    "total": 7038
-  },
+  "summary": "뉴스 목록을 받아오지 못했어요",
+  "counts": {},
   "next_run": "3시간마다",
   "log": [
-    "신규 113건, 실패 0건, 9초",
-    "[신규] 이준석 전략 현실로?…‘경기남부 정당’ 선포한 개혁신당 — 중앙일보",
-    "[신규] 이준석 “대통령이 자국 핵심산업 저주하나”… 경기도 산업 기반 흔드는 ‘경기도 포기’ — 천지일보",
-    "[신규] 인사 나누는 배준영-이준석 — 뉴시스",
-    "[신규] '이준석의 동탄' 넘어 '개혁신당의 경기남부'로…총선 플랜 본격 가동 — 이데일리"
+    "뉴스 목록을 받아오지 못했어요",
+    "RuntimeError: [실패] 이준석: 뉴스 요청 실패: '이준석' 기사 목록을 받지 못했습니다 (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%9D%B4%EC%A4%80%EC%84%9D%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko)"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 46386615150,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46386615150",
-  "request_id": "cron-202611300900",
+  "run_id": 46414523081,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46414523081",
+  "request_id": "cron-202611301200",
   "trigger": "schedule",
-  "started_at": "2026-11-30T18:01:23+09:00",
-  "duration_sec": 9,
-  "tasks": [
-    {
-      "id": "collect",
-      "status": "done",
-      "summary": "검색어 5개에서 291건"
-    },
-    {
-      "id": "digest",
-      "status": "done",
-      "summary": "오늘 251건 (신규 113건) · 뉴시스 37건, 시민행정신문 21건, 뉴스1 12건"
-    }
-  ],
+  "started_at": "2026-11-30T21:01:29+09:00",
+  "duration_sec": 112,
   "id": "news",
-  "updated_at": "2026-11-30T18:01:33+09:00"
+  "updated_at": "2026-11-30T21:03:23+09:00"
 }
