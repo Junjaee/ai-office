@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 104건, 실패 0건, 14초",
+  "summary": "신규 14건, 실패 0건, 13초",
   "counts": {
-    "new": 104,
+    "new": 14,
     "failed": 0,
-    "total": 7017
+    "total": 7031
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 104건, 실패 0건, 14초",
-    "[신규] 이준석 전략? 천하람 “순천서”…개혁신당 ‘경기남부정당’ 선포 — 중앙일보",
-    "[신규] 최민희 앞에 놓인 선례들…중징계는 끝이 아니다 — 시사오늘",
-    "[신규] 경기 남부에 승부수 띄운 개혁신당…2028년 총선 10석 목표 — 쿠키뉴스",
-    "[신규] “조희대 탄핵 막겠다” 단식 투쟁 시작한 이기인 “판결 마음에 안 든다고 대법원장 탄핵하는 나라 어디있나” — 채널A"
+    "신규 14건, 실패 0건, 13초",
+    "[신규] 재경위, 종부세 실거주 차등·전기차 세액공제 등 세법 개정안 의결 — 서울경제TV",
+    "[신규] 1주택 종부세 공제 ‘실거주·비거주 차등’… 與재경위, 정부 원안대로 통과 — 조선일보",
+    "[신규] 국회 재경위, 세제 개편안 의결…부동산·가업상속·전기차 세제 대폭 손질 — 데일리스포츠한국",
+    "[신규] 재경위, 안덕수 국세청장 후보자 인사청문보고서 채택…野 불참 — 아시아경제"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 46445355326,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46445355326",
-  "request_id": "cron-202611301500",
+  "run_id": 46479613183,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46479613183",
+  "request_id": "cron-202611301800",
   "trigger": "schedule",
-  "started_at": "2026-12-01T00:01:25+09:00",
-  "duration_sec": 14,
+  "started_at": "2026-12-01T03:01:29+09:00",
+  "duration_sec": 13,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 332건"
+      "summary": "검색어 5개에서 328건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 104건 (신규 104건) · 뉴스1 10건, 뉴시스 5건, 머니투데이 5건"
+      "summary": "오늘 118건 (신규 14건) · 뉴스1 10건, 서울경제 6건, 뉴시스 5건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-01T00:01:40+09:00"
+  "updated_at": "2026-12-01T03:01:42+09:00"
 }
