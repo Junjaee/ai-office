@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": false,
+  "ok": true,
   "running": false,
-  "summary": "신규 11건, 실패 1건, 22초",
+  "summary": "신규 46건, 실패 0건, 13초",
   "counts": {
-    "new": 11,
-    "failed": 1,
-    "total": 6814
+    "new": 46,
+    "failed": 0,
+    "total": 6860
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 11건, 실패 1건, 22초",
-    "[신규] 이준석 “삼전닉스 흔들리는데 李대통령, 자국의 핵심산업을 저주” — 문화일보",
-    "[신규] 이준석 \"李대통령, 반도체 미래를 개인의 정치적 승부수로 삼지 말아야\" — 뉴스1",
-    "[신규] 이준석 \"반도체 미래, 정치적 승부수 삼지 말라\" — 데일리메이커",
-    "[신규] 개혁신당, ‘경기남부’ 가속…‘서울시장 후보’ 김정철도 합류 — 채널A"
+    "신규 46건, 실패 0건, 13초",
+    "[신규] 이준석 \"삼전닉스 주가 흔들리는데…대통령이 자국 핵심산업 저주하나\" — 뉴시스",
+    "[신규] 이준석 \"李 대통령, 반도체 미래를 정치적 승부수로 삼지 마라\" — 민주신문",
+    "[신규] 개혁신당 \"확실한 경기남부정당 돼 호남반도체클러스터 막겠다\" — 연합뉴스",
+    "[신규] 문화체육관광부, 내년 어르신일자리 신청하시려면? — 시민행정신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 46326369068,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46326369068",
-  "request_id": "cron-202611300000",
+  "run_id": 46344359993,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46344359993",
+  "request_id": "cron-202611300300",
   "trigger": "schedule",
-  "started_at": "2026-11-30T09:01:27+09:00",
-  "duration_sec": 22,
+  "started_at": "2026-11-30T12:01:32+09:00",
+  "duration_sec": 13,
   "tasks": [
     {
       "id": "collect",
-      "status": "error",
-      "summary": "검색어 5개에서 85건, 실패 1개"
+      "status": "done",
+      "summary": "검색어 5개에서 128건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 27건 (신규 11건) · 시민행정신문 4건, 뉴스1 2건, 뉴시스 2건"
+      "summary": "오늘 73건 (신규 46건) · 시민행정신문 9건, 뉴시스 8건, 뉴스1 5건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-11-30T09:01:49+09:00"
+  "updated_at": "2026-11-30T12:01:46+09:00"
 }
