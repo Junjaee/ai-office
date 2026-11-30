@@ -3,24 +3,24 @@
   "dept": "review",
   "ok": true,
   "running": false,
-  "summary": "정리 1건, 보류 6건, 36초",
+  "summary": "정리 0건, 보류 7건, 34초",
   "counts": {
-    "moved": 1,
-    "skip": 6
+    "moved": 0,
+    "skip": 7
   },
   "next_run": "새 자료가 오면",
   "log": [
-    "정리 1건, 보류 6건, 36초",
-    "재경위 1건 정리, 2건 보류",
+    "정리 0건, 보류 7건, 34초",
+    "재경위 0건 정리, 3건 보류",
     "예결위 0건 정리, 4건 보류"
   ],
   "link": "https://drive.google.com/drive/folders/1E7pUQ5hFNCq2NnLkJxPW1hb8lTJLaheQ",
-  "run_id": 46350165494,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46350165494",
-  "request_id": "cron-202611300356",
+  "run_id": 46354575097,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46354575097",
+  "request_id": "cron-202611300438",
   "trigger": "schedule",
-  "started_at": "2026-11-30T12:57:34+09:00",
-  "duration_sec": 36,
+  "started_at": "2026-11-30T13:39:41+09:00",
+  "duration_sec": 34,
   "tasks": [
     {
       "id": "plan",
@@ -30,9 +30,9 @@
     {
       "id": "move",
       "status": "done",
-      "summary": "1개 정리, 6개 보류"
+      "summary": "0개 정리, 7개 보류"
     }
   ],
   "id": "sort",
-  "updated_at": "2026-11-30T12:58:10+09:00"
+  "updated_at": "2026-11-30T13:40:16+09:00"
 }
