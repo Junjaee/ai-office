@@ -1,22 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": false,
+  "ok": true,
   "running": false,
-  "summary": "뉴스 목록을 받아오지 못했어요",
-  "counts": {},
+  "summary": "신규 104건, 실패 0건, 14초",
+  "counts": {
+    "new": 104,
+    "failed": 0,
+    "total": 7017
+  },
   "next_run": "3시간마다",
   "log": [
-    "뉴스 목록을 받아오지 못했어요",
-    "RuntimeError: [실패] 이준석: 뉴스 요청 실패: '이준석' 기사 목록을 받지 못했습니다 (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%9D%B4%EC%A4%80%EC%84%9D%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko)"
+    "신규 104건, 실패 0건, 14초",
+    "[신규] 이준석 전략? 천하람 “순천서”…개혁신당 ‘경기남부정당’ 선포 — 중앙일보",
+    "[신규] 최민희 앞에 놓인 선례들…중징계는 끝이 아니다 — 시사오늘",
+    "[신규] 경기 남부에 승부수 띄운 개혁신당…2028년 총선 10석 목표 — 쿠키뉴스",
+    "[신규] “조희대 탄핵 막겠다” 단식 투쟁 시작한 이기인 “판결 마음에 안 든다고 대법원장 탄핵하는 나라 어디있나” — 채널A"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 46414523081,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46414523081",
-  "request_id": "cron-202611301200",
+  "run_id": 46445355326,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46445355326",
+  "request_id": "cron-202611301500",
   "trigger": "schedule",
-  "started_at": "2026-11-30T21:01:29+09:00",
-  "duration_sec": 112,
+  "started_at": "2026-12-01T00:01:25+09:00",
+  "duration_sec": 14,
+  "tasks": [
+    {
+      "id": "collect",
+      "status": "done",
+      "summary": "검색어 5개에서 332건"
+    },
+    {
+      "id": "digest",
+      "status": "done",
+      "summary": "오늘 104건 (신규 104건) · 뉴스1 10건, 뉴시스 5건, 머니투데이 5건"
+    }
+  ],
   "id": "news",
-  "updated_at": "2026-11-30T21:03:23+09:00"
+  "updated_at": "2026-12-01T00:01:40+09:00"
 }
