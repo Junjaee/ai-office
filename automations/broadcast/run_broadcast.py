@@ -254,7 +254,7 @@ class _Run:
         # 첫 시도가 곧 "2주 지남"이라, 유튜브가 한 번 막기만 해도 끝난 방송이 돼 버린다 — 그때는 포기하지 않는다.
         giving_up = (not self.manual
                      and self.deps.now - airing.start >= timedelta(days=int(self.cfg.get("give_up_days", 13))))
-        ranked = self._find_videos(airing, e.get("video_id"))
+        ranked = self._find_videos(airing, e.get("video_id"), e.get("rejected") or ())
         if self.dry:
             self.progress(f"시험 실행 — 영상 후보 {len(ranked)}개")
             self.stats["waiting"] += 1
@@ -272,8 +272,17 @@ class _Run:
                     self._notify_once(airing, "missing", notify_text("missing", airing))
                 self.stats["waiting"] += 1
             return
+        polished = self._polish(airing, video, caption)
+        if polished and f"**{self.member}**: " not in polished:
+            # 제목과 자막에 의원 이름이 있어도 의원이 한 번도 말하지 않는다 — 패널이 의원을 화제로 다룬 코너다.
+            # 버린 영상을 적어 두고(다시 받지 않는다) 다음 실행에서 다음 후보를 본다.
+            self.polished -= 1
+            entry(self.ledger, airing.event_id).setdefault("rejected", []).append(video.video_id)
+            self._save_ledger()
+            self.stats["waiting"] += 1
+            return
         self.captioned += 1
-        self._save(airing, video, caption, self._polish(airing, video, caption))
+        self._save(airing, video, caption, polished)
 
     def _old(self, airing: Airing) -> bool:
         return self.manual and self.deps.now - airing.start > timedelta(days=SEARCH_AFTER_DAYS)
@@ -287,7 +296,7 @@ class _Run:
             return self.pools[key]
         return self.deps.uploads(channel, window(airing)[0])
 
-    def _find_videos(self, airing: Airing, own: str | None = None) -> list[Video]:
+    def _find_videos(self, airing: Airing, own: str | None = None, rejected=()) -> list[Video]:
         seen: dict[str, Video] = {}
         for channel in airing.program.channels:
             for v in self._channel_videos(airing, channel):
@@ -295,7 +304,7 @@ class _Run:
         day = airing.start.replace(hour=0, minute=0, second=0, microsecond=0)
         later = [d for d in self.days.get(airing.program.name, ()) if d > day]
         before = min(later) if later and not airing.program.recorded else None
-        used = used_videos(self.ledger) - {own}
+        used = (used_videos(self.ledger) - {own}) | set(rejected)
         picked = candidates(airing, list(seen.values()), self.member, used, before)
         if not picked and self._old(airing):                    # 채널 안 검색에 안 잡혔다 — 그 날짜로 좁혀 한 번 더
             for channel in airing.program.channels:

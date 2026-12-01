@@ -426,3 +426,22 @@ def test_summary_says_how_many_had_no_video(old, capsys):
     out = backfill(old)
     assert out["tasks"]["caption"] == (True, "자막 0건 받음, 1건 대기 (영상 못 찾음 1건)")
     assert "채널 안 검색 1번 — 영상 0개" in capsys.readouterr().out
+
+
+class PanelLLM:
+    """의원이 한 번도 말하지 않는다고 답한다 — 패널이 의원을 화제로 다룬 코너."""
+
+    def json(self, *, system, user, schema=None, retries=1):
+        return {"turns": [{"at": 0, "speaker": HOST}, {"at": 2, "speaker": "다른 출연자"}]}
+
+
+def test_video_where_member_never_speaks_is_rejected_and_remembered(deps):
+    """제목과 자막에 의원 이름이 있어도 의원이 말하지 않으면 그 방송의 영상이 아니다(2024-05-30 소급 실측)."""
+    deps.llm = PanelLLM()
+    out = run_once(deps)
+    assert out["counts"]["saved"] == 0 and out["counts"]["waiting"] == 1 and not deps.drive.path_exists(FOLDER)
+    assert _led(deps)["a"]["rejected"] == ["clip"] and deps.sent == []
+    deps.caption_calls.clear()
+    deps.llm = FakeLLM()
+    run_once(deps)
+    assert deps.caption_calls == []                             # 버린 영상을 다시 받지 않는다
