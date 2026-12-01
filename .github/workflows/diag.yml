@@ -133,11 +133,15 @@ jobs:
           except Exception as e:
               print("실패:", type(e).__name__, str(e)[:300])
           EOF
-      - name: 채널 새 영상 목록 (RSS) — 검색이 막힐 때 영상을 찾는 다른 길
+      - name: 영상을 찾는 길 셋 — 채널 새 영상 목록(RSS) · 이번 주 올라온 것만 검색 · 채널 안 검색
         run: |
-          cid=$(python3 -m yt_dlp "https://www.youtube.com/watch?v=9-6kcT2y2xs" --skip-download --print "%(channel_id)s" 2>/dev/null | tail -1)
-          echo "channel_id: ${cid:-못 얻음}"
-          [ -n "$cid" ] && curl -s -m 20 -A "Mozilla/5.0" "https://www.youtube.com/feeds/videos.xml?channel_id=$cid" -o /tmp/feed.xml -w "RSS HTTP %{http_code}\n" && echo "영상 항목 $(grep -c '<entry>' /tmp/feed.xml)건" || true
+          cid="UCMLJc_D3jgFcS_48G7i4V0A"   # KBS 1라디오
+          curl -s -m 20 -A "Mozilla/5.0" "https://www.youtube.com/feeds/videos.xml?channel_id=$cid" -o /tmp/feed.xml -w "RSS HTTP %{http_code}\n" || true
+          echo "RSS 영상 항목 $(grep -c '<entry>' /tmp/feed.xml 2>/dev/null)건, 가장 오래된 것 $(grep -o '<published>[^<]*' /tmp/feed.xml | tail -1)"
+          echo "--- 이번 주 올라온 것만 검색 (sp=EgIIAw) ---"
+          python3 -m yt_dlp "https://www.youtube.com/results?search_query=%EC%9D%B4%EC%A4%80%EC%84%9D+%EC%A0%84%EA%B2%A9%EC%8B%9C%EC%82%AC&sp=EgIIAw%253D%253D" --flat-playlist --playlist-end 6 --print "%(id)s | %(channel)s | %(channel_id)s | %(title).44s" 2>&1 | tail -6 || true
+          echo "--- 채널 안 검색 ---"
+          python3 -m yt_dlp "https://www.youtube.com/channel/$cid/search?query=%EC%9D%B4%EC%A4%80%EC%84%9D" --flat-playlist --playlist-end 6 --print "%(id)s | %(title).50s" 2>&1 | tail -6 || true
       - name: 방송사 인터뷰 전문 페이지 (YTN·노컷뉴스)
         run: |
           for u in "https://www.ytn.co.kr/_ln/0101_202610230909102810" "https://nocutnews.co.kr/news/6596843"; do
