@@ -7,13 +7,14 @@
 committees:
   - label: "재경위"
     # 재정경제기획위원회 행정실 (2026-09-16 확인: 이 주소에서만 온다)
-    query: "from:fec@assembly.go.kr"
+    # -label:의원실 = 의원실 공용 메일함에서 전달돼 온 사본은 뺀다(같은 메일을 두 번 알리지 않게, 2026-12-01)
+    query: "from:fec@assembly.go.kr -label:의원실"
     # 첨부를 저장할 드라이브 폴더: 직장/국회/01. 의정활동/02. 위원회_회의/재경위/_수신함
     folder_id: "1dNwHu2iEAoMnp2NxOPfe8O866kE84tBr"
   - label: "예결위"
     # 예산결산특별위원회 — 2026-09-16 기준 받은 메일이 아직 없어 주소를 모른다.
     # 국회 도메인에서 오는 예결위 메일을 제목·본문으로 잡는다. 실제 주소를 알게 되면 from: 으로 바꾼다
-    query: "from:assembly.go.kr {예결위 예산결산특별위원회}"
+    query: "from:assembly.go.kr {예결위 예산결산특별위원회} -label:의원실"
     # 첨부를 저장할 드라이브 폴더: 직장/국회/01. 의정활동/02. 위원회_회의/예결위/_수신함
     folder_id: "1rFQ5_cZWEKbjXmbfYqCwRBAiKoG9VwIQ"
 

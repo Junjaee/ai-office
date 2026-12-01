@@ -30,6 +30,7 @@ test("검색어는 라벨이 안 붙은 국회 메일만 (파이썬이 붙이면
   assert.match(MAIL_WATCH_QUERY, /from:assembly\.go\.kr/);
   assert.match(MAIL_WATCH_QUERY, /-label:"재경위"/);
   assert.match(MAIL_WATCH_QUERY, /-label:"예결위"/);
+  assert.match(MAIL_WATCH_QUERY, /-label:의원실/);   // 공용 메일함 사본은 파이썬도 빼므로 여기서도 빼야 계속 깨우지 않는다
 });
 
 test("쉬는 시간: 방금 깨웠으면 또 깨우지 않는다", () => {

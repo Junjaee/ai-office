@@ -8,8 +8,10 @@
  * 파이썬(automations/mail/config.actions.yaml 의 committees)이 한다 — 규칙이 두 곳에서 갈라지지 않게.
  */
 
-/** 라벨이 아직 안 붙은 국회 메일. 파이썬이 처리하면 라벨이 붙어 다음부터는 안 잡힌다. */
-export const MAIL_WATCH_QUERY = 'from:assembly.go.kr -label:"재경위" -label:"예결위" newer_than:2d';
+/** 라벨이 아직 안 붙은 국회 메일. 파이썬이 처리하면 라벨이 붙어 다음부터는 안 잡힌다.
+ * `-label:의원실` = 의원실 공용 메일함에서 전달돼 온 사본은 뺀다 — 파이썬도 빼므로(config.actions.yaml)
+ * 여기서 안 빼면 라벨이 영영 안 붙어 계속 깨운다(2026-12-01). */
+export const MAIL_WATCH_QUERY = 'from:assembly.go.kr -label:"재경위" -label:"예결위" -label:의원실 newer_than:2d';
 
 /** 실행이 이미 돌고 있는데 또 깨우지 않도록 쉬는 시간 */
 export const MAIL_COOLDOWN_MS = 3 * 60 * 1000;
