@@ -3,27 +3,27 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "방송 14건 중 저장 0건, 대기 14건, 목록에 없는 방송 일정 2건, 5.4분",
+  "summary": "방송 14건 중 저장 11건, 대기 3건, 목록에 없는 방송 일정 2건, 16.2분",
   "counts": {
     "airings": 14,
-    "saved": 0,
-    "waiting": 14,
+    "saved": 11,
+    "waiting": 3,
     "failed": 0,
     "unknown": 2
   },
   "next_run": "하루 4번 (10·13·18·22시)",
   "log": [
-    "방송 14건 중 저장 0건, 대기 14건, 목록에 없는 방송 일정 2건, 5.4분",
-    "방송 14건 중 저장 0건, 대기 14건",
+    "방송 14건 중 저장 11건, 대기 3건, 목록에 없는 방송 일정 2건, 16.2분",
+    "방송 14건 중 저장 11건, 대기 3건",
     "목록에 없는 방송 일정 2건"
   ],
   "link": "https://drive.google.com/drive/folders/1PVgzeaP9jFuxt_4IpcnvOt2gQneLtneF",
-  "run_id": 46583573108,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46583573108",
-  "request_id": "backfill-202406",
+  "run_id": 46584672154,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46584672154",
+  "request_id": "backfill-202406b",
   "trigger": "manual",
-  "started_at": "2026-12-01T14:32:13+09:00",
-  "duration_sec": 323,
+  "started_at": "2026-12-01T14:41:16+09:00",
+  "duration_sec": 969,
   "tasks": [
     {
       "id": "find",
@@ -33,19 +33,19 @@
     {
       "id": "caption",
       "status": "done",
-      "summary": "자막 0건 받음, 14건 대기"
+      "summary": "자막 11건 받음, 3건 대기 (영상 못 찾음 3건)"
     },
     {
       "id": "polish",
       "status": "done",
-      "summary": "0건 다듬음"
+      "summary": "11건 다듬음"
     },
     {
       "id": "file",
       "status": "done",
-      "summary": "0건 저장"
+      "summary": "11건 저장"
     }
   ],
   "id": "broadcast",
-  "updated_at": "2026-12-01T14:37:36+09:00"
+  "updated_at": "2026-12-01T14:57:26+09:00"
 }
