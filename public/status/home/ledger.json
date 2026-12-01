@@ -16,11 +16,11 @@
     "신규 0건, 취소 0건, 건너뜀 0건, 대기 0건, 실패 0건, 0초"
   ],
   "link": "https://docs.google.com/spreadsheets/d/1A36RI04614y4ZPGE01gRVy_aIIoblg1XPVErcfNtzkg/edit",
-  "run_id": 46479618570,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46479618570",
-  "request_id": "cron-202611301800",
+  "run_id": 46541595906,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46541595906",
+  "request_id": "cron-202612010000",
   "trigger": "schedule",
-  "started_at": "2026-12-01T03:01:36+09:00",
+  "started_at": "2026-12-01T09:01:25+09:00",
   "duration_sec": 0,
   "tasks": [
     {
@@ -35,5 +35,5 @@
     }
   ],
   "id": "ledger",
-  "updated_at": "2026-12-01T03:01:37+09:00"
+  "updated_at": "2026-12-01T09:01:26+09:00"
 }
