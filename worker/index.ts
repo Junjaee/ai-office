@@ -7,6 +7,7 @@ import { createRunApiStores, handleHistory, handleReview, handleRun, handleStatu
 import { handleLive, type R2Like } from "./live.ts";
 import { handleStock } from "./stock.ts";
 import { handleSpeechState, hasMarker, speechNext } from "./speech-state.ts";
+import { probeYoutube } from "./yt-probe.ts";
 import { SPEECH_WORKFLOW, activeChannels, fetchMeetings, isRunning, shouldWakeSpeech } from "./webcast.ts";
 import { kstDateKey } from "./run-api.ts";
 import { LEDGER_WATCH_JOB, MAIL_JOB, SCHEDULES, cronRequestId, dueJobs } from "./schedule.ts";
@@ -100,6 +101,14 @@ const worker = {
     if (url.pathname === "/api/speech/next") {
       const body = await speechNext(env as unknown as Record<string, unknown>, fetch, Date.now());
       return new Response(JSON.stringify(body), { headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
+    }
+
+    // 임시 시험(2026-12-01): 유튜브 자막을 Cloudflare 에서 받을 수 있는지. 결과를 보면 지운다(worker/yt-probe.ts)
+    if (url.pathname === "/api/diag/youtube") {
+      const v = url.searchParams.get("v") ?? "";
+      if (!/^[A-Za-z0-9_-]{11}$/.test(v)) return new Response("bad video id", { status: 400 });
+      const steps = await probeYoutube(v);
+      return new Response(JSON.stringify({ steps }, null, 2), { headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
     }
 
     if (url.pathname === "/_vinext/image") {
