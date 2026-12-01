@@ -78,6 +78,7 @@
 - 상태 판정 규칙은 `app/status-rules.ts` 한 곳에만 둔다(`import type` 만 허용, `node --test` 가 직접 실행). 화면·엔진에서 규칙을 다시 만들지 않는다.
 - 비밀값(`GITHUB_TOKEN`, Google 토큰, Open API 키)은 코드·문서·채팅·커밋에 적지 않는다. 배포용은 Cloudflare 대시보드의 Worker 비밀값, 로컬은 `.dev.vars`(gitignore).
 - `.dev.vars` 와 개인 폴더(`ai-*/`)의 설정 파일은 커밋 금지(`.gitignore` 로 막혀 있다).
+- **사용자 본인에게만 보내는 텔레그램 알림은 `TELEGRAM_MY_CHAT_ID`**(내 텔레그램 번호, GitHub Secrets·이 PC 환경변수, 사용자 결정 2026-12-01)를 쓴다 — 새 이름을 만들지 않는다. 어느 봇이든 사용자가 그 봇에서 '시작'을 눌러 둬야 간다(안 눌렀으면 텔레그램이 "chat not found" 로 거절한다). `TELEGRAM_CHAT_ID` 는 주말 일정 알림용, `NOTICE_530_CHAT_ID` 는 530 알림방이다.
 - **실행 위치의 기본은 GitHub 서버(`ubuntu-latest`).** 국회 사이트(assembly.go.kr)처럼 해외 IP 를 막는 곳을 쓰거나 이 PC 에만 있는 것이 필요할 때만 사무실 PC 실행기(`runs-on: [self-hosted, windows, kr-office]`)를 쓴다. (사용자 결정 2026-09-10)
 
 ## 이 PC 환경

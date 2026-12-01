@@ -83,10 +83,11 @@ def _env(*names: str) -> list[str]:
 def chat_env_key(cfg: dict) -> str:
     """알림 받는 대화방의 환경변수 이름. preview = 나만 받는 대화방, group = 530 알림방.
 
-    TELEGRAM_CHAT_ID 는 쓰지 않는다 — 그건 주말 일정을 '받는 분'의 대화방이다(다른 사람). 처음에 그걸 가리켰다가
-    530 봇이 그 방을 몰라 "chat not found" 로 거절당했고, 그래서 아무에게도 가지 않았다(2026-12-01).
+    TELEGRAM_MY_CHAT_ID 는 사용자 본인의 텔레그램 번호다 — 여러 자동화가 함께 쓴다(사용자 결정 2026-12-01).
+    봇은 먼저 말을 건 사람에게만 보낼 수 있다: 530 알림 봇에서 '시작'을 누르지 않았으면 "chat not found" 로 거절된다.
+    TELEGRAM_CHAT_ID 는 주말 일정 알림이 쓰는 이름이다. 지금은 같은 번호지만 그쪽 받는 사람이 바뀔 수 있어 섞어 쓰지 않는다.
     """
-    return "NOTICE_530_CHAT_ID" if (cfg.get("notify_target") or "preview") == "group" else "NOTICE_530_MY_CHAT_ID"
+    return "NOTICE_530_CHAT_ID" if (cfg.get("notify_target") or "preview") == "group" else "TELEGRAM_MY_CHAT_ID"
 
 
 def build_deps(cfg: dict, dry_run: bool) -> Deps:

@@ -64,7 +64,7 @@ jobs:
           CAPTION_TOKEN: ${{ secrets.CAPTION_TOKEN }}
           NOTICE_530_BOT_TOKEN: ${{ secrets.NOTICE_530_BOT_TOKEN }}
           NOTICE_530_CHAT_ID: ${{ secrets.NOTICE_530_CHAT_ID }}
-          NOTICE_530_MY_CHAT_ID: ${{ secrets.NOTICE_530_MY_CHAT_ID }}   # 나만 받는 대화방 (TELEGRAM_CHAT_ID 는 주말 일정 받는 분 것이라 쓰지 않는다)
+          TELEGRAM_MY_CHAT_ID: ${{ secrets.TELEGRAM_MY_CHAT_ID }}   # 나만 받는 대화방 = 내 텔레그램 번호 (여러 자동화 공용)
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           REQUEST_ID: ${{ inputs.request_id }}

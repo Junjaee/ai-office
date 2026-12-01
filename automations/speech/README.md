@@ -21,12 +21,12 @@
 - `order_mail` 채널별 질의순서 메일 검색어, `order_lookback_days`
 - `special_member` 항상 단독으로 보내는 위원, `special_member_only_days` 그 위원이 질의하는 날만 돈다
 - `batch_size` 묶음 인원(10), `segment_max_minutes` 호명 없이 구간을 닫는 시간(25), `summary_topics_max` 요약 주제 상한(8)
-- **`notify_target`** `preview` = 사용자 개인 대화방(`TELEGRAM_CHAT_ID`) · `group` = 530 단체방(`NOTICE_530_CHAT_ID`). 요약 품질을 확인한 뒤 `group` 으로 바꿔 커밋한다
+- **`notify_target`** `preview` = 사용자 개인 대화방(`TELEGRAM_MY_CHAT_ID`) · `group` = 530 단체방(`NOTICE_530_CHAT_ID`). 요약 품질을 확인한 뒤 `group` 으로 바꿔 커밋한다
 - `state_api_base` 상태 저장 Worker 주소
 - `tasks` 화면 직원 id — `app/workspaces/assembly.ts` 와 같아야 함(테스트로 강제)
 - `attendees.yaml` 답변자 명단("이름 직책"). 자막이 이름을 틀리게 받아 적어도 이 명단으로 바로잡는다 — **개각·인사 때 사람이 고친다**
 
-비밀값은 환경변수로만: `GOOGLE_*`, `NOTICE_530_BOT_TOKEN`, `NOTICE_530_CHAT_ID`, `TELEGRAM_CHAT_ID`, `CLAUDE_CODE_OAUTH_TOKEN`, `GEMINI_API_KEY`, `LIVE_TOKEN`(없으면 상태 API 검사 없음).
+비밀값은 환경변수로만: `GOOGLE_*`, `NOTICE_530_BOT_TOKEN`, `NOTICE_530_CHAT_ID`, `TELEGRAM_MY_CHAT_ID`, `CLAUDE_CODE_OAUTH_TOKEN`, `GEMINI_API_KEY`, `LIVE_TOKEN`(없으면 상태 API 검사 없음).
 
 ## 이 PC 에서 시험
 

@@ -73,7 +73,7 @@ python -m yt_dlp "ytsearch3:<프로그램 이름> 이준석" --flat-playlist --p
 | `GOOGLE_CLIENT_ID` · `GOOGLE_CLIENT_SECRET` · `GOOGLE_REFRESH_TOKEN` | GitHub | 캘린더·드라이브 |
 | `YOUTUBE_API_KEY` | GitHub | 유튜브 공식 창구(영상 목록·길이). 구글 클라우드에서 "YouTube Data API v3"를 켜고 만든 API 키 |
 | `CAPTION_TOKEN` | **GitHub 와 Cloudflare Worker 양쪽** | 자막 경로 열쇠. 없으면 `/api/caption` 은 항상 401 |
-| `NOTICE_530_BOT_TOKEN` + `NOTICE_530_MY_CHAT_ID` / `NOTICE_530_CHAT_ID` | GitHub | 알림. `NOTICE_530_MY_CHAT_ID` = 나만 받는 대화방 번호(530 알림 봇에서 '시작'을 눌러 둬야 한다). **`TELEGRAM_CHAT_ID` 는 쓰지 않는다** — 주말 일정을 받는 분의 대화방이다 |
+| `NOTICE_530_BOT_TOKEN` + `TELEGRAM_MY_CHAT_ID` / `NOTICE_530_CHAT_ID` | GitHub | 알림. `TELEGRAM_MY_CHAT_ID` = 내 텔레그램 번호(여러 자동화 공용). 530 알림 봇에서 '시작'을 눌러 둬야 온다 — 안 눌렀으면 "chat not found" 로 거절된다 |
 | `CLAUDE_CODE_OAUTH_TOKEN` (없으면 `GEMINI_API_KEY`) | GitHub | 화자 나누기 |
 
 ## 시험해 보기

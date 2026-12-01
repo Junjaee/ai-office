@@ -2,7 +2,7 @@
 #   GOOGLE_CLIENT_ID / GOOGLE_CLIENT_SECRET / GOOGLE_REFRESH_TOKEN  캘린더·드라이브
 #   YOUTUBE_API_KEY                                                유튜브 공식 창구(영상 목록·길이)
 #   CAPTION_TOKEN                                                  자막 경로(/api/caption) 열쇠 — Cloudflare Worker 에도 같은 값
-#   NOTICE_530_BOT_TOKEN + NOTICE_530_MY_CHAT_ID(나만) / NOTICE_530_CHAT_ID(530 알림방)
+#   NOTICE_530_BOT_TOKEN + TELEGRAM_MY_CHAT_ID(나만 — 내 텔레그램 번호) / NOTICE_530_CHAT_ID(530 알림방)
 #   CLAUDE_CODE_OAUTH_TOKEN (없으면 GEMINI_API_KEY)                 화자 나누기
 # 프로그램 목록은 programs.yaml. 설계: docs/superpowers/specs/2026-12-01-방송-출연-기록-design.md
 
@@ -15,8 +15,8 @@ give_up_days: 13            # 이만큼 지났는데 못 끝냈으면 마지막�
 max_candidates: 2           # 방송 하나에 자막을 받아 볼 영상 수(유튜브가 절반쯤 막아 아껴 쓴다)
 caption_base: "https://ai-office.smartjohn-d34.workers.dev"
 
-# 알림 받는 곳: preview = 나만 받는 대화방(NOTICE_530_MY_CHAT_ID), group = 530 알림방(NOTICE_530_CHAT_ID).
-# 사용자 결정 2026-12-01: 나만 받는다. TELEGRAM_CHAT_ID 는 주말 일정을 '받는 분'의 대화방이라 여기에 쓰지 않는다.
+# 알림 받는 곳: preview = 나만 받는 대화방(TELEGRAM_MY_CHAT_ID), group = 530 알림방(NOTICE_530_CHAT_ID).
+# 사용자 결정 2026-12-01: 나만 받는다. 530 알림 봇에서 '시작'을 눌러 둬야 온다(안 눌렀으면 "chat not found").
 notify_target: preview
 
 # 결과물 위치 (있으면 카드에 "결과 폴더 열기" 버튼)

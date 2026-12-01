@@ -89,7 +89,9 @@ class Deps:
 
 def chat_env_key(cfg: dict) -> str:
     """notify_target: preview → 사용자 개인 대화방, group → 530 단체방 (설계 9절)."""
-    return "NOTICE_530_CHAT_ID" if (cfg.get("notify_target") or "preview") == "group" else "TELEGRAM_CHAT_ID"
+    # 나만 받는 대화방은 TELEGRAM_MY_CHAT_ID(내 텔레그램 번호, 여러 자동화 공용 — 사용자 결정 2026-12-01).
+    # 530 알림 봇에서 '시작'을 눌러 둬야 온다 — 안 눌렀으면 텔레그램이 "chat not found" 로 거절한다.
+    return "NOTICE_530_CHAT_ID" if (cfg.get("notify_target") or "preview") == "group" else "TELEGRAM_MY_CHAT_ID"
 
 
 def roster_from_order(rows: list[tuple[int, str, str]], special: str) -> dict[str, tuple[int, str]]:

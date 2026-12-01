@@ -120,14 +120,14 @@ def test_state_doc_roundtrip():
 
 
 def test_notify_target_picks_chat_env():
-    assert chat_env_key({"notify_target": "preview"}) == "TELEGRAM_CHAT_ID"
+    assert chat_env_key({"notify_target": "preview"}) == "TELEGRAM_MY_CHAT_ID"
     assert chat_env_key({"notify_target": "group"}) == "NOTICE_530_CHAT_ID"
-    assert chat_env_key({}) == "TELEGRAM_CHAT_ID"
+    assert chat_env_key({}) == "TELEGRAM_MY_CHAT_ID"
 
 
 def test_skip_day_marks_and_reports(monkeypatch):
     monkeypatch.setenv("NOTICE_530_BOT_TOKEN", "t")
-    monkeypatch.setenv("TELEGRAM_CHAT_ID", "c")
+    monkeypatch.setenv("TELEGRAM_MY_CHAT_ID", "c")
     deps = fake_deps(order=[(1, "김남준", "더불어민주당"), (2, "이춘석", "더불어민주당")])
     assert run(["--config", str(CFG), "--xcode", "65", "--request-id", "req-1"], deps) == 0
     assert deps.state.marks == [("skip", "65", "2026-11-05")]
@@ -209,7 +209,7 @@ def live_deps(captions, *, fail_live_list_after=None, state=None):
 
 def run_live(deps, monkeypatch, tmp_path, window_sec=120):
     monkeypatch.setenv("NOTICE_530_BOT_TOKEN", "t")
-    monkeypatch.setenv("TELEGRAM_CHAT_ID", "c")
+    monkeypatch.setenv("TELEGRAM_MY_CHAT_ID", "c")
     monkeypatch.setattr(run_speech, "start_receiver", deps.start_receiver)
     monkeypatch.setattr(run_speech, "SILENCE_SEC", 60)
     out = tmp_path / "out.txt"
@@ -262,7 +262,7 @@ def test_deadline_caps_window():
 
 def test_skip_mark_failure_does_not_fail_run(monkeypatch):
     monkeypatch.setenv("NOTICE_530_BOT_TOKEN", "t")
-    monkeypatch.setenv("TELEGRAM_CHAT_ID", "c")
+    monkeypatch.setenv("TELEGRAM_MY_CHAT_ID", "c")
     st = FakeState()
     st.mark = lambda *a: (_ for _ in ()).throw(RuntimeError("Worker 응답 없음"))
     deps = fake_deps(state=st, order=[(1, "김남준", "더불어민주당")])
