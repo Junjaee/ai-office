@@ -1,0 +1,63 @@
+"""방송 출연 기록 — 캘린더 제목에서 방송 일정을 가려낸다. 실제 캘린더에 적힌 꼴로 시험한다."""
+import re
+import sys
+from pathlib import Path
+
+import pytest
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parent))
+from broadcast_programs import classify, load_rules, norm  # noqa: E402
+
+RULES = load_rules(HERE.parent / "programs.yaml")
+
+
+@pytest.mark.parametrize("title,name", [
+    ("7:20 도착) mbc 시선집중", "MBC 시선집중"),
+    ("[방송] 박성태 뉴스쇼 - 7시50분 목동 CBS", "CBS 뉴스쇼"),
+    ("KBS1-R 전격시사", "KBS 전격시사"),
+    (" 7:20 도착) KBS1-R <전격시사>", "KBS 전격시사"),
+    ("전화인터뷰) KBS1-R <전격시사>", "KBS 전격시사"),
+    ("7:20 도착) YTN-R 장성철의 뉴스명당", "YTN 뉴스명당"),
+    ("8:15 도착) 채널A-Y <라디오쇼 정치시그널>", "채널A 정치시그널"),
+    ("16시 도착) KBS1 사사건건", "KBS 사사건건"),
+    ("[TV조선-청년내일] (4시반 조선일보 미술관 로비 도착)", "TV조선 청년내일"),
+    ("21:40 도착) 국회방송 <정관용 정책토론> 이재숙 작가 방송", "국회방송 정관용 정책토론"),
+    ("9:45 도착) 중앙일보 불편한 여의도 유튜브 출연", "중앙일보 불편한 여의도"),
+])
+def test_known_program(title, name):
+    assert classify(title, RULES).name == name
+
+
+@pytest.mark.parametrize("title", [
+    "KBS 만찬", "CBS 국회반장 오찬", "(오찬) 꾸미 - SBS BIZ 외 2명",
+    "월간 중앙 신년호 인터뷰", "제14회 TV CHOSUN 글로벌 리더스 포럼",
+    "뉴스테이 토론회", "재경위 전체회의", "김동현 면담", "",
+])
+def test_not_broadcast(title):
+    assert classify(title, RULES) is None
+
+
+def test_unknown_broadcast_is_flagged():
+    assert classify("9:50 도착) OBS 뉴스 오늘 출연", RULES) == "unknown"
+
+
+def test_cancelled_is_not_broadcast():                       # Review Focus 1
+    assert classify("잠정 연기)9:50도착) 티비조선 강펀치(한 시간 단독 인터뷰)", RULES) is None
+    assert classify("[취소] KBS1-R 전격시사", RULES) is None
+
+
+def test_recorded_flag():
+    assert classify("[TV조선-청년내일]", RULES).recorded is True
+    assert classify("KBS1-R 전격시사", RULES).recorded is False
+
+
+def test_every_program_has_channel():
+    assert len(RULES.programs) >= 8
+    for p in RULES.programs:
+        assert p.channels and all(re.fullmatch(r"UC[\w-]{22}", c) for c in p.channels), p.name
+        assert len(p.aliases) >= 1
+
+
+def test_norm_ignores_case_spaces_and_marks():
+    assert norm(" 7:20 도착) KBS1-R <전격시사>") == "720도착kbs1r전격시사"

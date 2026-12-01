@@ -1,0 +1,59 @@
+# 방송 출연 기록 — 프로그램 목록과 판별 낱말.
+# 캘린더 일정 제목에 aliases 가운데 하나가 들어 있으면 그 프로그램의 방송 일정으로 본다(대소문자·띄어쓰기·기호 무시).
+#
+# 프로그램을 더하는 법:
+#   name     폴더 이름과 알림에 쓰는 이름 ("방송사 프로그램")
+#   aliases  캘린더 제목에 적히는 꼴. 너무 흔한 낱말은 넣지 않는다(다른 일정이 걸린다)
+#   channels 그 프로그램을 올리는 공식 유튜브 채널 id (UC 로 시작하는 24자). 짐작하지 말고 유튜브에서 확인한다:
+#            python -m yt_dlp "ytsearch3:<프로그램> 이준석" --flat-playlist --print "%(channel_id)s | %(channel)s | %(title).40s"
+#   recorded 녹화 프로그램이면 true — 캘린더 날짜가 녹화일이라 영상을 2주 동안 찾고, 저장할 때 "확인해 주세요"를 붙인다
+#
+# 여기 적힌 것은 전부 공개 정보다(방송 프로그램과 그 유튜브 채널). 일정·출연 여부는 적지 않는다.
+# 설계: docs/superpowers/specs/2026-12-01-방송-출연-기록-design.md (5.2절)
+
+programs:
+  - name: "KBS 전격시사"
+    aliases: ["전격시사"]
+    channels: ["UCMLJc_D3jgFcS_48G7i4V0A"]          # KBS 1라디오
+  - name: "KBS 사사건건"
+    aliases: ["사사건건"]
+    channels: ["UCcQTRi69dsVYHN3exePtZ1A"]          # KBS News
+  - name: "CBS 뉴스쇼"
+    aliases: ["뉴스쇼"]
+    channels: ["UC4Aa3OPkMenwTANpf0oWVRQ"]          # 박성태의 뉴스쇼
+  - name: "MBC 시선집중"
+    aliases: ["시선집중"]
+    channels: ["UCTTmtS2ljy1vyl_s-d_LEHQ"]          # MBC 라디오 시사
+  - name: "YTN 뉴스명당"
+    aliases: ["뉴스명당"]
+    channels: ["UCwRljhjVWtLqAKbsWGPU_OA"]          # YTN 라디오
+  - name: "채널A 정치시그널"
+    aliases: ["정치시그널"]
+    channels: ["UCfq4V1DAuaojnr2ryvWNysw"]          # Channel A News
+  - name: "중앙일보 불편한 여의도"
+    aliases: ["불편한 여의도"]
+    channels: ["UCH3mJ-nHxjjny2FJbJaqiDA"]          # 중앙일보
+  - name: "TV조선 뉴스트라다무스"
+    aliases: ["뉴스트라다무스"]
+    channels: ["UCWlV3Lz_55UaX4JsMj-z__Q"]          # 뉴스TVCHOSUN
+  - name: "TV조선 청년내일"
+    aliases: ["청년내일", "청년 내일"]
+    channels: ["UCcyY51NBozNbM2zA9cJT8qg", "UCWlV3Lz_55UaX4JsMj-z__Q"]   # 청년내일 · 뉴스TVCHOSUN
+    recorded: true
+  - name: "국회방송 정관용 정책토론"
+    aliases: ["정관용 정책토론", "정관용의 정책토론"]
+    channels: ["UCL-WOj1FxKR8Hlzg5tvnWKg"]          # NATV 국회방송
+    recorded: true
+  - name: "국회방송 배지 떼고 로그인"
+    aliases: ["배지 떼고 로그인"]
+    channels: ["UCL-WOj1FxKR8Hlzg5tvnWKg"]          # NATV 국회방송
+    recorded: true
+
+# 목록에 없는 새 방송을 놓치지 않으려는 낱말들 — 제목에 media_words 가 있는데 어느 프로그램에도 안 맞고
+# not_media_words 도 없으면 "모르는 방송 일정"으로 텔레그램에 한 번 알린다(저장은 하지 않는다).
+media_words: ["KBS", "MBC", "SBS", "CBS", "YTN", "JTBC", "MBN", "OBS", "TV조선", "티비조선", "채널A", "TBS", "BBS",
+              "국회방송", "연합뉴스TV", "라디오", "유튜브", "출연", "생방", "녹화"]
+not_media_words: ["오찬", "만찬", "조찬", "식사", "포럼", "토론회", "세미나", "간담회", "신문", "일보", "월간", "주간",
+                  "기자", "반장", "촬영"]
+# 일정을 지우지 않고 앞에 적어 두는 경우가 있다("잠정 연기)…") — 이런 일정은 방송으로 보지 않는다
+cancel_words: ["취소", "연기", "순연", "불참"]
