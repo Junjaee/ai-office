@@ -33,6 +33,7 @@ export const SCHEDULES: ScheduledJob[] = [
   { workflow: "stock.yml", cron: "30 21 * * 1-5", note: "주식 신호 — 화~토 KST 06:30 (미국 장 마감 뒤, 사용자 결정 2026-09-22)" },
   { workflow: "analyst.yml", cron: "0 22 * * 1-5", inputs: { market: "us" }, note: "주식 분석(미국) — 화~토 KST 07:00 (미국 장 마감 뒤, 사용자 결정 2026-10-05)" },
   { workflow: "analyst.yml", cron: "30 7 * * 1-5", inputs: { market: "kr" }, note: "주식 분석(국내) — 월~금 KST 16:30 (장 마감 뒤)" },
+  { workflow: "broadcast.yml", cron: "20 1,4,9,13 * * *", note: "방송 출연 기록 — KST 10:20·13:20·18:20·22:20 (정각의 기사 수집·가계부와 겹치지 않게, 사용자 결정 2026-12-01)" },
   // 인스타(후보 뽑기·게시 확인)는 예약에서 뺐다 — 사이트 ▶ 시작으로만 돈다 (사용자 결정 2026-09-17)
 ];
 

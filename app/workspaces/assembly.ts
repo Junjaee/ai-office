@@ -156,9 +156,8 @@ export const AUTOMATIONS: AutomationDef[] = [
       { id: "digest", name: "요약 정리", title: "뉴스 편집자", role: "중복 기사를 합치고 묶음별로 정리해 드라이브에 저장", colors: ["#4a3b2f", "#f0e6d8", "#b45309"] },
     ] },
   // 캘린더의 방송·라디오·유튜브 출연을 글로 남긴다. 설계 docs/superpowers/specs/2026-12-01-방송-출연-기록-design.md
-  // 예약(하루 4번)은 열쇠(YOUTUBE_API_KEY·CAPTION_TOKEN)가 들어온 뒤 worker/schedule.ts 에 더한다 — 그때 schedule 문구도 적는다
   { id: "broadcast", dept: "brand", name: "방송 출연 기록",
-    workflow: "broadcast.yml",
+    workflow: "broadcast.yml", schedule: "하루 4번 (10·13·18·22시)",
     takes: ["캘린더 · 530호 일정", "유튜브"], gives: ["드라이브 · 방송 기록", "텔레그램 · 개인 대화방"],
     tasks: [
       { id: "find", name: "방송 일정 찾기", title: "편성 조사원", role: "캘린더에서 끝난 방송·라디오·유튜브 출연을 골라내기" },

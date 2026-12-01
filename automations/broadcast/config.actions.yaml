@@ -20,7 +20,7 @@ caption_base: "https://ai-office.smartjohn-d34.workers.dev"
 notify_target: preview
 
 # 결과물 위치 (있으면 카드에 "결과 폴더 열기" 버튼)
-result_link: ""
+result_link: "https://drive.google.com/drive/folders/1PVgzeaP9jFuxt_4IpcnvOt2gQneLtneF"   # 01. 의정활동/13. 방송_인터뷰
 
 # 상태 보고: 저장소 루트(체크아웃 위치)에 커밋
 office_repo: "."

@@ -120,3 +120,9 @@ test("카드 문자 감시는 예약표 밖에서 ledger.yml 을 깨운다 (6시
   assert.ok(LEDGER_WATCH_JOB.note);
   assert.ok(SCHEDULES.some((j) => j.workflow === "ledger.yml"), "6시간 예약이 사라졌다");
 });
+
+test("방송 출연 기록은 하루 네 번 — KST 10:20·13:20·18:20·22:20", () => {
+  const hit = (iso) => dueJobs(SCHEDULES, at(iso)).some((j) => j.workflow === "broadcast.yml");
+  for (const t of ["01:20", "04:20", "09:20", "13:20"]) assert.equal(hit(`2026-12-01T${t}:00Z`), true, t);
+  for (const t of ["01:00", "02:20", "13:21"]) assert.equal(hit(`2026-12-01T${t}:00Z`), false, t);
+});
