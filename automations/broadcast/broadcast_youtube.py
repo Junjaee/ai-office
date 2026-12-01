@@ -20,6 +20,7 @@ from broadcast_calendar import KST, Airing
 API = "https://www.googleapis.com/youtube/v3"
 MIN_SEC, FULL_SEC = 600, 3600      # 10분 미만은 발췌, 60분 이상은 방송 전체
 LIVE_DAYS, RECORDED_DAYS = 3, 14   # 방송 뒤 며칠 안에 올라온 영상까지 보나
+MAX_PAGES = 200                    # 올린 영상 목록을 넘겨 보는 상한(50개씩 → 1만 개)
 
 
 @dataclass(frozen=True)
@@ -50,8 +51,13 @@ def _time(text: str) -> datetime:
     return datetime.fromisoformat(text.replace("Z", "+00:00")).astimezone(KST)
 
 
-def uploads(channel_id: str, since: datetime, api_key: str, session, max_pages: int = 6) -> list[Video]:
-    """채널이 올린 영상을 최신순으로. 한 쪽이 전부 since 보다 오래됐으면 그 쪽까지만 받는다."""
+def uploads(channel_id: str, since: datetime, api_key: str, session, max_pages: int = MAX_PAGES) -> list[Video]:
+    """채널이 올린 영상을 최신순으로. 한 쪽이 전부 since 보다 오래됐으면 그 쪽까지만 받는다.
+
+    몇 쪽을 넘길지는 채널마다 크게 다르다 — KBS 1라디오는 하루 15개쯤, 뉴스TVCHOSUN 은 하루 150개쯤 올려서
+    2주 전 방송에 닿으려면 40쪽을 넘겨야 한다(2026-12-01 실측). 그래서 since 에 닿을 때까지 넘기고,
+    max_pages 는 끝없이 도는 것만 막는 상한이다(한 쪽에 1단위라 비용은 작다).
+    """
     playlist = "UU" + channel_id[2:]            # 채널 id UC… 의 올린 영상 목록은 UU…
     out: list[Video] = []
     token = None

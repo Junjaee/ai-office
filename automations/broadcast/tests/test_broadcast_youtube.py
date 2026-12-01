@@ -145,3 +145,14 @@ def test_connection_error_hides_key_and_url():
         uploads(KBS, dt(11, 12, 0, 0), "SECRETKEY", FakeSession(error=boom))
     assert "SECRETKEY" not in str(e.value) and "googleapis" not in str(e.value)
     assert e.value.__cause__ is None and e.value.__suppress_context__                         # traceback 에도 원래 문구가 안 찍힌다
+
+
+def test_uploads_keeps_paging_until_it_reaches_the_day():
+    """많이 올리는 채널(하루 150개)은 방송 날에 닿으려면 수십 쪽을 넘겨야 한다 — 여섯 쪽에서 멈추면 못 찾는다(2026-12-01 실측)."""
+    fresh = [page([(f"n{i}", "새 영상", "2026-11-20T01:00:00Z")], next=f"p{i}") for i in range(40)]
+    target = page([("hit", "그날 영상", "2026-11-11T22:58:00Z")], next="older")
+    old = page([("o1", "옛 영상", "2026-11-01T00:00:00Z")], next="more")
+    s = FakeSession(pages=fresh + [target, old, page([("o2", "더 옛 영상", "2026-10-01T00:00:00Z")])])
+    got = uploads(KBS, dt(11, 12, 0, 0), "KEY", s)
+    assert "hit" in [x.video_id for x in got]
+    assert len(s.calls) == 42                                                                 # 그날을 지난 쪽에서 멈춘다
