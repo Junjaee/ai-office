@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": true,
+  "ok": false,
   "running": false,
-  "summary": "신규 24건, 실패 0건, 11초",
+  "summary": "신규 12건, 실패 1건, 13초",
   "counts": {
-    "new": 24,
-    "failed": 0,
-    "total": 7152
+    "new": 12,
+    "failed": 1,
+    "total": 7164
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 24건, 실패 0건, 11초",
-    "[신규] '조희대 탄핵 반대' 이기인 단식 2일차…국힘 지도부·유승민 격려 방문 — 파이낸셜뉴스",
-    "[신규] 오세훈 \"1주택자에도 세금폭탄…부동산 세제개편안 재검토해야\" — 연합뉴스",
-    "[신규] \"한도 채우는 사람 고작 1.7%\" 우려에도…국회, 월세공제 年 1400만원으로 확대 — 뉴시스",
-    "[신규] 자유기업원 “실거주 중심 부동산 세제, 주거 선택권 제한 우려” … 국회에 재검토 촉구 — 워크투데이"
+    "신규 12건, 실패 1건, 13초",
+    "[신규] Polics 보수 대통합, 가능한 시나리오인가? — 종합시사매거진",
+    "[신규] 이기인, '조희대 탄핵 반대' 단식 2일차에 野 발길…유승민도 격려 방문 — 뉴스1",
+    "[신규] '조희대 탄핵' 추진에 민심 흔들렸나… 국민의힘 지지율, 범여권에 오차범위 내 역전 — 한국일보",
+    "[신규] 자사주 소각 많이 한 상장사 주주도 배당소득 분리과세 받는다 — 한국경제"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 46709782439,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46709782439",
-  "request_id": "cron-202612011800",
+  "run_id": 46744124370,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46744124370",
+  "request_id": "cron-202612012100",
   "trigger": "schedule",
-  "started_at": "2026-12-02T03:01:39+09:00",
-  "duration_sec": 11,
+  "started_at": "2026-12-02T06:01:28+09:00",
+  "duration_sec": 13,
   "tasks": [
     {
       "id": "collect",
-      "status": "done",
-      "summary": "검색어 5개에서 173건"
+      "status": "error",
+      "summary": "검색어 5개에서 164건, 실패 1개"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 41건 (신규 24건) · 뉴스1 4건, 뉴시스 4건, شبكة تواصل الإخبارية 2건"
+      "summary": "오늘 53건 (신규 12건) · 뉴스1 5건, 뉴시스 4건, 이택스뉴스 3건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-02T03:01:51+09:00"
+  "updated_at": "2026-12-02T06:01:41+09:00"
 }
