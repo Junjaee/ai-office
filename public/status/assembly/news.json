@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 13건, 실패 0건, 16초",
+  "summary": "신규 28건, 실패 0건, 13초",
   "counts": {
-    "new": 13,
+    "new": 28,
     "failed": 0,
-    "total": 6963
+    "total": 7063
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 13건, 실패 0건, 16초",
-    "[신규] 이준석 “한동훈, 기소계획서 막 흔들어···무한 방패 가졌다고 착각” — 주간경향",
-    "[신규] `세무냥이` 불똥 튄 63기 합격자들…이준석 `법에 없는 시험을 또?` — 매일신문",
-    "[신규] '조작 징계' 주장 국힘 전 윤리위원들, 한동훈에 \"사과하겠다\" 만남 제안 — 뉴시스",
-    "[신규] 법관 익명 게시판에 ‘李 대통령 재판 재개’ 얘기까지? — 채널A"
+    "신규 28건, 실패 0건, 13초",
+    "[신규] 美 ‘매치법’ 연내 처리 추진… 삼성전자·SK하이닉스 중국 공장 어쩌나 — 최보식의언론",
+    "[신규] 이재관 의원, 김민석 당대표와 함께 반도체 소부장 기업 현장 목소리 청취! — 시민행정신문",
+    "[신규] 이언주 의원 대표발의 ' 전기차 국내생산세액공제법 ' 국회 재경위 통과 — 시민행정신문",
+    "[신규] 김정재 의원, 경북 성평등·가족정책 공공기관 유치 위한 국회세미나 개최 — 시민행정신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 45949170652,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/45949170652",
-  "request_id": "cron-202611270600",
+  "run_id": 46541592138,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46541592138",
+  "request_id": "cron-202612010000",
   "trigger": "schedule",
-  "started_at": "2026-11-27T15:01:33+09:00",
-  "duration_sec": 16,
+  "started_at": "2026-12-01T09:01:28+09:00",
+  "duration_sec": 13,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 93건"
+      "summary": "검색어 5개에서 335건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 45건 (신규 13건) · 시민행정신문 8건, 뉴시스 4건, 한국사회복지저널 3건"
+      "summary": "오늘 150건 (신규 28건) · 뉴스1 12건, 시민행정신문 10건, 뉴시스 6건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-11-27T15:01:50+09:00"
+  "updated_at": "2026-12-01T09:01:41+09:00"
 }

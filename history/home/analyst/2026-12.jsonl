@@ -1,0 +1,1 @@
+{"automation": "analyst", "run_id": 46522685866, "request_id": "cron-202611302200", "trigger": "schedule", "started_at": "2026-12-01T07:01:26+09:00", "duration_sec": 955, "ok": true, "summary": "미국 · 점검 500건, 관심 3건, 실패 3건, 관심 실패 0건, 후보 198건, 15.9분", "url": "https://github.com/Junjaee/ai-office/actions/runs/46522685866", "recorded_at": "2026-12-01T07:17:22+09:00"}
