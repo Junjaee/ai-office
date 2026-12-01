@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 54건, 실패 0건, 16초",
+  "summary": "신규 17건, 실패 0건, 14초",
   "counts": {
-    "new": 54,
+    "new": 17,
     "failed": 0,
-    "total": 7225
+    "total": 7128
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 54건, 실패 0건, 16초",
-    "[신규] 정적 축출무기 된 '징계 정치'…보복의 수렁에 빠진 거대 양당 — 한국경제",
-    "[신규] 안전공업 참사 9개월…박용갑, 대덕산단 재생사업 선정 총력 — 시민행정신문",
-    "[신규] 수협은행장 인선 해 넘긴다…5차 회의도 불발 — 서울신문",
-    "[신규] 과학기술정보통신부, 인공지능 시대, 단순한 지식 전달을 넘어 혁신으로··· 미래 과학자를 길러내는 과학교사 30명 선정 — 시민행정신문"
+    "신규 17건, 실패 0건, 14초",
+    "[신규] 이준석, 김기현 사퇴 압박에 \"용산에는 한 마디도 못하면서 김 대표 린치\" — JTBC",
+    "[신규] 진보당 \"호남 반도체 재검토 주장하는 개혁신당 규탄\" — KBC광주방송",
+    "[신규] 이기인 개혁신당 비대위원장 단식투쟁장 찾은 유승민 전 의원 — 뉴시스",
+    "[신규] 개혁신당 이기인 단식 2일차…신동욱·유승민 등 격려 — OBS경인TV"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 46641957023,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46641957023",
-  "request_id": "cron-202612011200",
+  "run_id": 46674020111,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46674020111",
+  "request_id": "cron-202612011500",
   "trigger": "schedule",
-  "started_at": "2026-12-01T21:01:30+09:00",
-  "duration_sec": 16,
+  "started_at": "2026-12-02T00:01:24+09:00",
+  "duration_sec": 14,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 183건"
+      "summary": "검색어 5개에서 147건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 312건 (신규 54건) · 시민행정신문 31건, 뉴스1 20건, 연합뉴스 13건"
+      "summary": "오늘 17건 (신규 17건) · 뉴시스 3건, 뉴스1 2건, JTBC 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-01T21:01:47+09:00"
+  "updated_at": "2026-12-02T00:01:39+09:00"
 }
