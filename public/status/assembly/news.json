@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 17건, 실패 0건, 14초",
+  "summary": "신규 24건, 실패 0건, 11초",
   "counts": {
-    "new": 17,
+    "new": 24,
     "failed": 0,
-    "total": 7128
+    "total": 7152
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 17건, 실패 0건, 14초",
-    "[신규] 이준석, 김기현 사퇴 압박에 \"용산에는 한 마디도 못하면서 김 대표 린치\" — JTBC",
-    "[신규] 진보당 \"호남 반도체 재검토 주장하는 개혁신당 규탄\" — KBC광주방송",
-    "[신규] 이기인 개혁신당 비대위원장 단식투쟁장 찾은 유승민 전 의원 — 뉴시스",
-    "[신규] 개혁신당 이기인 단식 2일차…신동욱·유승민 등 격려 — OBS경인TV"
+    "신규 24건, 실패 0건, 11초",
+    "[신규] '조희대 탄핵 반대' 이기인 단식 2일차…국힘 지도부·유승민 격려 방문 — 파이낸셜뉴스",
+    "[신규] 오세훈 \"1주택자에도 세금폭탄…부동산 세제개편안 재검토해야\" — 연합뉴스",
+    "[신규] \"한도 채우는 사람 고작 1.7%\" 우려에도…국회, 월세공제 年 1400만원으로 확대 — 뉴시스",
+    "[신규] 자유기업원 “실거주 중심 부동산 세제, 주거 선택권 제한 우려” … 국회에 재검토 촉구 — 워크투데이"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 46674020111,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46674020111",
-  "request_id": "cron-202612011500",
+  "run_id": 46709782439,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46709782439",
+  "request_id": "cron-202612011800",
   "trigger": "schedule",
-  "started_at": "2026-12-02T00:01:24+09:00",
-  "duration_sec": 14,
+  "started_at": "2026-12-02T03:01:39+09:00",
+  "duration_sec": 11,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 147건"
+      "summary": "검색어 5개에서 173건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 17건 (신규 17건) · 뉴시스 3건, 뉴스1 2건, JTBC 1건"
+      "summary": "오늘 41건 (신규 24건) · 뉴스1 4건, 뉴시스 4건, شبكة تواصل الإخبارية 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-02T00:01:39+09:00"
+  "updated_at": "2026-12-02T03:01:51+09:00"
 }
