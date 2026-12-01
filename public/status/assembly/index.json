@@ -1,6 +1,7 @@
 {
   "automations": [
     "agenda",
+    "broadcast",
     "hscity",
     "lcouncil",
     "mail",
@@ -10,5 +11,5 @@
     "speech",
     "weekend"
   ],
-  "generated_at": "2026-12-01T12:01:42+09:00"
+  "generated_at": "2026-12-01T13:21:44+09:00"
 }
