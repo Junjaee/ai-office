@@ -1,0 +1,73 @@
+name: 방송 출연 기록
+
+# 예약은 여기 적지 않는다 — Cloudflare Worker 가 시계를 맡는다(worker/schedule.ts 의 SCHEDULES 에 한 줄).
+# 530호 캘린더의 방송·라디오·유튜브 출연이 끝나면 그 영상의 자막을 받아 드라이브에 저장한다.
+# 설계: docs/superpowers/specs/2026-12-01-방송-출연-기록-design.md
+on:
+  workflow_dispatch:
+    inputs:
+      request_id:
+        description: "화면에서 누른 요청 id (비워도 됨)"
+        type: string
+        default: ""
+      since:
+        description: "이 날부터의 일정 (YYYY-MM-DD). 비우면 지난 14일"
+        type: string
+        default: ""
+      until:
+        description: "이 날까지의 일정 (YYYY-MM-DD). 비우면 지금"
+        type: string
+        default: ""
+
+# runs API 의 display_title 로 "내가 누른 실행"을 결정적으로 매칭한다 — 바꾸지 말 것
+run-name: ${{ format('broadcast · {0}', inputs.request_id) }}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: broadcast
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: 의존성 설치
+        run: |
+          python --version
+          python -m pip install --quiet --disable-pip-version-check -r automations/requirements.txt
+
+      # 화자 나누기는 Claude 구독(claude -p)으로, 안 되면 Gemini 무료 등급 (automations/common/llm.py)
+      - name: 클로드 설치
+        run: npm install -g @anthropic-ai/claude-code
+
+      - name: git 사용자 설정 (상태 파일 커밋용)
+        run: |
+          git config user.name "ai-office-bot"
+          git config user.email "ai-office-bot@users.noreply.github.com"
+
+      # 로그에는 건수와 오류 종류만 찍는다(공개 저장소). 일정 제목·프로그램 이름·영상 주소·자막은 드라이브와 텔레그램에만.
+      - name: 실행
+        env:
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          CAPTION_TOKEN: ${{ secrets.CAPTION_TOKEN }}
+          NOTICE_530_BOT_TOKEN: ${{ secrets.NOTICE_530_BOT_TOKEN }}
+          NOTICE_530_CHAT_ID: ${{ secrets.NOTICE_530_CHAT_ID }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          REQUEST_ID: ${{ inputs.request_id }}
+          PYTHONUTF8: "1"
+        run: |
+          python -X utf8 automations/broadcast/run_broadcast.py --config automations/broadcast/config.actions.yaml --since "${{ inputs.since }}" --until "${{ inputs.until }}"
