@@ -57,6 +57,8 @@ export async function handleCaption(request: Request, env: CaptionEnv, fetchImpl
 
   const videoId = new URL(request.url).searchParams.get("v") ?? "";
   if (!/^[A-Za-z0-9_-]{11}$/.test(videoId)) return json({ error: "bad_request" }, 400);
+  // 이 요청을 처리한 Cloudflare 위치. 유튜브로 나가는 주소가 위치마다 달라 막히는 비율도 다르다(진단용)
+  const colo = String((request as { cf?: { colo?: unknown } }).cf?.colo ?? "");
 
   try {
     let player: Player = {};
@@ -64,7 +66,7 @@ export async function handleCaption(request: Request, env: CaptionEnv, fetchImpl
       player = await askPlayer(videoId, fetchImpl);
       if (player.playabilityStatus?.status === "OK") break;
     }
-    if (player.playabilityStatus?.status !== "OK") return json({ error: "blocked" }, 503);
+    if (player.playabilityStatus?.status !== "OK") return json({ error: "blocked", colo }, 503);
 
     const track = (player.captions?.playerCaptionsTracklistRenderer?.captionTracks ?? []).find((t) => t.languageCode === "ko");
     if (!track?.baseUrl) return json({ error: "no_captions" }, 404);
@@ -83,6 +85,7 @@ export async function handleCaption(request: Request, env: CaptionEnv, fetchImpl
       lengthSeconds: Number(d.lengthSeconds ?? 0) || 0,
       isLive: Boolean(d.isLiveContent),
       language: "ko",
+      colo,
       segments,
     });
   } catch {

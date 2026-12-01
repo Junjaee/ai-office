@@ -74,7 +74,7 @@ test("LOGIN_REQUIRED 면 세 번까지 다시 부르고, 그래도 안 되면 50
   const f = fake(blockedPlayer);
   const res = await handleCaption(req("9-6kcT2y2xs", "t"), { CAPTION_TOKEN: "t" }, f);
   assert.equal(res.status, 503);
-  assert.deepEqual(await res.json(), { error: "blocked" });
+  assert.deepEqual(await res.json(), { error: "blocked", colo: "" });
   assert.equal(f.calls.filter((c) => c.includes("youtubei/v1/player")).length, 3);
 });
 
@@ -102,4 +102,12 @@ test("모든 응답에 Cache-Control: no-store", async () => {
     await handleCaption(req("9-6kcT2y2xs", "t"), { CAPTION_TOKEN: "t" }, fake(okPlayer, json3)),
   ])
     assert.equal(res.headers.get("Cache-Control"), "no-store");
+});
+
+test("어느 Cloudflare 위치에서 불렀는지(colo)를 응답에 싣는다 — 위치에 따라 유튜브가 막는 비율이 다르다", async () => {
+  const at = (r) => Object.assign(r, { cf: { colo: "ICN" } });
+  const ok = await (await handleCaption(at(req("9-6kcT2y2xs", "t")), { CAPTION_TOKEN: "t" }, fake(okPlayer, json3))).json();
+  assert.equal(ok.colo, "ICN");
+  const blocked = await (await handleCaption(at(req("9-6kcT2y2xs", "t")), { CAPTION_TOKEN: "t" }, fake(blockedPlayer))).json();
+  assert.deepEqual(blocked, { error: "blocked", colo: "ICN" });
 });

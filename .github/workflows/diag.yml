@@ -184,3 +184,28 @@ jobs:
           vi = v.json().get("items", []) if v.status_code == 200 else []
           print("videos HTTP", v.status_code, "| 항목", len(vi), "| duration", bool(vi and (vi[0].get("contentDetails") or {}).get("duration")))
           EOF
+
+      - name: 서버에서 자막 경로(/api/caption)를 부르면 어느 위치의 Worker 가 받고 얼마나 막히나
+        # 이 PC(한국)에서 부르면 받아지는데 GitHub 서버(미국)에서 부르니 전부 막혔다(2026-12-01 첫 실행).
+        # Worker 는 부른 쪽에 가까운 위치에서 돌고, 유튜브로 나가는 주소가 위치마다 다르다. 상태·위치·오류 종류만 찍는다
+        env:
+          CAPTION_TOKEN: ${{ secrets.CAPTION_TOKEN }}
+        run: |
+          python3 - <<'EOF'
+          import collections, os, time, requests
+          tok = (os.environ.get("CAPTION_TOKEN") or "").strip()
+          if not tok:
+              print("토큰 없음"); raise SystemExit(0)
+          seen = collections.Counter()
+          for i in range(12):
+              try:
+                  r = requests.get("https://ai-office.smartjohn-d34.workers.dev/api/caption", params={"v": "9-6kcT2y2xs"},
+                                   headers={"X-Caption-Token": tok}, timeout=60)
+                  d = r.json()
+                  seen[(r.status_code, d.get("colo", "?"), d.get("error") or "ok")] += 1
+              except Exception as e:
+                  seen[("예외", type(e).__name__, "")] += 1
+              time.sleep(3)
+          for key, n in sorted(seen.items(), key=str):
+              print(key, n)
+          EOF
