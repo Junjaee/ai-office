@@ -1,0 +1,245 @@
+"""방송 출연 기록 — do_work 흐름(일정 찾기 → 영상 찾기 → 자막 → 화자 나누기 → 저장·알림).
+
+바깥 세계(캘린더·공식 창구·Worker·클로드·드라이브·텔레그램)는 전부 가짜다. 네트워크 없음.
+"""
+import argparse
+import json
+import sys
+from datetime import datetime, timedelta
+from pathlib import Path
+
+import pytest
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parent))
+sys.path.insert(0, str(HERE.parent.parent / "common"))
+sys.path.insert(0, str(HERE))
+import run_broadcast  # noqa: E402
+from broadcast_calendar import KST  # noqa: E402
+from broadcast_caption import Caption, CaptionBlocked  # noqa: E402
+from broadcast_fakes import FakeDrive  # noqa: E402
+from broadcast_polish import HOST  # noqa: E402
+from broadcast_youtube import Video  # noqa: E402
+from llm import LLMError  # noqa: E402
+from run_broadcast import Deps, notify_text, safe_lines  # noqa: E402
+
+KBS = "UCMLJc_D3jgFcS_48G7i4V0A"
+CFG = {"calendar_id": "cal", "drive_parent_id": "P", "member": "이준석", "lookback_days": 14, "give_up_days": 13,
+       "max_candidates": 2, "caption_base": "https://x", "notify_target": "preview", "tasks": ["find", "caption", "polish", "file"]}
+FOLDER = "P/13. 방송_인터뷰/2026/20261112_KBS 전격시사"
+T = ("2026-11-12T07:30:00+09:00", "2026-11-12T08:00:00+09:00")
+START = datetime(2026, 11, 12, 7, 30, tzinfo=KST)
+SEGS = ((0, "네. 안녕하세요."), (2100, "이준석 의원 나오셨습니다."), (5000, "안녕하세요."), (7000, "부동산 얘기부터"), (9000, "네, 그건"))
+
+
+def ev(id, title, start, end):
+    return {"id": id, "summary": title, "start": {"dateTime": start}, "end": {"dateTime": end}}
+
+
+class FakeLLM:
+    """화자 자리를 물으면 turns, 대목을 물으면 span 을 준다."""
+
+    def __init__(self, error=None, span=None):
+        self.error, self.span, self.calls = error, span, []
+
+    def json(self, *, system, user, schema=None, retries=1):
+        self.calls.append(schema)
+        if self.error:
+            raise self.error
+        if "start_sec" in (schema or {}).get("required", []):
+            return self.span
+        return {"turns": [{"at": 0, "speaker": HOST}, {"at": 2, "speaker": "이준석"}]}
+
+
+def raises(exc):
+    def f(*a, **kw):
+        raise exc() if isinstance(exc, type) else exc
+    return f
+
+
+@pytest.fixture
+def deps():
+    """2026-11-12 10:20. 일정은 전격시사 하나, 채널에는 본편(clip 24분)과 짧은 발췌(short 72초)가 올라와 있다."""
+    d = Deps(events=None, uploads=None, durations=None, caption=None, llm=FakeLLM(), drive=FakeDrive(), notify=None,
+             now=datetime(2026, 11, 12, 10, 20, tzinfo=KST))
+    d.sent, d.caption_calls = [], []
+    d.events = lambda since, until: [ev("a", "KBS1-R 전격시사", *T)]
+    d.uploads = lambda channel, since: [
+        Video("clip", "[전격시사] “…” -이준석 개혁신당 의원", datetime(2026, 11, 12, 7, 58, tzinfo=KST), channel),
+        Video("short", "[전격시사] “…” -이준석 개혁신당 의원", datetime(2026, 11, 12, 8, 5, tzinfo=KST), channel)]
+    lengths = {"clip": 1450, "short": 72}
+    d.durations = lambda videos: [Video(v.video_id, v.title, v.published, v.channel_id, lengths.get(v.video_id, 0)) for v in videos]
+
+    def caption(video_id):
+        d.caption_calls.append(video_id)
+        return Caption(video_id, "제목", "KBS 1라디오", KBS, 1450, SEGS)
+
+    d.caption = caption
+    d.notify = d.sent.append
+    return d
+
+
+def run_once(deps, dry_run=False, since="", until=""):
+    args = argparse.Namespace(dry_run=dry_run, since=since, until=until)
+    return run_broadcast.do_work(CFG, args, lambda m: print(f"  · {m}"), deps)
+
+
+def test_live_broadcast_saved_and_notified(deps):
+    out = run_once(deps)
+    assert deps.drive.path_exists(f"{FOLDER}/다듬은 글.md")
+    assert deps.drive.read(f"{FOLDER}/자막 원본.txt").startswith("[00:00] ")
+    assert "watch?v=clip" in deps.drive.read(f"{FOLDER}/방송 정보.md")
+    assert "**이준석**: 안녕하세요. 부동산 얘기부터 네, 그건" in deps.drive.read(f"{FOLDER}/다듬은 글.md")
+    assert len(deps.sent) == 1 and "KBS 전격시사" in deps.sent[0] and "drive.google.com/drive/folders/" in deps.sent[0]
+    assert "화자를 나눈 글이 있습니다" in deps.sent[0] and "watch?v=clip" in deps.sent[0]
+    assert out["counts"] == {"airings": 1, "saved": 1, "waiting": 0, "failed": 0, "unknown": 0}
+    assert deps.caption_calls == ["clip"]                       # 짧은 영상은 부르지 않는다
+    assert out["tasks"] == {"find": (True, "방송 일정 1건"), "caption": (True, "자막 1건 받음, 0건 대기"),
+                            "polish": (True, "1건 다듬음"), "file": (True, "1건 저장")}
+
+
+def test_second_run_does_nothing(deps):
+    run_once(deps)
+    deps.sent.clear()
+    deps.caption_calls.clear()
+    writes = deps.drive.writes
+    out = run_once(deps)
+    assert deps.sent == [] and deps.caption_calls == [] and out["counts"]["saved"] == 0
+    assert deps.drive.writes == writes and out["lines"] == ["방송 1건 중 저장 0건, 대기 0건, 이미 저장 1건"]
+
+
+def test_caption_blocked_waits_until_give_up_day(deps):
+    deps.caption = raises(CaptionBlocked)
+    assert run_once(deps)["counts"]["waiting"] == 1 and deps.sent == []
+    assert not deps.drive.path_exists(FOLDER)
+    deps.now = START + timedelta(days=13, hours=3)
+    run_once(deps)
+    assert deps.drive.path_exists(f"{FOLDER}/방송 정보.md") and not deps.drive.path_exists(f"{FOLDER}/자막 원본.txt")
+    assert "영상 주소만 남겼습니다" in deps.sent[0] and "watch?v=clip" in deps.sent[0]
+    assert "자막을 받지 못했습니다" in deps.drive.read(f"{FOLDER}/방송 정보.md")
+    run_once(deps)
+    assert len(deps.sent) == 1                                  # 다시 하지 않는다
+
+
+def test_no_video_reports_missing_once(deps):
+    deps.uploads = lambda ch, since: []
+    run_once(deps)
+    assert deps.sent == []
+    deps.now = START + timedelta(days=13, hours=3)
+    run_once(deps)
+    run_once(deps)
+    assert len(deps.sent) == 1 and "찾지 못했습니다" in deps.sent[0]
+
+
+def test_caption_without_member_name_is_rejected(deps):
+    deps.caption = lambda vid: Caption(vid, "제목", "채널", KBS, 1450, ((0, "다른 사람 인터뷰입니다"),))
+    out = run_once(deps)
+    assert out["counts"]["saved"] == 0 and out["counts"]["waiting"] == 1 and deps.sent == []
+
+
+def test_polish_failure_saves_raw_only(deps):
+    deps.llm = FakeLLM(error=LLMError("x"))
+    out = run_once(deps)
+    assert deps.drive.path_exists(f"{FOLDER}/자막 원본.txt") and not deps.drive.path_exists(f"{FOLDER}/다듬은 글.md")
+    assert "자막 원본만 저장했습니다" in deps.sent[0]
+    assert out["counts"]["saved"] == 1 and out["tasks"]["polish"] == (True, "0건 다듬음")
+
+
+def test_notify_failure_is_retried_next_run(deps):
+    tries = []
+
+    def flaky(text):
+        tries.append(text)
+        if len(tries) == 1:
+            raise RuntimeError("telegram")
+        deps.sent.append(text)
+
+    deps.notify = flaky
+    run_once(deps)
+    assert deps.sent == []
+    run_once(deps)
+    assert len(deps.sent) == 1 and "화자를 나눈 글이 있습니다" in deps.sent[0]
+    assert deps.caption_calls == ["clip"]                       # 자막은 다시 받지 않는다
+
+
+def test_unknown_broadcast_notified_once(deps):
+    deps.events = lambda a, b: [ev("u", "9:50 도착) OBS 뉴스 오늘 출연", "2026-11-11T09:50:00+09:00", "2026-11-11T10:30:00+09:00")]
+    out = run_once(deps)
+    run_once(deps)
+    assert len(deps.sent) == 1 and "목록에 없는 방송 일정" in deps.sent[0] and "OBS 뉴스 오늘 출연" in deps.sent[0]
+    assert out["counts"]["unknown"] == 1 and out["counts"]["airings"] == 0
+
+
+def test_two_events_same_show_save_once(deps):                # Review Focus 4
+    deps.events = lambda a, b: [ev("a", "KBS1-R 전격시사", *T), ev("a2", "7:20 도착) KBS1-R 전격시사", *T)]
+    out = run_once(deps)
+    assert out["counts"]["saved"] == 1 and len(deps.drive.folders_under("P/13. 방송_인터뷰/2026")) == 1
+
+
+def test_recorded_show_asks_to_confirm(deps):
+    deps.events = lambda a, b: [ev("r", "[TV조선-청년내일] (4시반 도착)", "2026-11-10T16:30:00+09:00", "2026-11-10T17:30:00+09:00")]
+    run_once(deps)                                             # uploads 는 어느 채널에나 같은 가짜 목록을 준다
+    assert "영상이 맞는지 확인해 주세요" in deps.sent[0]
+    assert "영상이 맞는지 확인해 주세요" in deps.drive.read("P/13. 방송_인터뷰/2026/20261110_TV조선 청년내일/방송 정보.md")
+
+
+def test_full_broadcast_is_clipped_before_polish(deps):
+    """방송 전체 영상(60분 이상)은 의원이 나온 대목만 다듬는다. 자막 원본은 받은 전체를 둔다."""
+    segs = tuple((i * 30_000, f"이준석 의원 말씀 {i}" if 84 <= i < 124 else f"다른 순서 {i}") for i in range(200))
+    deps.uploads = lambda ch, since: [Video("full", "[FULL] 뉴스명당ㅣ이준석 인터뷰", datetime(2026, 11, 12, 7, 15, tzinfo=KST), ch)]
+    deps.durations = lambda vids: [Video(v.video_id, v.title, v.published, v.channel_id, 6000) for v in vids]
+    deps.caption = lambda vid: Caption(vid, "제목", "채널", KBS, 6000, segs)
+    deps.llm = FakeLLM(span={"start_sec": 2520, "end_sec": 3720})
+    run_once(deps)
+    polished = deps.drive.read(f"{FOLDER}/다듬은 글.md")
+    assert "이준석 의원 말씀 84" in polished and "다른 순서 0" not in polished
+    assert "다른 순서 0" in deps.drive.read(f"{FOLDER}/자막 원본.txt")          # 원본은 전체
+
+
+def test_dry_run_writes_nothing(deps):
+    out = run_once(deps, dry_run=True)
+    assert deps.drive.writes == 0 and deps.sent == [] and deps.caption_calls == []
+    assert out["counts"]["airings"] == 1
+
+
+def test_since_until_are_passed_to_calendar(deps):
+    seen = []
+    deps.events = lambda since, until: seen.append((since, until)) or []
+    run_once(deps, since="2026-11-10", until="2026-11-11")
+    assert seen == [(datetime(2026, 11, 10, tzinfo=KST), datetime(2026, 11, 12, tzinfo=KST))]
+    seen.clear()
+    run_once(deps)
+    assert seen == [(deps.now - timedelta(days=14), deps.now)]
+
+
+def test_failure_leaks_nothing(deps, capsys):                 # Review Focus 5
+    deps.caption = raises(RuntimeError("[전격시사] 이준석 개혁신당 의원 9-6kcT2y2xs"))
+    out = run_once(deps)
+    printed = capsys.readouterr().out + json.dumps(out, ensure_ascii=False)
+    for secret in ("전격시사", "KBS", "이준석", "9-6kcT2y2xs", "clip", "youtube"):
+        assert secret not in printed
+    assert out["counts"]["failed"] == 1 and out["tasks"]["caption"][0] is False
+
+
+def test_success_output_has_no_titles(deps, capsys):
+    out = run_once(deps)
+    printed = capsys.readouterr().out + json.dumps(out, ensure_ascii=False)
+    for secret in ("전격시사", "KBS", "이준석", "clip", "youtube", "drive.google"):
+        assert secret not in printed
+
+
+def test_safe_lines_are_counts_only():
+    assert safe_lines({"airings": 2, "saved": 1, "waiting": 1, "failed": 0, "unknown": 0}) == ["방송 2건 중 저장 1건, 대기 1건"]
+    assert safe_lines({"airings": 0, "saved": 0, "waiting": 0, "failed": 0, "unknown": 0}) == ["방송 일정 없음"]
+    assert safe_lines({"airings": 3, "saved": 1, "waiting": 0, "failed": 1, "unknown": 2}) == [
+        "방송 3건 중 저장 1건, 대기 0건, 이미 저장 1건, 실패 1건", "목록에 없는 방송 일정 2건"]
+
+
+def test_notify_text_kinds(deps):
+    from broadcast_calendar import airings
+    from broadcast_programs import load_rules
+    air = airings([ev("a", "KBS1-R 전격시사", *T)], load_rules(HERE.parent / "programs.yaml"), deps.now)[0]
+    assert notify_text("missing", air) == "📻 KBS 전격시사 (11/12) 영상을 찾지 못했습니다. 2주 동안 찾아봤습니다."
+    saved = notify_text("saved", air, Video("vid", "", START, KBS), "FID", polished=False, captioned=False)
+    assert saved.splitlines() == ["📻 KBS 전격시사 (11/12) 저장했습니다", "https://drive.google.com/drive/folders/FID",
+                                  "https://www.youtube.com/watch?v=vid", "자막을 받지 못해 영상 주소만 남겼습니다"]

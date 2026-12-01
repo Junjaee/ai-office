@@ -1,0 +1,405 @@
+"""방송 출연 기록 자동화.
+
+530호 캘린더의 방송·라디오·유튜브 출연이 끝나면 그 영상의 자막을 받아 말한 사람을 나누고,
+드라이브 `01. 의정활동/13. 방송_인터뷰` 에 방송마다 한 폴더씩 저장한 뒤 텔레그램으로 알린다.
+
+사용:
+  python run_broadcast.py                       # 실제 실행 (끝나면 상태 파일 커밋·push)
+  python run_broadcast.py --dry-run             # 받지 않고 판별만(저장·알림·상태 파일 없음)
+  옵션: --config 경로, --since YYYY-MM-DD --until YYYY-MM-DD (기본: 지난 14일)
+
+**공개 저장소라 출력·상태 파일·예외 문구에는 건수만 남긴다.** 일정 제목, 프로그램 이름, 영상 제목·주소,
+자막은 드라이브와 텔레그램에만 간다. 방송 하나를 다루다 난 예외는 종류만 세고 넘어간다.
+설계: docs/superpowers/specs/2026-12-01-방송-출연-기록-design.md
+"""
+from __future__ import annotations
+
+import argparse
+import os
+import sys
+import time
+import traceback
+from dataclasses import dataclass
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from typing import Any, Callable
+
+import yaml
+
+# AI 오피스 공통 모듈 (automations/common): 오류 문구, 상태 보고, 글 생성기
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "common"))
+from errors import to_korean  # noqa: E402
+from llm import LLMError  # noqa: E402
+try:
+    from report_status import report as report_status  # noqa: E402
+except ImportError:  # 보고 모듈이 없으면 보고 없이 동작
+    report_status = None
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from broadcast_calendar import Airing, airings, fetch_events  # noqa: E402
+from broadcast_caption import Caption, CaptionBlocked, NoCaptions, fetch_caption  # noqa: E402
+from broadcast_polish import PolishFailed, find_interview, raw_text, split_speakers  # noqa: E402
+from broadcast_programs import load_rules  # noqa: E402
+from broadcast_store import (  # noqa: E402
+    INFO, POLISHED, RAW, ROOT_NAME, airing_folder, ensure_folder, entry, info_md, load_ledger, put, save_ledger, used_videos,
+)
+from broadcast_youtube import FULL_SEC, Video, candidates, durations, rank, uploads, window  # noqa: E402
+
+KST = timezone(timedelta(hours=9))
+AUTOMATION_ID = "broadcast"
+AUTOMATION_NAME = "방송 출연 기록"
+DEPT = "brand"
+HERE = Path(__file__).resolve().parent
+RECORDED_NOTE = "녹화 방송 — 영상이 맞는지 확인해 주세요"
+NO_CAPTION_NOTE = "자막을 받지 못했습니다"
+
+
+@dataclass
+class Deps:
+    """바깥 세계. 테스트는 가짜를 넣는다."""
+    events: Callable[[datetime, datetime], list[dict]]
+    uploads: Callable[[str, datetime], list[Video]]
+    durations: Callable[[list[Video]], list[Video]]
+    caption: Callable[[str], Caption]
+    llm: Any
+    drive: Any
+    notify: Callable[[str], Any]
+    now: datetime
+
+
+class MissingEnv(RuntimeError):
+    """필요한 환경변수가 없다. 메시지에는 이름만 담는다."""
+
+
+def _env(*names: str) -> list[str]:
+    values = [(os.environ.get(n) or "").strip() for n in names]
+    missing = [n for n, v in zip(names, values) if not v]
+    if missing:
+        raise MissingEnv(f"환경변수 없음: {', '.join(missing)}")
+    return values
+
+
+def build_deps(cfg: dict, dry_run: bool) -> Deps:
+    """환경변수로 실제 바깥 세계를 만든다. 시험 실행은 텔레그램·클로드 없이도 돈다."""
+    import requests
+
+    from google_drive import DriveClient
+    from llm import LLM
+    from telegram_bot import send_message, telegram_env
+
+    sys.path.insert(0, str(HERE.parent / "weekend"))
+    from weekend_calendar import calendar_service
+
+    api_key, caption_token = _env("YOUTUBE_API_KEY", "CAPTION_TOKEN")
+    session = requests.Session()
+    calendar = calendar_service()
+
+    notify: Callable[[str], Any] = lambda text: None  # noqa: E731
+    if not dry_run:
+        chat_key = "NOTICE_530_CHAT_ID" if (cfg.get("notify_target") or "preview") == "group" else "TELEGRAM_CHAT_ID"
+        token, chat = telegram_env(chat_key, "NOTICE_530_BOT_TOKEN")
+        notify = lambda text: send_message(token, chat, text)  # noqa: E731
+
+    return Deps(
+        events=lambda since, until: fetch_events(calendar, cfg["calendar_id"], since, until),
+        uploads=lambda channel, since: uploads(channel, since, api_key, session),
+        durations=lambda videos: durations(videos, api_key, session),
+        caption=lambda video_id: fetch_caption(cfg["caption_base"], caption_token, video_id, session),
+        llm=LLM(["claude_cli", "gemini"]),
+        drive=DriveClient(),
+        notify=notify,
+        now=datetime.now(KST),
+    )
+
+
+def safe_lines(stats: dict) -> list[str]:
+    """공개되는 요약 — 건수만. 일정 제목·프로그램 이름·영상 제목을 넣지 않는다."""
+    if not stats["airings"] and not stats["unknown"]:
+        return ["방송 일정 없음"]
+    lines: list[str] = []
+    if stats["airings"]:
+        line = f"방송 {stats['airings']}건 중 저장 {stats['saved']}건, 대기 {stats['waiting']}건"
+        already = stats["airings"] - stats["saved"] - stats["waiting"] - stats["failed"]
+        if already > 0:
+            line += f", 이미 저장 {already}건"
+        if stats["failed"]:
+            line += f", 실패 {stats['failed']}건"
+        lines.append(line)
+    if stats["unknown"]:
+        lines.append(f"목록에 없는 방송 일정 {stats['unknown']}건")
+    return lines
+
+
+def notify_text(kind: str, airing: Airing, video: Video | None = None, folder_id: str = "", polished: bool = False,
+                captioned: bool = True) -> str:
+    """텔레그램 알림 글. 받는 사람에게만 가므로 프로그램 이름과 주소를 적는다."""
+    name = airing.program.name if airing.program else ""
+    day = f"{airing.start.month}/{airing.start.day}"
+    if kind == "unknown":
+        return f"📻 목록에 없는 방송 일정이 있습니다: {airing.title} ({day}). 프로그램 목록에 더할까요?"
+    if kind == "missing":
+        return f"📻 {name} ({day}) 영상을 찾지 못했습니다. 2주 동안 찾아봤습니다."
+    lines = [f"📻 {name} ({day}) 저장했습니다", f"https://drive.google.com/drive/folders/{folder_id}"]
+    if video is not None:
+        lines.append(f"https://www.youtube.com/watch?v={video.video_id}")
+    if not captioned:
+        lines.append("자막을 받지 못해 영상 주소만 남겼습니다")
+    elif polished:
+        lines.append("화자를 나눈 글이 있습니다")
+    else:
+        lines.append("자막 원본만 저장했습니다")
+    if airing.program is not None and airing.program.recorded:
+        lines.append(RECORDED_NOTE)
+    return "\n".join(lines)
+
+
+def _day(text: str | None) -> datetime | None:
+    text = (text or "").strip()
+    return datetime.strptime(text, "%Y-%m-%d").replace(tzinfo=KST) if text else None
+
+
+class _Run:
+    """한 번의 실행. 기록(ledger)과 건수를 들고 방송을 하나씩 다룬다."""
+
+    def __init__(self, cfg: dict, deps: Deps, progress, dry_run: bool):
+        self.cfg, self.deps, self.progress, self.dry = cfg, deps, progress, dry_run
+        self.member = cfg["member"]
+        self.parent = cfg["drive_parent_id"]
+        self.stats = {"airings": 0, "saved": 0, "waiting": 0, "failed": 0, "unknown": 0}
+        self.captioned = self.polished = 0
+        found = deps.drive.find(self.parent, ROOT_NAME)
+        # 시험 실행은 폴더도 만들지 않는다
+        self.root_id = found["id"] if found else (None if dry_run else ensure_folder(deps.drive, self.parent, ROOT_NAME))
+        self.ledger = load_ledger(deps.drive, self.root_id) if self.root_id else {"version": 1, "events": {}}
+
+    # ── 기록·알림 ──
+    def _save_ledger(self) -> None:
+        if not self.dry:
+            save_ledger(self.deps.drive, self.root_id, self.ledger)
+
+    def _notify_once(self, airing: Airing, kind: str, text: str) -> None:
+        """그 일정에 그 종류의 알림을 한 번만. 보내기에 실패하면 기록하지 않아 다음 실행에서 다시 보낸다."""
+        if self.dry:
+            return
+        e = entry(self.ledger, airing.event_id)
+        if kind in e["notified"]:
+            return
+        try:
+            self.deps.notify(text)
+        except Exception as exc:  # noqa: BLE001 - 알림이 안 가도 저장은 끝난 것이다
+            self.progress(f"알림 1건 실패 — {type(exc).__name__} (다음 실행에서 다시 보냄)")
+            return
+        e["notified"].append(kind)
+        self._save_ledger()
+
+    # ── 방송 하나 ──
+    def unknown(self, airing: Airing) -> None:
+        self.stats["unknown"] += 1
+        self._notify_once(airing, "unknown", notify_text("unknown", airing))
+
+    def handle(self, airing: Airing) -> None:
+        self.stats["airings"] += 1
+        e = self.ledger["events"].get(airing.event_id) or {}
+        if e.get("saved_at"):                                   # 끝난 방송 — 못 보낸 알림만 다시
+            video = Video(e["video_id"], "", airing.start, "") if e.get("video_id") else None
+            self._notify_once(airing, "saved", notify_text("saved", airing, video, e.get("folder_id", ""),
+                                                           bool(e.get("polished")), bool(e.get("captioned", True))))
+            return
+        if "missing" in e.get("notified", []):                  # 못 찾았다고 이미 알렸다
+            return
+
+        giving_up = self.deps.now - airing.start >= timedelta(days=int(self.cfg.get("give_up_days", 13)))
+        ranked = self._find_videos(airing)
+        if self.dry:
+            self.progress(f"시험 실행 — 영상 후보 {len(ranked)}개")
+            self.stats["waiting"] += 1
+            return
+
+        video, caption = self._fetch_caption(ranked)
+        if caption is None:
+            if giving_up and video is not None:                 # 영상은 찾았다 — 주소만이라도 남긴다
+                self._save(airing, video, None, None)
+            else:
+                if giving_up:
+                    self._notify_once(airing, "missing", notify_text("missing", airing))
+                self.stats["waiting"] += 1
+            return
+        self.captioned += 1
+        self._save(airing, video, caption, self._polish(airing, video, caption))
+
+    def _find_videos(self, airing: Airing) -> list[Video]:
+        since = window(airing)[0]
+        seen: dict[str, Video] = {}
+        for channel in airing.program.channels:
+            for v in self.deps.uploads(channel, since):
+                seen.setdefault(v.video_id, v)
+        picked = candidates(airing, list(seen.values()), self.member, used_videos(self.ledger))
+        if not picked:
+            return []
+        return rank(self.deps.durations(picked))[: int(self.cfg.get("max_candidates", 2))]
+
+    def _fetch_caption(self, ranked: list[Video]) -> tuple[Video | None, Caption | None]:
+        """고른 순서대로 자막을 받는다. (영상, 자막) — 자막을 못 받았으면 (찾은 영상 또는 None, None)."""
+        fallback: Video | None = None
+        for video in ranked:
+            try:
+                caption = self.deps.caption(video.video_id)
+            except (NoCaptions, CaptionBlocked):
+                fallback = fallback or video
+                continue
+            if self.member not in caption.text:                 # 의원이 안 나오는 영상 — 이 후보는 버린다
+                continue
+            return video, caption
+        return fallback, None
+
+    def _polish(self, airing: Airing, video: Video, caption: Caption) -> str | None:
+        """말한 사람을 나눈 글. 안 되면 None(원본만 저장한다)."""
+        try:
+            segments = caption.segments
+            if max(video.length_sec, caption.length_sec) >= FULL_SEC:       # 방송 전체 — 의원이 나온 대목만
+                hint = int((airing.start - video.published).total_seconds() // 60) if video.published < airing.start else -1
+                segments = find_interview(caption, self.member, hint, self.deps.llm)
+            text = split_speakers(segments, self.member, self.deps.llm)
+        except (PolishFailed, LLMError) as exc:
+            self.progress(f"화자 나누기 1건 실패 — {type(exc).__name__}")
+            return None
+        self.polished += 1
+        return text
+
+    def _save(self, airing: Airing, video: Video, caption: Caption | None, polished: str | None) -> None:
+        drive, now = self.deps.drive, self.deps.now
+        folder = airing_folder(drive, self.parent, airing)
+        if caption is not None:
+            put(drive, folder, RAW, raw_text(caption.segments) + "\n")       # 받은 자막 전체(방송 전체 영상이어도)
+        if polished:
+            head = f"# {airing.program.name} ({airing.start:%Y-%m-%d})\n\n"
+            put(drive, folder, POLISHED, head + polished + "\n", "text/markdown")
+        note = NO_CAPTION_NOTE if caption is None else (RECORDED_NOTE if airing.program.recorded else "")
+        put(drive, folder, INFO, info_md(airing, video, now, bool(polished), note), "text/markdown")
+
+        e = entry(self.ledger, airing.event_id)
+        e.update(video_id=video.video_id, saved_at=now.isoformat(timespec="seconds"), polished=bool(polished),
+                 captioned=caption is not None, folder_id=folder)
+        self._save_ledger()                                     # 알림보다 먼저 — 알림이 실패해도 다시 받지 않는다
+        self.stats["saved"] += 1
+        self._notify_once(airing, "saved", notify_text("saved", airing, video, folder, bool(polished), caption is not None))
+
+
+# ───────────────────────── 여기만 채운다 ─────────────────────────
+
+def do_work(cfg: dict, args: argparse.Namespace, progress, deps: Deps | None = None) -> dict:
+    """캘린더의 끝난 방송 일정마다: 영상 찾기 → 자막 받기 → 화자 나누기 → 저장·알림.
+
+    기록 파일이 깨져 있거나 캘린더·환경변수가 안 되면 예외를 그대로 던진다(전체 실패).
+    방송 하나를 다루다 난 예외는 여기서 잡아 종류만 세고 다음 방송으로 간다 — 예외 문구에 제목이 섞일 수 있다.
+    """
+    dry_run = bool(getattr(args, "dry_run", False))
+    deps = deps or build_deps(cfg, dry_run)
+    since = _day(getattr(args, "since", "")) or deps.now - timedelta(days=int(cfg.get("lookback_days", 14)))
+    until_day = _day(getattr(args, "until", ""))
+    until = until_day + timedelta(days=1) if until_day else deps.now
+
+    rules = load_rules(HERE / "programs.yaml")
+    found = airings(deps.events(since, until), rules, deps.now)
+    run = _Run(cfg, deps, progress, dry_run)
+    for airing in found:
+        if airing.program is None:
+            run.unknown(airing)
+            continue
+        try:
+            run.handle(airing)
+        except Exception as exc:  # noqa: BLE001 - 한 방송이 실패해도 나머지는 한다. 문구는 찍지 않는다(제목이 섞일 수 있다)
+            run.stats["failed"] += 1
+            progress(f"방송 1건 실패 — {type(exc).__name__}")
+
+    s = run.stats
+    ok = s["failed"] == 0
+    find_note = f"방송 일정 {s['airings']}건" + (f", 목록에 없는 방송 {s['unknown']}건" if s["unknown"] else "")
+    return {
+        "counts": dict(s),
+        "lines": safe_lines(s),
+        "tasks": {
+            "find": (True, find_note),
+            "caption": (ok, f"자막 {run.captioned}건 받음, {s['waiting']}건 대기"),
+            "polish": (True, f"{run.polished}건 다듬음"),
+            "file": (ok, f"{s['saved']}건 저장"),
+        },
+    }
+
+
+# ───────────────────────── 아래는 템플릿 그대로 ─────────────────────────
+
+def parse_args(argv: list[str]) -> argparse.Namespace:
+    p = argparse.ArgumentParser(description=AUTOMATION_NAME)
+    p.add_argument("--dry-run", action="store_true", help="받지 않고 판별만 (저장·알림·상태 파일 없음)")
+    p.add_argument("--config", default=str(HERE / "config.actions.yaml"), help="설정 파일 경로")
+    p.add_argument("--since", default="", help="이 날부터의 일정 (YYYY-MM-DD, 기본: 지난 14일)")
+    p.add_argument("--until", default="", help="이 날까지의 일정 (YYYY-MM-DD, 기본: 지금)")
+    return p.parse_args(argv)
+
+
+def load_config(path: str) -> dict:
+    with open(path, encoding="utf-8") as f:
+        return yaml.safe_load(f) or {}
+
+
+def build_summary(counts: dict, elapsed_sec: float) -> str:
+    """카드 부제 한 줄 — 건수와 걸린 시간."""
+    took = f"{elapsed_sec / 60:.1f}분" if elapsed_sec >= 60 else f"{int(elapsed_sec)}초"
+    return ", ".join(safe_lines(counts) + [took])
+
+
+def build_tasks(cfg: dict, task_results: dict) -> list[dict]:
+    """상태 JSON v2 의 tasks[]. 설정 `tasks:` 에 있는 id 만 만든다(원천은 app/workspaces/assembly.ts)."""
+    out: list[dict] = []
+    for tid in cfg.get("tasks") or []:
+        ok, text = task_results.get(tid, (True, ""))
+        out.append({"id": tid, "status": "done" if ok else "error", "summary": text})
+    return out
+
+
+def _report(cfg: dict, **kw) -> None:
+    """office_repo 가 설정돼 있고 보고 모듈이 있을 때만 상태 파일을 쓰고 push 한다."""
+    repo = (cfg.get("office_repo") or "").strip()
+    if repo and report_status:
+        report_status(repo, automation_id=AUTOMATION_ID, name=AUTOMATION_NAME, dept=DEPT,
+                      next_run=cfg.get("next_run", ""), link=cfg.get("result_link", ""),
+                      workspace=cfg.get("office_workspace", "assembly"), **kw)
+
+
+def run(argv: list[str], work=None) -> int:
+    """실행. 실패해도 상태 파일에 한국어 원인을 남긴 뒤 1 을 돌려준다. dry-run 은 보고하지 않는다."""
+    args = parse_args(argv)
+    cfg = load_config(args.config)
+    started_at = datetime.now(KST).isoformat(timespec="seconds")
+    started = time.monotonic()
+    work = work or do_work
+    progress = lambda m: print(f"  · {m}")  # noqa: E731
+
+    try:
+        result = work(cfg, args, progress)
+    except Exception as exc:  # noqa: BLE001 - 원인을 상태 파일에 남기고 실패로 끝낸다
+        traceback.print_exc()
+        summary = to_korean(exc)
+        detail = f"{type(exc).__name__}: {str(exc)[:300]}"
+        print(f"{summary} ({detail})", file=sys.stderr)
+        if not args.dry_run:
+            _report(cfg, ok=False, summary=summary, log_lines=[summary, detail],
+                    started_at=started_at, duration_sec=int(time.monotonic() - started))
+        return 1
+
+    counts = dict(result.get("counts") or {})
+    lines = list(result.get("lines") or [])
+    task_results = dict(result.get("tasks") or {})
+    ok = counts.get("failed", 0) == 0 and all(v[0] for v in task_results.values())
+    summary = build_summary(counts, time.monotonic() - started)
+    print(summary)
+    if not args.dry_run:
+        _report(cfg, ok=ok, summary=summary, counts=counts, log_lines=[summary] + lines[:4],
+                tasks=build_tasks(cfg, task_results), started_at=started_at,
+                duration_sec=int(time.monotonic() - started))
+    return 0 if ok else 1
+
+
+if __name__ == "__main__":
+    sys.exit(run(sys.argv[1:]))

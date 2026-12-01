@@ -1,0 +1,31 @@
+# 방송 출연 기록 — GitHub Actions 실행용 설정. 비밀값은 여기 두지 않고 환경변수(GitHub Secrets)로 받는다.
+#   GOOGLE_CLIENT_ID / GOOGLE_CLIENT_SECRET / GOOGLE_REFRESH_TOKEN  캘린더·드라이브
+#   YOUTUBE_API_KEY                                                유튜브 공식 창구(영상 목록·길이)
+#   CAPTION_TOKEN                                                  자막 경로(/api/caption) 열쇠 — Cloudflare Worker 에도 같은 값
+#   NOTICE_530_BOT_TOKEN + TELEGRAM_CHAT_ID(개인) / NOTICE_530_CHAT_ID(단체방)
+#   CLAUDE_CODE_OAUTH_TOKEN (없으면 GEMINI_API_KEY)                 화자 나누기
+# 프로그램 목록은 programs.yaml. 설계: docs/superpowers/specs/2026-12-01-방송-출연-기록-design.md
+
+calendar_id: "1cad154d55cbc50b2d6f7205d0e583e845c725d89a89177461c814662e6815c2@group.calendar.google.com"   # 530호 일정 (비공개)
+drive_parent_id: "1v4HQgeaGstU3Arwr7Kr5D7uUYzk5Amdp"   # 01. 의정활동 — 그 아래 "13. 방송_인터뷰" 를 만든다
+member: "이준석"            # 영상 제목과 자막에 이 이름이 있어야 그 방송의 영상으로 본다
+
+lookback_days: 14           # 지난 며칠의 일정을 보나. 녹화 방송이 전파를 타기까지의 여유다
+give_up_days: 13            # 이만큼 지났는데 못 끝냈으면 마지막으로 정리한다(14일 뒤에는 조회 범위 밖)
+max_candidates: 2           # 방송 하나에 자막을 받아 볼 영상 수(유튜브가 절반쯤 막아 아껴 쓴다)
+caption_base: "https://ai-office.smartjohn-d34.workers.dev"
+
+# 알림 받는 곳: preview = 개인 대화방(TELEGRAM_CHAT_ID), group = 530 단체방(NOTICE_530_CHAT_ID).
+# 결과를 확인한 뒤 group 으로 바꾼다(회의 발언 요약과 같은 방식).
+notify_target: preview
+
+# 결과물 위치 (있으면 카드에 "결과 폴더 열기" 버튼)
+result_link: ""
+
+# 상태 보고: 저장소 루트(체크아웃 위치)에 커밋
+office_repo: "."
+office_workspace: "assembly"   # 상태 파일을 쓸 사무실 (public/status/<id>/)
+next_run: "하루 4번 (10·13·18·22시)"
+
+# 화면의 직원(하위 작업) id. 원천은 app/workspaces/assembly.ts 의 automations[].tasks[] (테스트로 일치 강제)
+tasks: [find, caption, polish, file]
