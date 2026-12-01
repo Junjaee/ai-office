@@ -3,40 +3,40 @@
   "dept": "research",
   "ok": false,
   "running": false,
-  "summary": "신규 452건, 교체 0건, 실패 3건, 196.2분",
+  "summary": "신규 302건, 교체 0건, 실패 5건, 192.7분",
   "counts": {
-    "new": 452,
+    "new": 302,
     "replaced": 0,
-    "failed": 3,
-    "total": 17165
+    "failed": 5,
+    "total": 12232
   },
   "next_run": "매일 02:00",
   "log": [
-    "신규 452건, 교체 0건, 실패 3건, 196.2분",
-    "[신규] 서울특별시의회 제12대/제340회/본회의_제3차_2026-11-18.txt",
+    "신규 302건, 교체 0건, 실패 5건, 192.7분",
     "[신규] 서울특별시의회 제12대/제340회/행정자치위원회_제1차_2026-11-04.txt",
-    "[신규] 서울특별시의회 제12대/제340회/보건복지위원회행정사무감사_2026-11-05.txt",
-    "[신규] 서울특별시의회 제12대/제340회/주택공간위원회행정사무감사_2026-11-04.txt"
+    "[신규] 서울특별시의회 제12대/제340회/기획경제위원회_제1차_2026-11-02.txt",
+    "[신규] 서울특별시의회 제12대/제340회/기획경제위원회_제5차_2026-11-30.txt",
+    "[신규] 서울특별시의회 제12대/제340회/도시계획균형위원회_제4차_2026-11-30.txt"
   ],
   "link": "https://drive.google.com/drive/folders/10Pf9m4v1R08Znthq4wrhw5g-yv4szs3S",
-  "run_id": 46468445098,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46468445098",
-  "request_id": "cron-202611301700",
+  "run_id": 46698090285,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46698090285",
+  "request_id": "cron-202612011700",
   "trigger": "schedule",
-  "started_at": "2026-12-01T02:01:28+09:00",
-  "duration_sec": 11773,
+  "started_at": "2026-12-02T02:01:24+09:00",
+  "duration_sec": 11562,
   "tasks": [
     {
       "id": "scan",
       "status": "error",
-      "summary": "의회 4/5곳 확인, 회의록 17067건"
+      "summary": "의회 3/5곳 확인, 회의록 12157건"
     },
     {
       "id": "fetch",
       "status": "error",
-      "summary": "신규 452건, 교체 0건"
+      "summary": "신규 302건, 교체 0건"
     }
   ],
   "id": "lcouncil",
-  "updated_at": "2026-12-01T05:17:42+09:00"
+  "updated_at": "2026-12-02T05:14:07+09:00"
 }
