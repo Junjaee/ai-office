@@ -3,37 +3,40 @@
   "dept": "research",
   "ok": true,
   "running": false,
-  "summary": "신규 0건, 취소 0건, 건너뜀 0건, 대기 0건, 실패 0건, 0초",
+  "summary": "신규 1건, 취소 1건, 건너뜀 0건, 대기 0건, 실패 0건, 4초",
   "counts": {
-    "new": 0,
-    "replaced": 0,
+    "new": 1,
+    "replaced": 1,
     "skip": 0,
     "wait": 0,
     "failed": 0
   },
   "next_run": "6시간마다",
   "log": [
-    "신규 0건, 취소 0건, 건너뜀 0건, 대기 0건, 실패 0건, 0초"
+    "신규 1건, 취소 1건, 건너뜀 0건, 대기 0건, 실패 0건, 4초",
+    "[탭 생성] '2026년 12월' — '샘플(매월복사)' 을 복사했어요",
+    "[추가] 2026년 12월 1건",
+    "[취소삭제] 2026년 12월 1건"
   ],
   "link": "https://docs.google.com/spreadsheets/d/1A36RI04614y4ZPGE01gRVy_aIIoblg1XPVErcfNtzkg/edit",
-  "run_id": 46541595906,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46541595906",
-  "request_id": "cron-202612010000",
+  "run_id": 46581412628,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46581412628",
+  "request_id": "cron-202612010513",
   "trigger": "schedule",
-  "started_at": "2026-12-01T09:01:25+09:00",
-  "duration_sec": 0,
+  "started_at": "2026-12-01T14:14:32+09:00",
+  "duration_sec": 4,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "메일 0건 확인, 결제 0건"
+      "summary": "메일 2건 확인, 결제 2건"
     },
     {
       "id": "sheet",
       "status": "done",
-      "summary": "추가 0 · 취소 0 · 건너뜀 0"
+      "summary": "추가 1 · 취소 1 · 건너뜀 0 · 새 탭 1"
     }
   ],
   "id": "ledger",
-  "updated_at": "2026-12-01T09:01:26+09:00"
+  "updated_at": "2026-12-01T14:14:37+09:00"
 }
