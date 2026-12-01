@@ -93,8 +93,17 @@ def test_rank_drops_shorts_prefers_clip_then_longest():
     assert [x.video_id for x in got] == ["clip", "clip2", "full"]
 
 
-def test_rank_tie_is_no_decision():
-    assert rank([v("a", "", dt(11, 12, 8, 0), 1450), v("b", "", dt(11, 12, 8, 1), 1450)]) == []
+def test_rank_same_length_takes_the_earlier_upload():      # 같은 녹화를 두 번 올린 것 — 포기하지 않는다(소급 실측)
+    got = rank([v("b", "", dt(11, 12, 8, 1), 1450), v("a", "", dt(11, 12, 8, 0), 1450)])
+    assert [x.video_id for x in got] == ["a", "b"]
+
+
+def test_rank_prefers_clips_published_on_the_airing_day():
+    """다음 날 같은 프로그램에 올라온, 의원을 다룬 더 긴 영상이 그 방송의 기록이 되면 안 된다(2026-01-13 전격시사 실측)."""
+    got = rank([v("nextday", "", dt(11, 13, 8, 38), 1701), v("real", "", dt(11, 12, 8, 0), 1566)], dt(11, 12, 7, 30))
+    assert [x.video_id for x in got] == ["real", "nextday"]
+    late = rank([v("nextday", "", dt(11, 13, 0, 20), 1701)], dt(11, 12, 23, 0))     # 당일 것이 없으면 그대로
+    assert [x.video_id for x in late] == ["nextday"]
 
 
 def test_rank_unknown_length_is_dropped():

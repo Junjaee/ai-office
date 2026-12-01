@@ -48,7 +48,7 @@ from broadcast_store import (  # noqa: E402
     save_ledger, used_videos,
 )
 from broadcast_youtube import (  # noqa: E402
-    FULL_SEC, Video, candidates, channel_search, details, durations, rank, uploads, window,
+    FULL_SEC, Video, candidates, channel_search, details, durations, rank, search_window, uploads, window,
 )
 
 KST = timezone(timedelta(hours=9))
@@ -68,7 +68,7 @@ class Deps:
     """바깥 세계. 테스트는 가짜를 넣는다."""
     events: Callable[[datetime, datetime], list[dict]]
     uploads: Callable[[str, datetime], list[Video]]
-    search: Callable[[str, str], list[Video]]          # (채널, 검색어) → 영상들. 지난 방송 소급 때만
+    search: Callable[..., list[Video]]                 # (채널, 검색어[, 부터, 까지]) → 영상들. 지난 방송 소급 때만
     durations: Callable[[list[Video]], list[Video]]
     caption: Callable[[str], Caption]
     llm: Any
@@ -114,6 +114,12 @@ def build_deps(cfg: dict, dry_run: bool) -> Deps:
     session = requests.Session()
     calendar = calendar_service()
 
+    def search(channel: str, query: str, after: datetime | None = None, before: datetime | None = None) -> list[Video]:
+        """날짜를 안 주면 채널 안 검색(한도 없음, 관련도순 500개), 주면 공식 창구의 검색(100단위, 그 기간 전부)."""
+        ids = (channel_search(channel, query) if after is None
+               else search_window(channel, query, after, before, api_key, session))
+        return details(ids, api_key, session)
+
     notify: Callable[[str], Any] = lambda text: None  # noqa: E731
     if not dry_run:
         token, chat = telegram_env(chat_env_key(cfg), "NOTICE_530_BOT_TOKEN")
@@ -122,7 +128,7 @@ def build_deps(cfg: dict, dry_run: bool) -> Deps:
     return Deps(
         events=lambda since, until: fetch_events(calendar, cfg["calendar_id"], since, until),
         uploads=lambda channel, since: uploads(channel, since, api_key, session),
-        search=lambda channel, query: details(channel_search(channel, query), api_key, session),
+        search=search,
         durations=lambda videos: durations(videos, api_key, session),
         caption=lambda video_id: fetch_caption(cfg["caption_base"], caption_token, video_id, session),
         llm=LLM(["claude_cli", "gemini"]),
@@ -268,8 +274,11 @@ class _Run:
         self.captioned += 1
         self._save(airing, video, caption, self._polish(airing, video, caption))
 
+    def _old(self, airing: Airing) -> bool:
+        return self.manual and self.deps.now - airing.start > timedelta(days=SEARCH_AFTER_DAYS)
+
     def _channel_videos(self, airing: Airing, channel: str) -> list[Video]:
-        if self.manual and self.deps.now - airing.start > timedelta(days=SEARCH_AFTER_DAYS):
+        if self._old(airing):
             key = (channel, airing.program.name)
             if key not in self.pools:                           # 프로그램마다 한 번만 찾는다
                 self.pools[key] = self.deps.search(channel, f"{self.member} {airing.program.aliases[0]}")
@@ -284,10 +293,17 @@ class _Run:
         day = airing.start.replace(hour=0, minute=0, second=0, microsecond=0)
         later = [d for d in self.days.get(airing.program.name, ()) if d > day]
         before = min(later) if later and not airing.program.recorded else None
-        picked = candidates(airing, list(seen.values()), self.member, used_videos(self.ledger) - {own}, before)
+        used = used_videos(self.ledger) - {own}
+        picked = candidates(airing, list(seen.values()), self.member, used, before)
+        if not picked and self._old(airing):                    # 채널 안 검색에 안 잡혔다 — 그 날짜로 좁혀 한 번 더
+            for channel in airing.program.channels:
+                for v in self.deps.search(channel, self.member, *window(airing)):
+                    seen.setdefault(v.video_id, v)
+            picked = candidates(airing, list(seen.values()), self.member, used, before)
         if not picked:
             return []
-        return rank(self.deps.durations(picked))[: int(self.cfg.get("max_candidates", 2))]
+        start = None if airing.program.recorded else airing.start
+        return rank(self.deps.durations(picked), start)[: int(self.cfg.get("max_candidates", 2))]
 
     def _fetch_caption(self, ranked: list[Video]) -> tuple[Video | None, Caption | None, bool]:
         """고른 순서대로 자막을 받는다. (영상, 자막, 확정) — 자막을 못 받았으면 (찾은 영상 또는 None, None, 확정).

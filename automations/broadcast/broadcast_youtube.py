@@ -11,7 +11,7 @@ from __future__ import annotations
 
 import re
 from dataclasses import dataclass, replace
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from urllib.parse import quote
 
 import requests
@@ -107,6 +107,19 @@ def channel_search(channel_id: str, query: str, limit: int = 600) -> list[str]:
     return [e["id"] for e in info.get("entries") or [] if e and e.get("id")]
 
 
+def search_window(channel_id: str, query: str, after: datetime, before: datetime, api_key: str, session) -> list[str]:
+    """공식 창구의 검색 — 그 채널에 그 기간에 올라온, 검색어에 맞는 영상 id 들(50개까지).
+
+    한 번에 100단위(하루 한도 1만)라 아껴 쓴다: 채널 안 검색이 놓친 방송에만. 채널 안 검색은 관련도순 500개까지만
+    줘서, 영상이 많은 채널에서는 빠지는 날이 있다(2026-12-01 실측: 뉴스쇼 2024-09-05 는 여기서만 나왔다).
+    """
+    stamp = lambda d: d.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")  # noqa: E731
+    data = _get(session, "search", {"part": "id", "channelId": channel_id, "q": query, "type": "video", "order": "date",
+                                    "publishedAfter": stamp(after), "publishedBefore": stamp(before), "maxResults": 50,
+                                    "key": api_key}, "영상 검색")
+    return [it["id"]["videoId"] for it in data.get("items") or [] if (it.get("id") or {}).get("videoId")]
+
+
 def details(ids: list[str], api_key: str, session) -> list[Video]:
     """영상 id 들 → 제목·게시 시각·길이(50개에 1단위). 지워졌거나 비공개가 된 영상은 빠진다."""
     out: list[Video] = []
@@ -171,15 +184,15 @@ def candidates(airing: Airing, videos: list[Video], member: str, used: set[str],
     return named or picked
 
 
-def rank(videos: list[Video]) -> list[Video]:
-    """고를 순서: 10분 미만은 빼고, 출연분만 자른 영상(60분 미만)을 방송 전체보다 먼저, 그 안에서는 긴 것부터.
+def rank(videos: list[Video], start: datetime | None = None) -> list[Video]:
+    """고를 순서: 10분 미만은 빼고, 출연분만 자른 영상(60분 미만)을 방송 전체보다 먼저.
 
-    맨 앞 둘이 같은 쪽이고 길이도 같으면 어느 것이 본편인지 알 수 없다 — 빈 목록(이번에는 고르지 않는다).
+    같은 쪽에서는 방송한 날(start 의 날짜)에 올라온 것을 먼저 — 다음 날 같은 프로그램이 의원을 다룬 더 긴 영상을
+    올리면 그것이 뽑혔다(2026-01-13 전격시사 실측). 그다음 긴 것부터, 길이가 초까지 같으면 먼저 올라온 것부터
+    (같은 녹화를 두 번 올린 것이다 — 전에는 "어느 것인지 모른다"며 고르지 않아 그 방송을 영영 못 받았다).
+    start 를 안 주면(녹화 방송 — 방송일을 모른다) 날짜는 보지 않는다.
     """
+    day = start.date() if start else None
     kept = [v for v in videos if v.length_sec >= MIN_SEC]
-    ordered = sorted(kept, key=lambda v: (v.length_sec >= FULL_SEC, -v.length_sec))
-    if len(ordered) >= 2:
-        a, b = ordered[0], ordered[1]
-        if a.length_sec == b.length_sec and (a.length_sec >= FULL_SEC) == (b.length_sec >= FULL_SEC):
-            return []
-    return ordered
+    return sorted(kept, key=lambda v: (v.length_sec >= FULL_SEC, day is not None and v.published.date() != day,
+                                       -v.length_sec, v.published))

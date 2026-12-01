@@ -352,7 +352,12 @@ def old(deps):
     deps.uploads = raises(AssertionError("오래된 방송에 올린 영상 목록을 넘기면 안 된다"))
     deps.searches = []
 
-    def search(channel, query):
+    deps.dated = []
+
+    def search(channel, query, after=None, before=None):
+        if after is not None:                                   # 날짜를 준 검색(공식 창구, 한 번에 100단위)
+            deps.dated.append((channel, query, f"{after:%m-%d}", f"{before:%m-%d}"))
+            return []
         deps.searches.append((channel, query))
         return [Video("oldclip", "[전격시사] 이준석 의원", datetime(2025, 3, 11, 8, 10, tzinfo=KST), channel, 1450)]
 
@@ -369,6 +374,22 @@ def test_old_airing_is_found_by_channel_search(old):
     out = backfill(old)
     assert out["counts"]["saved"] == 1 and "watch?v=oldclip" in old.drive.read(f"{OLD_FOLDER}/방송 정보.md")
     assert old.searches == [(KBS, "이준석 전격시사")]
+
+
+def test_dated_search_is_the_second_chance(old):
+    """채널 안 검색은 관련도순 500개까지만 준다. 거기 없는 방송은 그 날짜로 좁혀 공식 창구에 한 번 더 묻는다."""
+    old.events = lambda a, b: [ev("o2", "KBS1-R 전격시사", "2025-03-20T07:30:00+09:00", "2025-03-20T08:00:00+09:00")]
+    found = Video("dated", "[전격시사] 이준석 의원", datetime(2025, 3, 20, 8, 10, tzinfo=KST), KBS, 1450)
+    plain = old.search
+    old.search = lambda ch, q, after=None, before=None: [found] if after is not None else plain(ch, q)
+    old.durations = _lengths({"dated": 1450})
+    assert backfill(old)["counts"]["saved"] == 1
+    assert _led(old)["o2"]["video_id"] == "dated"
+
+
+def test_dated_search_is_not_used_when_channel_search_found_it(old):
+    backfill(old)
+    assert old.dated == []
 
 
 def test_channel_search_runs_once_per_show(old):
