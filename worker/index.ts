@@ -1,4 +1,4 @@
-/** Cloudflare Worker 진입점 — /api/run · /api/status · /api/history · /api/review · /api/live · /api/stock 만 직접 처리하고 나머지는 vinext 에 넘긴다. */
+/** Cloudflare Worker 진입점 — /api/run · /api/status · /api/history · /api/review · /api/live · /api/stock · /api/speech · /api/caption 만 직접 처리하고 나머지는 vinext 에 넘긴다. */
 import { handleImageOptimization, DEFAULT_DEVICE_SIZES, DEFAULT_IMAGE_SIZES } from "vinext/server/image-optimization";
 import handler from "vinext/server/app-router-entry";
 import { WORKSPACES } from "../app/workspaces/index";
@@ -7,6 +7,7 @@ import { createRunApiStores, handleHistory, handleReview, handleRun, handleStatu
 import { handleLive, type R2Like } from "./live.ts";
 import { handleStock } from "./stock.ts";
 import { handleSpeechState, hasMarker, speechNext } from "./speech-state.ts";
+import { handleCaption } from "./caption.ts";
 import { SPEECH_WORKFLOW, activeChannels, fetchMeetings, isRunning, shouldWakeSpeech } from "./webcast.ts";
 import { kstDateKey } from "./run-api.ts";
 import { LEDGER_WATCH_JOB, MAIL_JOB, SCHEDULES, cronRequestId, dueJobs } from "./schedule.ts";
@@ -27,6 +28,8 @@ interface Env {
   LIVE?: R2Like;
   /** 그 자동화가 /api/live 에 보낼 때 쓰는 비밀 토큰(Cloudflare Secret / .dev.vars). 값은 응답·로그에 내보내지 않는다 */
   LIVE_TOKEN?: string;
+  /** 자막 경로(/api/caption) 열쇠 — 없으면 그 경로는 항상 401 (worker/caption.ts) */
+  CAPTION_TOKEN?: string;
   IMAGES?: {
     input(stream: ReadableStream): {
       transform(options: Record<string, unknown>): {
@@ -101,6 +104,9 @@ const worker = {
       const body = await speechNext(env as unknown as Record<string, unknown>, fetch, Date.now());
       return new Response(JSON.stringify(body), { headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
     }
+
+    // 방송 출연 기록: 유튜브 자동 자막(토큰 필수)
+    if (url.pathname === "/api/caption") return handleCaption(request, env);
 
     if (url.pathname === "/_vinext/image") {
       const allowedWidths = [...DEFAULT_DEVICE_SIZES, ...DEFAULT_IMAGE_SIZES];
