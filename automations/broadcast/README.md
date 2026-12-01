@@ -66,14 +66,14 @@ python -m yt_dlp "ytsearch3:<프로그램 이름> 이준석" --flat-playlist --p
 
 ## 설정과 비밀값
 
-`config.actions.yaml`: 캘린더 id, 상위 폴더 id, 의원 이름, 조회 범위(14일), 알림 받는 곳(`notify_target`: `preview` 개인 대화방 → 확인 뒤 `group` 단체방).
+`config.actions.yaml`: 캘린더 id, 상위 폴더 id, 의원 이름, 조회 범위(14일), 알림 받는 곳(`notify_target`: `preview` 나만 받는 대화방 — 사용자 결정 2026-12-01 / `group` 530 알림방).
 
 | 비밀값 | 어디에 | 무엇 |
 |---|---|---|
 | `GOOGLE_CLIENT_ID` · `GOOGLE_CLIENT_SECRET` · `GOOGLE_REFRESH_TOKEN` | GitHub | 캘린더·드라이브 |
 | `YOUTUBE_API_KEY` | GitHub | 유튜브 공식 창구(영상 목록·길이). 구글 클라우드에서 "YouTube Data API v3"를 켜고 만든 API 키 |
 | `CAPTION_TOKEN` | **GitHub 와 Cloudflare Worker 양쪽** | 자막 경로 열쇠. 없으면 `/api/caption` 은 항상 401 |
-| `NOTICE_530_BOT_TOKEN` + `TELEGRAM_CHAT_ID` / `NOTICE_530_CHAT_ID` | GitHub | 알림 |
+| `NOTICE_530_BOT_TOKEN` + `NOTICE_530_MY_CHAT_ID` / `NOTICE_530_CHAT_ID` | GitHub | 알림. `NOTICE_530_MY_CHAT_ID` = 나만 받는 대화방 번호(530 알림 봇에서 '시작'을 눌러 둬야 한다). **`TELEGRAM_CHAT_ID` 는 쓰지 않는다** — 주말 일정을 받는 분의 대화방이다 |
 | `CLAUDE_CODE_OAUTH_TOKEN` (없으면 `GEMINI_API_KEY`) | GitHub | 화자 나누기 |
 
 ## 시험해 보기

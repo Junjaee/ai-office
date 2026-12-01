@@ -271,3 +271,10 @@ def test_other_notify_errors_print_only_the_kind(deps, capsys):
     run_once(deps)
     printed = capsys.readouterr().out
     assert "RuntimeError" in printed and "전격시사" not in printed and "이준석" not in printed
+
+
+def test_preview_goes_to_my_own_chat():
+    """개인 대화방은 전용 비밀값을 쓴다. TELEGRAM_CHAT_ID 는 주말 일정을 '받는 분'의 대화방이라 쓰면 안 된다(2026-12-01)."""
+    assert run_broadcast.chat_env_key({"notify_target": "preview"}) == "NOTICE_530_MY_CHAT_ID"
+    assert run_broadcast.chat_env_key({}) == "NOTICE_530_MY_CHAT_ID"
+    assert run_broadcast.chat_env_key({"notify_target": "group"}) == "NOTICE_530_CHAT_ID"
