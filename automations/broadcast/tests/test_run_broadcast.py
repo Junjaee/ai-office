@@ -243,3 +243,31 @@ def test_notify_text_kinds(deps):
     saved = notify_text("saved", air, Video("vid", "", START, KBS), "FID", polished=False, captioned=False)
     assert saved.splitlines() == ["📻 KBS 전격시사 (11/12) 저장했습니다", "https://drive.google.com/drive/folders/FID",
                                   "https://www.youtube.com/watch?v=vid", "자막을 받지 못해 영상 주소만 남겼습니다"]
+
+
+def test_manual_range_never_gives_up(deps):
+    """지난 방송을 날짜로 불러 돌릴 때는 포기 규칙을 쓰지 않는다 — 첫 시도가 곧 '2주 지남'이라 한 번 막히면 끝난 방송이 된다(2026-12-01 첫 실행)."""
+    deps.caption = raises(CaptionBlocked)
+    deps.now = START + timedelta(days=19)
+    out = run_once(deps, since="2026-11-10", until="2026-11-14")
+    assert out["counts"]["waiting"] == 1 and deps.sent == [] and not deps.drive.path_exists(FOLDER)
+    deps.uploads = lambda ch, since: []
+    run_once(deps, since="2026-11-10", until="2026-11-14")
+    assert deps.sent == []                                      # "못 찾았다"도 알리지 않는다
+
+
+def test_telegram_refusal_reason_is_printed(deps, capsys):
+    """텔레그램이 거절한 까닭은 찍는다 — 텔레그램의 설명글이라 일정 내용이 들어 있지 않다."""
+    deps.notify = raises(RuntimeError("텔레그램 전송 실패: Forbidden: bot was blocked by the user"))
+    run_once(deps)
+    printed = capsys.readouterr().out
+    assert "Forbidden: bot was blocked by the user" in printed
+    for secret in ("전격시사", "KBS", "이준석", "clip"):
+        assert secret not in printed
+
+
+def test_other_notify_errors_print_only_the_kind(deps, capsys):
+    deps.notify = raises(RuntimeError("[전격시사] 이준석 개혁신당 의원"))
+    run_once(deps)
+    printed = capsys.readouterr().out
+    assert "RuntimeError" in printed and "전격시사" not in printed and "이준석" not in printed

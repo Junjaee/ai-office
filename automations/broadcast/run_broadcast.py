@@ -52,6 +52,7 @@ DEPT = "brand"
 HERE = Path(__file__).resolve().parent
 RECORDED_NOTE = "녹화 방송 — 영상이 맞는지 확인해 주세요"
 NO_CAPTION_NOTE = "자막을 받지 못했습니다"
+TELEGRAM_FAIL = "텔레그램 전송 실패: "     # automations/common/telegram_bot.py 의 send_message 가 던지는 문구의 머리
 
 
 @dataclass
@@ -161,8 +162,9 @@ def _day(text: str | None) -> datetime | None:
 class _Run:
     """한 번의 실행. 기록(ledger)과 건수를 들고 방송을 하나씩 다룬다."""
 
-    def __init__(self, cfg: dict, deps: Deps, progress, dry_run: bool):
+    def __init__(self, cfg: dict, deps: Deps, progress, dry_run: bool, manual_range: bool = False):
         self.cfg, self.deps, self.progress, self.dry = cfg, deps, progress, dry_run
+        self.manual = manual_range
         self.member = cfg["member"]
         self.parent = cfg["drive_parent_id"]
         self.stats = {"airings": 0, "saved": 0, "waiting": 0, "failed": 0, "unknown": 0}
@@ -187,7 +189,11 @@ class _Run:
         try:
             self.deps.notify(text)
         except Exception as exc:  # noqa: BLE001 - 알림이 안 가도 저장은 끝난 것이다
-            self.progress(f"알림 1건 실패 — {type(exc).__name__} (다음 실행에서 다시 보냄)")
+            # 텔레그램의 거절 설명("Forbidden: bot was blocked by the user")은 찍는다 — 봇 토큰은 가려져 있고
+            # 우리가 보낸 글은 들어 있지 않다. 그 밖의 예외는 문구에 무엇이 섞였을지 몰라 종류만 찍는다.
+            text_ = str(exc)
+            why = text_[len(TELEGRAM_FAIL):] if text_.startswith(TELEGRAM_FAIL) else type(exc).__name__
+            self.progress(f"알림 1건 실패 — {why} (다음 실행에서 다시 보냄)")
             return
         e["notified"].append(kind)
         self._save_ledger()
@@ -208,7 +214,10 @@ class _Run:
         if "missing" in e.get("notified", []):                  # 못 찾았다고 이미 알렸다
             return
 
-        giving_up = self.deps.now - airing.start >= timedelta(days=int(self.cfg.get("give_up_days", 13)))
+        # 포기는 예약 실행이 2주 동안 여러 번 해 보고 안 됐을 때의 일이다. 날짜를 손으로 줘서 지난 방송을 부를 때는
+        # 첫 시도가 곧 "2주 지남"이라, 유튜브가 한 번 막기만 해도 끝난 방송이 돼 버린다 — 그때는 포기하지 않는다.
+        giving_up = (not self.manual
+                     and self.deps.now - airing.start >= timedelta(days=int(self.cfg.get("give_up_days", 13))))
         ranked = self._find_videos(airing)
         if self.dry:
             self.progress(f"시험 실행 — 영상 후보 {len(ranked)}개")
@@ -301,7 +310,7 @@ def do_work(cfg: dict, args: argparse.Namespace, progress, deps: Deps | None = N
 
     rules = load_rules(HERE / "programs.yaml")
     found = airings(deps.events(since, until), rules, deps.now)
-    run = _Run(cfg, deps, progress, dry_run)
+    run = _Run(cfg, deps, progress, dry_run, manual_range=bool(until_day or _day(getattr(args, "since", ""))))
     for airing in found:
         if airing.program is None:
             run.unknown(airing)
