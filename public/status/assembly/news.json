@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": true,
+  "ok": false,
   "running": false,
-  "summary": "신규 28건, 실패 0건, 13초",
+  "summary": "신규 17건, 실패 1건, 17초",
   "counts": {
-    "new": 28,
-    "failed": 0,
-    "total": 7063
+    "new": 17,
+    "failed": 1,
+    "total": 7080
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 28건, 실패 0건, 13초",
-    "[신규] 美 ‘매치법’ 연내 처리 추진… 삼성전자·SK하이닉스 중국 공장 어쩌나 — 최보식의언론",
-    "[신규] 이재관 의원, 김민석 당대표와 함께 반도체 소부장 기업 현장 목소리 청취! — 시민행정신문",
-    "[신규] 이언주 의원 대표발의 ' 전기차 국내생산세액공제법 ' 국회 재경위 통과 — 시민행정신문",
-    "[신규] 김정재 의원, 경북 성평등·가족정책 공공기관 유치 위한 국회세미나 개최 — 시민행정신문"
+    "신규 17건, 실패 1건, 17초",
+    "[신규] 정일영 의원, 공항 지상안전 챙기고 항공인재 육성한다…항공 2법 대표발의 — 시민행정신문",
+    "[신규] 신장식 의원, '계절 이주노동자 노동인권보호 및 제도개선 과제 국회 토론회' 개최 — 시민행정신문",
+    "[신규] 필수의료 병·의원 가업상속공제 포함 개정안, 국회 재경위 의결 — 메디포뉴스",
+    "[신규] 재경위, 실거주 1주택 종부세 공제 14억 상향…세제개편안, 야당 반발 속 재경위 통과 — 데일리매거진"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 46541592138,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46541592138",
-  "request_id": "cron-202612010000",
+  "run_id": 46565370729,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46565370729",
+  "request_id": "cron-202612010300",
   "trigger": "schedule",
-  "started_at": "2026-12-01T09:01:28+09:00",
-  "duration_sec": 13,
+  "started_at": "2026-12-01T12:01:24+09:00",
+  "duration_sec": 17,
   "tasks": [
     {
       "id": "collect",
-      "status": "done",
-      "summary": "검색어 5개에서 335건"
+      "status": "error",
+      "summary": "검색어 5개에서 230건, 실패 1개"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 150건 (신규 28건) · 뉴스1 12건, 시민행정신문 10건, 뉴시스 6건"
+      "summary": "오늘 167건 (신규 17건) · 뉴스1 12건, 시민행정신문 12건, 뉴시스 7건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-01T09:01:41+09:00"
+  "updated_at": "2026-12-01T12:01:42+09:00"
 }
