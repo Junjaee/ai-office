@@ -1,51 +1,22 @@
 {
   "name": "방송 출연 기록",
   "dept": "brand",
-  "ok": true,
+  "ok": false,
   "running": false,
-  "summary": "방송 14건 중 저장 11건, 대기 3건, 목록에 없는 방송 일정 2건, 16.2분",
-  "counts": {
-    "airings": 14,
-    "saved": 11,
-    "waiting": 3,
-    "failed": 0,
-    "unknown": 2
-  },
+  "summary": "실행 중 문제가 생겼어요",
+  "counts": {},
   "next_run": "하루 4번 (10·13·18·22시)",
   "log": [
-    "방송 14건 중 저장 11건, 대기 3건, 목록에 없는 방송 일정 2건, 16.2분",
-    "방송 14건 중 저장 11건, 대기 3건",
-    "목록에 없는 방송 일정 2건"
+    "실행 중 문제가 생겼어요",
+    "BrokenPipeError: [Errno 32] Broken pipe"
   ],
   "link": "https://drive.google.com/drive/folders/1PVgzeaP9jFuxt_4IpcnvOt2gQneLtneF",
-  "run_id": 46584672154,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46584672154",
-  "request_id": "backfill-202406b",
+  "run_id": 46591082535,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46591082535",
+  "request_id": "backfill-all-2",
   "trigger": "manual",
-  "started_at": "2026-12-01T14:41:16+09:00",
-  "duration_sec": 969,
-  "tasks": [
-    {
-      "id": "find",
-      "status": "done",
-      "summary": "방송 일정 14건, 목록에 없는 방송 2건"
-    },
-    {
-      "id": "caption",
-      "status": "done",
-      "summary": "자막 11건 받음, 3건 대기 (영상 못 찾음 3건)"
-    },
-    {
-      "id": "polish",
-      "status": "done",
-      "summary": "11건 다듬음"
-    },
-    {
-      "id": "file",
-      "status": "done",
-      "summary": "11건 저장"
-    }
-  ],
+  "started_at": "2026-12-01T15:31:45+09:00",
+  "duration_sec": 18020,
   "id": "broadcast",
-  "updated_at": "2026-12-01T14:57:26+09:00"
+  "updated_at": "2026-12-01T20:32:06+09:00"
 }
