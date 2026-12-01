@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 54건, 실패 0건, 12초",
+  "summary": "신규 54건, 실패 0건, 16초",
   "counts": {
     "new": 54,
     "failed": 0,
-    "total": 7171
+    "total": 7225
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 54건, 실패 0건, 12초",
-    "[신규] 이준석 “정치서 입 닫는 AI, 중국으로 충분…눈치 볼 이유 없다” — 헤럴드경제",
-    "[신규] 정적 축출무기 된 '징계 정치'…보복의 굴레에 갇힌 거대 양당 — 한국경제",
-    "[신규] 보건복지부, 초등돌봄 신청, 정부24에서 한 번에! — 시민행정신문",
-    "[신규] 기후에너지환경부, 동물 찻길 사고, 티맵으로 간편하게 신고! — 시민행정신문"
+    "신규 54건, 실패 0건, 16초",
+    "[신규] 정적 축출무기 된 '징계 정치'…보복의 수렁에 빠진 거대 양당 — 한국경제",
+    "[신규] 안전공업 참사 9개월…박용갑, 대덕산단 재생사업 선정 총력 — 시민행정신문",
+    "[신규] 수협은행장 인선 해 넘긴다…5차 회의도 불발 — 서울신문",
+    "[신규] 과학기술정보통신부, 인공지능 시대, 단순한 지식 전달을 넘어 혁신으로··· 미래 과학자를 길러내는 과학교사 30명 선정 — 시민행정신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 46612287808,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46612287808",
-  "request_id": "cron-202612010900",
+  "run_id": 46641957023,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46641957023",
+  "request_id": "cron-202612011200",
   "trigger": "schedule",
-  "started_at": "2026-12-01T18:01:31+09:00",
-  "duration_sec": 12,
+  "started_at": "2026-12-01T21:01:30+09:00",
+  "duration_sec": 16,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 229건"
+      "summary": "검색어 5개에서 183건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 258건 (신규 54건) · 시민행정신문 21건, 뉴스1 20건, 연합뉴스 11건"
+      "summary": "오늘 312건 (신규 54건) · 시민행정신문 31건, 뉴스1 20건, 연합뉴스 13건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-01T18:01:44+09:00"
+  "updated_at": "2026-12-01T21:01:47+09:00"
 }
