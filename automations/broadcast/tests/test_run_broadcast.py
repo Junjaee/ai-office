@@ -95,7 +95,7 @@ def test_live_broadcast_saved_and_notified(deps):
     assert out["counts"] == {"airings": 1, "saved": 1, "waiting": 0, "failed": 0, "unknown": 0}
     assert deps.caption_calls == ["clip"]                       # 짧은 영상은 부르지 않는다
     assert out["tasks"] == {"find": (True, "방송 일정 1건"), "caption": (True, "자막 1건 받음, 0건 대기"),
-                            "polish": (True, "1건 다듬음"), "file": (True, "1건 저장")}
+                            "polish": (True, "1건 다듬음"), "file": (True, "1건 저장"), "article": (True, "지면 인터뷰 없음")}
 
 
 def test_second_run_does_nothing(deps):
@@ -445,3 +445,90 @@ def test_video_where_member_never_speaks_is_rejected_and_remembered(deps):
     deps.llm = FakeLLM()
     run_once(deps)
     assert deps.caption_calls == []                             # 버린 영상을 다시 받지 않는다
+
+
+# ───────── 지면 인터뷰 기사 (3단계) ─────────
+
+from broadcast_press import Found, PressError  # noqa: E402
+
+PRESS_T = ("2026-11-10T14:00:00+09:00", "2026-11-10T15:00:00+09:00")
+PRESS_FOLDER = "P/13. 방송_인터뷰/2026/20261110_한겨레 인터뷰"
+BODY = "이준석 의원은 본지와의 인터뷰에서 이렇게 말했다. " * 40
+
+
+@pytest.fixture
+def press(deps):
+    """2026-11-12 10:20. 일정은 한겨레 인터뷰(11/10) 하나, 구글 뉴스에는 그 기사가 올라와 있다."""
+    deps.events = lambda a, b: [ev("p", "한겨레 인터뷰(530호)", *PRESS_T)]
+    deps.queries, deps.fetched = [], []
+
+    def search(query):
+        deps.queries.append(query)
+        return [Found('[인터뷰] 이준석 "개혁은 지금부터"', "한겨레", datetime(2026, 11, 11, 9, 0, tzinfo=KST), "G1")]
+
+    def fetch(link):
+        deps.fetched.append(link)
+        return "https://www.hani.co.kr/arti/1.html", BODY
+
+    deps.press_search, deps.press_fetch = search, fetch
+    return deps
+
+
+def test_press_article_saved_and_notified(press):
+    out = run_once(press)
+    md = press.drive.read(f"{PRESS_FOLDER}/기사.md")
+    assert md.startswith('# [인터뷰] 이준석 "개혁은 지금부터"') and "hani.co.kr/arti/1.html" in md and BODY.strip() in md
+    assert len(press.sent) == 1 and "한겨레 인터뷰" in press.sent[0] and "hani.co.kr/arti/1.html" in press.sent[0]
+    assert press.queries == ["이준석 한겨레 when:3d"]        # 인터뷰한 지 이틀째 — 하루 여유를 둔다
+    assert out["tasks"]["article"] == (True, "기사 1건 저장, 0건 대기")
+    assert out["lines"] == ["지면 인터뷰 1건 중 저장 1건, 대기 0건"]
+    assert out["counts"]["airings"] == 0                        # 방송 건수에는 섞지 않는다
+    press.queries.clear()
+    run_once(press)
+    assert press.queries == [] and len(press.sent) == 1        # 다시 하지 않는다
+
+
+def test_press_article_without_the_interview_is_not_saved(press):
+    """그 매체가 의원을 다룬 다른 기사 — 제목에도 본문에도 '인터뷰'가 없으면 그 인터뷰의 기사가 아니다."""
+    press.press_search = lambda q: [Found("이준석, 국감서 조달청 질타", "한겨레", datetime(2026, 11, 11, 9, 0, tzinfo=KST), "G2")]
+    press.press_fetch = lambda link: ("https://www.hani.co.kr/arti/2.html", "이준석 의원은 국정감사에서 이렇게 따졌다. " * 40)
+    out = run_once(press)
+    assert out["tasks"]["article"] == (True, "기사 0건 저장, 1건 대기") and not press.drive.path_exists(PRESS_FOLDER)
+
+
+def test_press_waits_then_reports_missing_once(press):
+    press.press_search = lambda q: []
+    run_once(press)
+    assert press.sent == []
+    press.now = datetime(2026, 11, 24, 10, 20, tzinfo=KST)      # 14일째
+    run_once(press)
+    run_once(press)
+    assert len(press.sent) == 1 and "기사를 찾지 못했습니다" in press.sent[0]
+
+
+def test_press_search_blocked_is_a_wait_not_a_failure(press):
+    press.press_search = raises(PressError("구글 뉴스 막힘"))
+    out = run_once(press)
+    assert out["counts"]["failed"] == 0 and out["tasks"]["article"] == (True, "기사 0건 저장, 1건 대기 (검색 막힘 1건)")
+
+
+def test_old_press_interview_is_left_alone_in_backfill(press):
+    """구글 뉴스는 지난 기사를 거의 주지 않는다 — 오래된 인터뷰는 찾지 않는다(사용자 결정 2026-12-01)."""
+    press.now = datetime(2027, 3, 1, 10, 0, tzinfo=KST)
+    out = run_once(press, since="2026-11-01", until="2026-11-30")
+    assert press.queries == [] and out["tasks"]["article"] == (True, "지면 인터뷰 없음")
+
+
+def test_regular_run_ignores_broadcasts_older_than_two_weeks(press, monkeypatch):
+    """기사를 기다리느라 캘린더를 45일 전까지 읽는다 — 그 안의 오래된 방송을 다시 건드리면 안 된다."""
+    monkeypatch.setitem(CFG, "press_lookback_days", 45)
+    seen = {}
+
+    def events(since, until):
+        seen["days"] = (press.now - since).days
+        return [ev("old", "KBS1-R 전격시사", "2026-10-20T07:30:00+09:00", "2026-10-20T08:00:00+09:00"),
+                ev("oldu", "OBS 뉴스 오늘 출연", "2026-10-20T09:00:00+09:00", "2026-10-20T10:00:00+09:00")]
+
+    press.events = events
+    out = run_once(press)
+    assert seen["days"] == 45 and out["counts"]["airings"] == 0 and out["counts"]["unknown"] == 0 and press.sent == []

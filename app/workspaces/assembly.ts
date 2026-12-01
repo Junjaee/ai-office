@@ -158,12 +158,13 @@ export const AUTOMATIONS: AutomationDef[] = [
   // 캘린더의 방송·라디오·유튜브 출연을 글로 남긴다. 설계 docs/superpowers/specs/2026-12-01-방송-출연-기록-design.md
   { id: "broadcast", dept: "brand", name: "방송 출연 기록",
     workflow: "broadcast.yml", schedule: "하루 4번 (10·13·18·22시)",
-    takes: ["캘린더 · 530호 일정", "유튜브"], gives: ["드라이브 · 방송 기록", "텔레그램 · 개인 대화방"],
+    takes: ["캘린더 · 530호 일정", "유튜브", "구글 뉴스"], gives: ["드라이브 · 방송 기록", "텔레그램 · 개인 대화방"],
     tasks: [
       { id: "find", name: "방송 일정 찾기", title: "편성 조사원", role: "캘린더에서 끝난 방송·라디오·유튜브 출연을 골라내기" },
       { id: "caption", name: "영상 찾기·자막 받기", title: "방송 녹취 담당", role: "그 방송의 유튜브 영상을 찾아 자막 받기" },
       { id: "polish", name: "화자 나누기", title: "녹취 교정원", role: "말은 그대로 두고 진행자와 의원 발언으로 나누기" },
       { id: "file", name: "저장·알림", title: "방송 기록 연락관", role: "드라이브 방송 폴더에 저장하고 텔레그램으로 알리기" },
+      { id: "article", name: "지면 인터뷰 기사 저장", title: "지면 기사 스크랩 담당", role: "신문·잡지 인터뷰가 기사로 나오면 본문을 같은 폴더에 저장하기" },
     ] },
   { id: "sns", dept: "strategy1", name: "SNS 확인",
     tasks: [

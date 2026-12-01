@@ -310,6 +310,60 @@ programs:
     channels: ["UCMlbFuPcb-5s7_XWvtbRAiQ"]          # 울산MBC뉴스
     recorded: true
 
+# ── 지면 인터뷰 (신문·잡지) ──
+# 캘린더 제목에 매체 이름(aliases)과 "인터뷰"가 함께 있으면 지면 인터뷰다. 끝난 뒤 구글 뉴스에서 그 매체의 기사를 찾아
+# 본문을 저장한다(broadcast_press.py). sources = 구글 뉴스에 나오는 매체 이름(안 적으면 name), days = 기사를 며칠 기다리나
+# (안 적으면 14일, 월간지는 45일). 위 programs 가 먼저다 — "월간중앙 유튜브"는 방송이다.
+press:
+  - {name: "한겨레", aliases: ["한겨레", "한겨례"]}
+  - {name: "경향신문", aliases: ["경향신문", "경향"]}
+  - {name: "조선일보"}
+  - {name: "중앙일보"}
+  - {name: "동아일보"}
+  - {name: "한국일보"}
+  - {name: "국민일보"}
+  - {name: "세계일보"}
+  - {name: "문화일보"}
+  - {name: "서울신문"}
+  - {name: "매일경제", aliases: ["매일경제", "매경닷컴"]}
+  - {name: "한국경제", aliases: ["한국경제", "한경닷컴"]}
+  - {name: "서울경제"}
+  - {name: "헤럴드경제"}
+  - {name: "코리아헤럴드", aliases: ["코리아헤럴드", "헤럴드코리아", "해럴드코리아"], sources: ["코리아헤럴드", "Korea Herald"]}
+  - {name: "머니투데이", aliases: ["머니투데이", "머투"]}
+  - {name: "이데일리"}
+  - {name: "아시아경제"}
+  - {name: "아주경제"}
+  - {name: "파이낸셜뉴스", aliases: ["파이낸셜뉴스", "파이낸셜 뉴스"]}
+  - {name: "이투데이"}
+  - {name: "조선비즈"}
+  - {name: "디지털타임스", aliases: ["디지털타임스", "디지털타임즈"]}
+  - {name: "연합뉴스"}
+  - {name: "뉴시스"}
+  - {name: "뉴스1"}
+  - {name: "뉴스핌"}
+  - {name: "오마이뉴스"}
+  - {name: "뉴데일리"}
+  - {name: "폴리뉴스"}
+  - {name: "미디어오늘"}
+  - {name: "투데이코리아"}
+  - {name: "아이뉴스24"}
+  - {name: "지디넷코리아", aliases: ["지디넷", "zdnet"], sources: ["지디넷코리아", "ZDNet"]}
+  - {name: "천지일보"}
+  - {name: "영남일보"}
+  - {name: "경기일보"}
+  - {name: "인천일보"}
+  - {name: "매일신문"}
+  - {name: "부산일보"}
+  - {name: "청년의사"}
+  - {name: "일요시사", days: 21}
+  - {name: "시사저널", days: 21}
+  - {name: "주간조선", days: 21}
+  - {name: "주간동아", days: 21}
+  - {name: "신동아", days: 45}
+  - {name: "월간조선", days: 45}
+  - {name: "월간중앙", days: 45}
+
 # 목록에 없는 새 방송을 놓치지 않으려는 낱말들 — 제목에 media_words 가 있는데 어느 프로그램에도 안 맞고
 # not_media_words 도 없으면 "모르는 방송 일정"으로 텔레그램에 한 번 알린다(저장은 하지 않는다).
 media_words: ["KBS", "MBC", "SBS", "CBS", "YTN", "JTBC", "MBN", "OBS", "TV조선", "티비조선", "채널A", "TBS", "BBS",

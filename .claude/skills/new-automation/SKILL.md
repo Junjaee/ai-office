@@ -97,7 +97,7 @@ PY
 ```
 
 - `tasks[].id` = yaml `tasks:` = `do_work` 가 돌려주는 `tasks` 키. `tests/workspaces.test.mjs` 가 불일치를 잡는다.
-- 그 부서가 `HIDDEN_DEPARTMENTS` 에 있으면 뺀다. 부서 하나에 직원(tasks) 합계 6명 이하.
+- 그 부서가 `HIDDEN_DEPARTMENTS` 에 있으면 뺀다. 부서의 직원 수에 상한은 없다(사용자 결정 2026-12-01) — 넘으면 그냥 늘리고 화면만 확인한다.
 - **받는 것 `takes` · 내놓는 것 `gives`** 를 적는다 — `takes: ["지메일 · 상임위 메일"], gives: ["드라이브 · 위원회 수신함"]`. 이름은 `app/workspaces/types.ts` 의 `Resource` 에서 고르고, 없으면 거기에 먼저 더한다. 앞 자동화가 내놓는 이름과 **글자까지 같아야** 이어진 것으로 나온다.
 - 직원마다 직업 이름 `title` 을 짓는다(사무실 안에서 겹치지 않게).
 - 등록했으면 **`node scripts/automation-list.mjs`** 로 `자동화_목록.md` 를 다시 만들어 함께 커밋한다(안 하면 테스트가 실패한다).

@@ -31,7 +31,7 @@ def test_known_program(title, name):
 
 @pytest.mark.parametrize("title", [
     "KBS 만찬", "CBS 국회반장 오찬", "(오찬) 꾸미 - SBS BIZ 외 2명",
-    "월간 중앙 신년호 인터뷰", "제14회 TV CHOSUN 글로벌 리더스 포럼",
+    "월간 중앙 창간 기념식", "제14회 TV CHOSUN 글로벌 리더스 포럼",        # "월간 중앙 신년호 인터뷰"는 3단계부터 지면 인터뷰다
     "뉴스테이 토론회", "재경위 전체회의", "김동현 면담", "",
 ])
 def test_not_broadcast(title):
@@ -73,3 +73,34 @@ def test_cancel_word_is_not_found_across_words(title, name):   # 검토 I3 — �
 
 def test_cancel_word_glued_to_other_words_still_counts():
     assert classify("KBS1-R 전격시사 방송취소", RULES) is None
+
+
+# ───────── 지면 인터뷰 (3단계) ─────────
+
+@pytest.mark.parametrize("title,name", [
+    ("한겨레 인터뷰(2차례 일정 조정)", "한겨레 인터뷰"),
+    ("한겨례 인터뷰", "한겨레 인터뷰"),
+    ("한국경제신문 인터뷰", "한국경제 인터뷰"),
+    ("매경닷컴  인터뷰", "매일경제 인터뷰"),
+    ("월간중앙 인터뷰 (530호 진행예정)", "월간중앙 인터뷰"),
+    ("월간 중앙 신년호 인터뷰", "월간중앙 인터뷰"),
+    ("김동민 경기일보 기자 인터뷰", "경기일보 인터뷰"),
+])
+def test_press_interview(title, name):
+    got = classify(title, RULES)
+    assert got.name == name and got.kind == "press" and got.channels == ()
+
+
+@pytest.mark.parametrize("title", ["조선일보 편집국장 만찬", "중앙일보 창간 60주년 기념식", "한국경제 팀 티타임", "취소) 한겨레 인터뷰"])
+def test_press_needs_the_word_interview(title):
+    assert classify(title, RULES) is None
+
+
+def test_program_wins_over_press():
+    assert classify("9:30도착) 동아일보 <법정모독> 인터뷰", RULES).name == "동아일보 법정모독"
+    assert classify("월간중앙 유튜브 영상 인터뷰", RULES).name == "월간중앙 유튜브"
+
+
+def test_monthly_magazine_waits_longer():
+    assert classify("신동아 인터뷰", RULES).days == 45 and classify("한겨레 인터뷰", RULES).days == 14
+    assert all(p.days >= 14 and p.sources for p in RULES.press)

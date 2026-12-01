@@ -42,6 +42,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from broadcast_calendar import Airing, airings, fetch_events  # noqa: E402
 from broadcast_caption import Caption, CaptionBlocked, CaptionError, NoCaptions, fetch_caption  # noqa: E402
 from broadcast_polish import PolishFailed, find_interview, raw_text, split_speakers  # noqa: E402
+from broadcast_press import ARTICLE, WORD, PressError, article_md, pick  # noqa: E402
 from broadcast_programs import load_rules  # noqa: E402
 from broadcast_store import (  # noqa: E402
     INFO, POLISHED, RAW, ROOT_NAME, airing_folder, ensure_folder, entry, folder_name, info_md, load_ledger, put,
@@ -75,6 +76,8 @@ class Deps:
     drive: Any
     notify: Callable[[str], Any]
     now: datetime
+    press_search: Callable[[str], list] | None = None          # 구글 뉴스 검색어 → 기사들(지면 인터뷰)
+    press_fetch: Callable[[str], tuple[str, str]] | None = None  # 구글 뉴스 주소 → (원문 주소, 본문)
 
 
 class MissingEnv(RuntimeError):
@@ -110,8 +113,12 @@ def build_deps(cfg: dict, dry_run: bool) -> Deps:
     sys.path.insert(0, str(HERE.parent / "weekend"))
     from weekend_calendar import calendar_service
 
+    import broadcast_press
+
     api_key, caption_token = _env("YOUTUBE_API_KEY", "CAPTION_TOKEN")
     session = requests.Session()
+    news = requests.Session()                                   # 구글 뉴스·기사 누리집은 브라우저처럼 부른다
+    news.headers["User-Agent"] = broadcast_press.USER_AGENT
     calendar = calendar_service()
 
     def search(channel: str, query: str, after: datetime | None = None, before: datetime | None = None) -> list[Video]:
@@ -135,12 +142,15 @@ def build_deps(cfg: dict, dry_run: bool) -> Deps:
         drive=DriveClient(),
         notify=notify,
         now=datetime.now(KST),
+        press_search=lambda query: broadcast_press.search(query, news),
+        press_fetch=lambda link: broadcast_press.fetch(link, news),
     )
 
 
 def safe_lines(stats: dict) -> list[str]:
     """공개되는 요약 — 건수만. 일정 제목·프로그램 이름·영상 제목을 넣지 않는다."""
-    if not stats["airings"] and not stats["unknown"]:
+    press = stats.get("press", 0)
+    if not stats["airings"] and not stats["unknown"] and not press:
         return ["방송 일정 없음"]
     lines: list[str] = []
     if stats["airings"]:
@@ -153,7 +163,17 @@ def safe_lines(stats: dict) -> list[str]:
         lines.append(line)
     if stats["unknown"]:
         lines.append(f"목록에 없는 방송 일정 {stats['unknown']}건")
+    if press:
+        lines.append(f"지면 인터뷰 {press}건 중 저장 {stats.get('press_saved', 0)}건, 대기 {stats.get('press_waiting', 0)}건")
     return lines
+
+
+def press_text(kind: str, airing: Airing, url: str = "", folder_id: str = "") -> str:
+    """지면 인터뷰의 텔레그램 알림 글."""
+    head = f"📰 {airing.program.name} ({airing.start.month}/{airing.start.day})"
+    if kind == "missing":
+        return f"{head} 기사를 찾지 못했습니다. {airing.program.days}일 동안 찾아봤습니다."
+    return "\n".join([f"{head} 기사를 저장했습니다", f"https://drive.google.com/drive/folders/{folder_id}", url])
 
 
 def notify_text(kind: str, airing: Airing, video: Video | None = None, folder_id: str = "", polished: bool = False,
@@ -194,6 +214,7 @@ class _Run:
         self.parent = cfg["drive_parent_id"]
         self.stats = {"airings": 0, "saved": 0, "waiting": 0, "failed": 0, "unknown": 0}
         self.captioned = self.polished = self.caption_errors = self.no_video = 0
+        self.press_n = {"total": 0, "saved": 0, "waiting": 0, "blocked": 0}
         self.days: dict[str, set[datetime]] = {}                 # 프로그램 → 이번 범위에서 방송한 날들(0시)
         self.pools: dict[tuple[str, str], list[Video]] = {}      # (채널, 프로그램) → 채널 안 검색 결과
         found = deps.drive.find(self.parent, ROOT_NAME)
@@ -229,6 +250,55 @@ class _Run:
             return
         e["notified"].append(kind)
         self._save_ledger()
+
+    # ── 지면 인터뷰 하나 ──
+    def press(self, airing: Airing) -> None:
+        """그 매체가 인터뷰 뒤에 낸 기사를 구글 뉴스에서 찾아 본문을 저장한다.
+
+        구글 뉴스는 지난 기사를 거의 주지 않아(2026-12-01 실측) 기다리는 기간(매체마다 14~45일)이 지난 인터뷰는
+        찾지 않는다 — 소급에서도 마찬가지다(사용자 결정). 그 매체가 의원을 다룬 다른 기사를 집지 않으려고,
+        제목이나 본문에 '인터뷰'가 있는 것만 받는다.
+        """
+        program, age = airing.program, self.deps.now - airing.start
+        if age > timedelta(days=program.days):
+            return
+        n = self.press_n
+        n["total"] += 1
+        if self.keys.setdefault(folder_name(airing), airing.event_id) != airing.event_id:
+            return
+        e = self.ledger["events"].get(airing.event_id) or {}
+        if e.get("saved_at"):
+            self._notify_once(airing, "saved", press_text("saved", airing, e.get("article_url", ""), e.get("folder_id", "")))
+            return
+        if "missing" in e.get("notified", []):
+            return
+        n["waiting"] += 1
+        if self.dry:
+            return
+        try:
+            found = pick(self.deps.press_search(f"{self.member} {program.sources[0]} when:{age.days + 2}d"), airing, self.member)
+        except PressError:
+            n["blocked"] += 1                                   # 구글이 이번에는 막았다 — 다음 실행에서 다시
+            return
+        for item in found[:4]:
+            try:
+                url, text = self.deps.press_fetch(item.link)
+            except PressError:
+                continue
+            if len(text) < 600 or self.member not in text or (WORD not in item.title and WORD not in text):
+                continue
+            folder = airing_folder(self.deps.drive, self.parent, airing)
+            put(self.deps.drive, folder, ARTICLE, article_md(airing, item, url, text, self.deps.now), "text/markdown")
+            entry(self.ledger, airing.event_id).update(
+                article_url=url, saved_at=self.deps.now.isoformat(timespec="seconds"), folder_id=folder,
+                key=folder_name(airing))
+            self._save_ledger()
+            n["waiting"] -= 1
+            n["saved"] += 1
+            self._notify_once(airing, "saved", press_text("saved", airing, url, folder))
+            return
+        if not self.manual and age >= timedelta(days=program.days - 1):      # 마지막 날 — 한 번 알리고 그만둔다
+            self._notify_once(airing, "missing", press_text("missing", airing))
 
     # ── 방송 하나 ──
     def unknown(self, airing: Airing) -> None:
@@ -383,13 +453,19 @@ def do_work(cfg: dict, args: argparse.Namespace, progress, deps: Deps | None = N
     """
     dry_run = bool(getattr(args, "dry_run", False))
     deps = deps or build_deps(cfg, dry_run)
-    since = _day(getattr(args, "since", "")) or deps.now - timedelta(days=int(cfg.get("lookback_days", 14)))
+    lookback = int(cfg.get("lookback_days", 14))
+    # 지면 인터뷰의 기사는 늦게 나온다(월간지는 한 달 뒤). 그래서 캘린더는 더 멀리 읽되, 방송은 지난 lookback 일만 다룬다
+    reach = max(lookback, int(cfg.get("press_lookback_days", 0)))
+    since = _day(getattr(args, "since", "")) or deps.now - timedelta(days=reach)
     until_day = _day(getattr(args, "until", ""))
     until = until_day + timedelta(days=1) if until_day else deps.now
 
     rules = load_rules(HERE / "programs.yaml")
     found = airings(deps.events(since, until), rules, deps.now)
     run = _Run(cfg, deps, progress, dry_run, manual_range=bool(until_day or _day(getattr(args, "since", ""))))
+    recent = deps.now - timedelta(days=lookback)
+    if not run.manual:
+        found = [a for a in found if a.start >= recent or (a.program is not None and a.program.kind == "press")]
     for airing in found:
         if airing.program is not None:
             run.days.setdefault(airing.program.name, set()).add(
@@ -405,7 +481,10 @@ def do_work(cfg: dict, args: argparse.Namespace, progress, deps: Deps | None = N
             run.stats["waiting"] += 1
             continue
         try:
-            run.handle(airing)
+            if airing.program.kind == "press":
+                run.press(airing)
+            else:
+                run.handle(airing)
         except Exception as exc:  # noqa: BLE001 - 한 방송이 실패해도 나머지는 한다. 문구는 찍지 않는다(제목이 섞일 수 있다)
             run.stats["failed"] += 1
             progress(f"방송 1건 실패 — {type(exc).__name__}")
@@ -413,6 +492,11 @@ def do_work(cfg: dict, args: argparse.Namespace, progress, deps: Deps | None = N
     if run.manual:
         run._save_ledger()                                      # 보내지 않고 적어 둔 알림 표시
     s = run.stats
+    n = run.press_n
+    if n["total"]:
+        s.update(press=n["total"], press_saved=n["saved"], press_waiting=n["waiting"])
+    article_note = "지면 인터뷰 없음" if not n["total"] else (
+        f"기사 {n['saved']}건 저장, {n['waiting']}건 대기" + (f" (검색 막힘 {n['blocked']}건)" if n["blocked"] else ""))
     ok = s["failed"] == 0 and run.caption_errors == 0
     find_note = f"방송 일정 {s['airings']}건" + (f", 목록에 없는 방송 {s['unknown']}건" if s["unknown"] else "")
     return {
@@ -424,6 +508,7 @@ def do_work(cfg: dict, args: argparse.Namespace, progress, deps: Deps | None = N
                         + (f" (영상 못 찾음 {run.no_video}건)" if run.no_video else "")),
             "polish": (True, f"{run.polished}건 다듬음"),
             "file": (ok, f"{s['saved']}건 저장"),
+            "article": (True, article_note),
         },
     }
 

@@ -11,6 +11,7 @@ drive_parent_id: "1v4HQgeaGstU3Arwr7Kr5D7uUYzk5Amdp"   # 01. 의정활동 — �
 member: "이준석"            # 영상 제목과 자막에 이 이름이 있어야 그 방송의 영상으로 본다
 
 lookback_days: 14           # 지난 며칠의 일정을 보나. 녹화 방송이 전파를 타기까지의 여유다
+press_lookback_days: 45     # 지면 인터뷰의 기사를 기다리느라 캘린더를 여기까지 읽는다(월간지는 한 달 뒤에 나온다). 방송은 위 14일만
 give_up_days: 13            # 이만큼 지났는데 못 끝냈으면 마지막으로 정리한다(14일 뒤에는 조회 범위 밖)
 max_candidates: 2           # 방송 하나에 자막을 받아 볼 영상 수(유튜브가 절반쯤 막아 아껴 쓴다)
 caption_base: "https://ai-office.smartjohn-d34.workers.dev"
@@ -28,4 +29,4 @@ office_workspace: "assembly"   # 상태 파일을 쓸 사무실 (public/status/<
 next_run: "하루 4번 (10·13·18·22시)"
 
 # 화면의 직원(하위 작업) id. 원천은 app/workspaces/assembly.ts 의 automations[].tasks[] (테스트로 일치 강제)
-tasks: [find, caption, polish, file]
+tasks: [find, caption, polish, file, article]

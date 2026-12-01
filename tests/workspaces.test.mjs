@@ -13,7 +13,6 @@ const isWorkspaceId = (id) => WORKSPACE_LIST.some((w) => w.id === id);
 const ROOT = path.resolve(import.meta.dirname, "..");
 
 const ENGINE_IDS = ["research", "brand", "strategy1", "qa", "strategy2", "reels", "carousel", "partner", "finance", "review", "ops", "secretary"];
-const MAX_SEATS = 6;
 
 /** config.actions.yaml 의 `tasks: [a, b]` 한 줄만 읽는다 (yaml 의존성 없이) */
 function yamlTaskIds(file) {
@@ -48,11 +47,7 @@ for (const ws of WORKSPACE_LIST) {
     }
     assert.equal(new Set(names).size, names.length, "직원 이름 중복");
   });
-  test(`${ws.id}: 부서별 하위 작업 합계 ≤ ${MAX_SEATS}석`, () => {
-    const perDept = {};
-    for (const a of ws.automations) perDept[a.dept] = (perDept[a.dept] ?? 0) + a.tasks.length;
-    for (const [dept, n] of Object.entries(perDept)) assert.ok(n <= MAX_SEATS, `${dept} ${n}석`);
-  });
+  // 부서의 직원 수에는 상한이 없다(사용자 결정 2026-12-01). 6석 제한은 옛 픽셀 사무실의 책상 수였다.
   test(`${ws.id}: workflow 가 있으면 파일이 존재하고 planned 아닌 작업이 1개 이상`, () => {
     for (const a of ws.automations.filter((x) => x.workflow)) {
       assert.ok(fs.existsSync(path.join(ROOT, ".github/workflows", a.workflow)), `${a.id}: ${a.workflow} 없음`);
