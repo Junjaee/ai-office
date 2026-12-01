@@ -1,0 +1,1 @@
+{"automation": "hscity", "run_id": 46541599670, "request_id": "cron-202612010000", "trigger": "schedule", "started_at": "2026-12-01T09:01:33+09:00", "duration_sec": 46, "ok": true, "summary": "신규 1건, 전송 1건, 실패 0건, 46초", "url": "https://github.com/Junjaee/ai-office/actions/runs/46541599670", "recorded_at": "2026-12-01T09:02:20+09:00"}

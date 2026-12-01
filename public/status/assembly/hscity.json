@@ -3,35 +3,36 @@
   "dept": "review",
   "ok": true,
   "running": false,
-  "summary": "신규 0건, 전송 0건, 실패 0건, 16초",
+  "summary": "신규 1건, 전송 1건, 실패 0건, 46초",
   "counts": {
-    "new": 0,
-    "sent": 0,
+    "new": 1,
+    "sent": 1,
     "failed": 0
   },
   "next_run": "매일 09:00",
   "log": [
-    "신규 0건, 전송 0건, 실패 0건, 16초"
+    "신규 1건, 전송 1건, 실패 0건, 46초",
+    "[신규] [입찰공고] 용역 수의견적 제출공고[2027년 화성시 수돗물 법정 수질검사 대행용역]"
   ],
   "link": "",
-  "run_id": 46326374137,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46326374137",
-  "request_id": "cron-202611300000",
+  "run_id": 46541599670,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46541599670",
+  "request_id": "cron-202612010000",
   "trigger": "schedule",
-  "started_at": "2026-11-30T09:01:36+09:00",
-  "duration_sec": 16,
+  "started_at": "2026-12-01T09:01:33+09:00",
+  "duration_sec": 46,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "신규 0건"
+      "summary": "신규 1건, 첨부 2건"
     },
     {
       "id": "notify",
       "status": "done",
-      "summary": "0건 발송"
+      "summary": "1건 발송, 무음 0건"
     }
   ],
   "id": "hscity",
-  "updated_at": "2026-11-30T09:01:53+09:00"
+  "updated_at": "2026-12-01T09:02:20+09:00"
 }
