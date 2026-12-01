@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 4건, 실패 0건, 14초",
+  "summary": "신규 28건, 실패 0건, 13초",
   "counts": {
-    "new": 4,
+    "new": 28,
     "failed": 0,
-    "total": 7035
+    "total": 7063
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 4건, 실패 0건, 14초",
-    "[신규] ‘조희대 탄핵’ 기어이 ‘단식사태’로까지…이기인 개혁신당 비대위원장, 무기한 단식 돌입 — 문화일보",
-    "[신규] 이기인 개혁신당 비대위원장,조희대 대법원장 탄핵 짖 위해 무기한 단식 돌입 — 한국시민기자협회 뉴스포털1",
-    "[신규] 집에 살면 14억·안 살면 12억…1주택 종부세 공제 차등안 재경위 의결 — 이투데이",
-    "[신규] [R]내년 예산 571억 '가위질'.. 예결위로 넘어간 공 — 안동MBC"
+    "신규 28건, 실패 0건, 13초",
+    "[신규] 美 ‘매치법’ 연내 처리 추진… 삼성전자·SK하이닉스 중국 공장 어쩌나 — 최보식의언론",
+    "[신규] 이재관 의원, 김민석 당대표와 함께 반도체 소부장 기업 현장 목소리 청취! — 시민행정신문",
+    "[신규] 이언주 의원 대표발의 ' 전기차 국내생산세액공제법 ' 국회 재경위 통과 — 시민행정신문",
+    "[신규] 김정재 의원, 경북 성평등·가족정책 공공기관 유치 위한 국회세미나 개최 — 시민행정신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 46512166346,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46512166346",
-  "request_id": "cron-202611302100",
+  "run_id": 46541592138,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46541592138",
+  "request_id": "cron-202612010000",
   "trigger": "schedule",
-  "started_at": "2026-12-01T06:01:31+09:00",
-  "duration_sec": 14,
+  "started_at": "2026-12-01T09:01:28+09:00",
+  "duration_sec": 13,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 318건"
+      "summary": "검색어 5개에서 335건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 122건 (신규 4건) · 뉴스1 10건, 서울경제 6건, 뉴시스 5건"
+      "summary": "오늘 150건 (신규 28건) · 뉴스1 12건, 시민행정신문 10건, 뉴시스 6건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-01T06:01:45+09:00"
+  "updated_at": "2026-12-01T09:01:41+09:00"
 }
