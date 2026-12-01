@@ -193,7 +193,7 @@ class _Run:
         self.member = cfg["member"]
         self.parent = cfg["drive_parent_id"]
         self.stats = {"airings": 0, "saved": 0, "waiting": 0, "failed": 0, "unknown": 0}
-        self.captioned = self.polished = self.caption_errors = 0
+        self.captioned = self.polished = self.caption_errors = self.no_video = 0
         self.days: dict[str, set[datetime]] = {}                 # 프로그램 → 이번 범위에서 방송한 날들(0시)
         self.pools: dict[tuple[str, str], list[Video]] = {}      # (채널, 프로그램) → 채널 안 검색 결과
         found = deps.drive.find(self.parent, ROOT_NAME)
@@ -261,6 +261,7 @@ class _Run:
             return
 
         video, caption, settled = self._fetch_caption(ranked)
+        self.no_video += not ranked
         if caption is None:
             if e.get("saved_at"):                               # 다시 다듬으려던 방송 — 저장해 둔 것을 그대로 둔다
                 self.stats["waiting"] += 1
@@ -282,6 +283,7 @@ class _Run:
             key = (channel, airing.program.name)
             if key not in self.pools:                           # 프로그램마다 한 번만 찾는다
                 self.pools[key] = self.deps.search(channel, f"{self.member} {airing.program.aliases[0]}")
+                self.progress(f"채널 안 검색 1번 — 영상 {len(self.pools[key])}개")
             return self.pools[key]
         return self.deps.uploads(channel, window(airing)[0])
 
@@ -409,7 +411,8 @@ def do_work(cfg: dict, args: argparse.Namespace, progress, deps: Deps | None = N
         "lines": safe_lines(s),
         "tasks": {
             "find": (True, find_note),
-            "caption": (ok, f"자막 {run.captioned}건 받음, {s['waiting']}건 대기"),
+            "caption": (ok, f"자막 {run.captioned}건 받음, {s['waiting']}건 대기"
+                        + (f" (영상 못 찾음 {run.no_video}건)" if run.no_video else "")),
             "polish": (True, f"{run.polished}건 다듬음"),
             "file": (ok, f"{s['saved']}건 저장"),
         },

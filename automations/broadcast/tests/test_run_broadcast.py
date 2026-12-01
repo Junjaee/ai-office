@@ -418,3 +418,11 @@ def test_backfill_rerun_retries_only_the_unpolished(old):
 def test_time_limit_leaves_the_rest_waiting(old):
     out = backfill(old, max_minutes=1e-9)
     assert out["counts"] == {"airings": 1, "saved": 0, "waiting": 1, "failed": 0, "unknown": 0} and old.caption_calls == []
+
+
+def test_summary_says_how_many_had_no_video(old, capsys):
+    """대기가 '영상을 못 찾아서'인지 '자막이 막혀서'인지 건수로 보인다(서버 첫 소급에서 14건이 왜 대기인지 알 수 없었다)."""
+    old.search = lambda ch, q, after=None, before=None: []
+    out = backfill(old)
+    assert out["tasks"]["caption"] == (True, "자막 0건 받음, 1건 대기 (영상 못 찾음 1건)")
+    assert "채널 안 검색 1번 — 영상 0개" in capsys.readouterr().out
