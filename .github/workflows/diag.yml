@@ -149,3 +149,38 @@ jobs:
             echo "  화자 표시(◆◇) $(grep -o '[◆◇]' /tmp/page.html | wc -l)개"
           done
 
+      - name: 공식 창구(Data API v3)로 영상 목록·게시 시각·길이가 오는지
+        # 방송 출연 기록이 영상을 찾는 길(설계 3.1절·11절). 키와 영상 제목은 찍지 않는다 — 상태와 있다/없다만
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
+          python3 - <<'EOF'
+          import os, requests
+          key = (os.environ.get("YOUTUBE_API_KEY") or "").strip()
+          if not key:
+              print("키 없음"); raise SystemExit(0)
+          API = "https://www.googleapis.com/youtube/v3"
+          def get(path, params):
+              try:
+                  return requests.get(f"{API}/{path}", params={**params, "key": key}, timeout=25)
+              except requests.RequestException as e:
+                  raise SystemExit(f"{path} 연결 실패 ({type(e).__name__})") from None
+          r = get("playlistItems", {"part": "snippet,contentDetails", "playlistId": "UUMLJc_D3jgFcS_48G7i4V0A", "maxResults": 50})
+          print("playlistItems HTTP", r.status_code)
+          if r.status_code != 200:
+              err = (r.json().get("error") or {})
+              raise SystemExit(f"오류: {err.get('status')} / {[e.get('reason') for e in err.get('errors', [])]}")
+          d = r.json()
+          items = d.get("items", [])
+          first = items[0] if items else {}
+          print("항목", len(items),
+                "| videoPublishedAt", bool((first.get("contentDetails") or {}).get("videoPublishedAt")),
+                "| title", bool((first.get("snippet") or {}).get("title")),
+                "| nextPageToken", bool(d.get("nextPageToken")))
+          times = sorted((i.get("contentDetails") or {}).get("videoPublishedAt", "") for i in items)
+          print("이 쪽의 게시 시각 범위(날짜만):", times[0][:10] if times else "-", "~", times[-1][:10] if times else "-")
+          ids = ",".join((i.get("contentDetails") or {}).get("videoId", "") for i in items[:5])
+          v = get("videos", {"part": "contentDetails", "id": ids})
+          vi = v.json().get("items", []) if v.status_code == 200 else []
+          print("videos HTTP", v.status_code, "| 항목", len(vi), "| duration", bool(vi and (vi[0].get("contentDetails") or {}).get("duration")))
+          EOF
