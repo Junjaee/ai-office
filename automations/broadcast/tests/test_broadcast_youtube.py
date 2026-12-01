@@ -156,3 +156,32 @@ def test_uploads_keeps_paging_until_it_reaches_the_day():
     got = uploads(KBS, dt(11, 12, 0, 0), "KEY", s)
     assert "hit" in [x.video_id for x in got]
     assert len(s.calls) == 42                                                                 # 그날을 지난 쪽에서 멈춘다
+
+
+def test_candidates_prefer_titles_naming_the_program():      # 검토 I4(c) — 같은 채널의 다른 코너가 의원을 다룬 영상
+    vids = [v("panel", "이준석 발언 놓고 패널 공방", dt(11, 12, 9, 0)),
+            v("main", "[전격시사] 인터뷰 -이준석 개혁신당 의원", dt(11, 12, 7, 58))]
+    assert [x.video_id for x in candidates(AIR, vids, "이준석", set())] == ["main"]
+    assert [x.video_id for x in candidates(AIR, vids[:1], "이준석", set())] == ["panel"]     # 이름 든 것이 없으면 지금처럼
+
+
+def test_candidates_stop_before_the_next_airing_of_the_same_show():   # 검토 I4(b)
+    vids = [v("next", "[전격시사] 이준석 …", dt(11, 14, 7, 58))]
+    assert [x.video_id for x in candidates(AIR, vids, "이준석", set())] == ["next"]
+    assert candidates(AIR, vids, "이준석", set(), before=dt(11, 14, 0, 0)) == []
+
+
+def test_details_reads_title_time_and_length():
+    class Res:
+        status_code = 200
+
+        def json(self):
+            return {"items": [{"id": "abc", "snippet": {"title": "제목", "publishedAt": "2025-03-10T23:00:00Z", "channelId": KBS},
+                               "contentDetails": {"duration": "PT24M10S"}}]}
+
+    class Session:
+        def get(self, url, params=None, timeout=None):
+            return Res()
+
+    from broadcast_youtube import details
+    assert details(["abc"], "KEY", Session()) == [Video("abc", "제목", datetime(2025, 3, 11, 8, 0, tzinfo=KST), KBS, 1450)]

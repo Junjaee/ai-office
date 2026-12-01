@@ -32,7 +32,8 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    # 평소에는 몇 분이면 끝난다. 지난 방송 소급(since 를 준 실행)은 몇 시간 걸려, 5시간째에 스스로 멈추고 다음 실행이 잇는다
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
 
@@ -68,6 +69,8 @@ jobs:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           REQUEST_ID: ${{ inputs.request_id }}
+          SINCE: ${{ inputs.since }}       # 입력값은 셸에 바로 끼우지 않고 환경변수로 받는다
+          UNTIL: ${{ inputs.until }}
           PYTHONUTF8: "1"
         run: |
-          python -X utf8 automations/broadcast/run_broadcast.py --config automations/broadcast/config.actions.yaml --since "${{ inputs.since }}" --until "${{ inputs.until }}"
+          python -X utf8 automations/broadcast/run_broadcast.py --config automations/broadcast/config.actions.yaml --since "$SINCE" --until "$UNTIL" --max-minutes 300

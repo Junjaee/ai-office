@@ -60,7 +60,7 @@ def raises(exc):
 @pytest.fixture
 def deps():
     """2026-11-12 10:20. 일정은 전격시사 하나, 채널에는 본편(clip 24분)과 짧은 발췌(short 72초)가 올라와 있다."""
-    d = Deps(events=None, uploads=None, durations=None, caption=None, llm=FakeLLM(), drive=FakeDrive(), notify=None,
+    d = Deps(events=None, uploads=None, search=None, durations=None, caption=None, llm=FakeLLM(), drive=FakeDrive(), notify=None,
              now=datetime(2026, 11, 12, 10, 20, tzinfo=KST))
     d.sent, d.caption_calls = [], []
     d.events = lambda since, until: [ev("a", "KBS1-R 전격시사", *T)]
@@ -79,8 +79,8 @@ def deps():
     return d
 
 
-def run_once(deps, dry_run=False, since="", until=""):
-    args = argparse.Namespace(dry_run=dry_run, since=since, until=until)
+def run_once(deps, dry_run=False, since="", until="", max_minutes=0):
+    args = argparse.Namespace(dry_run=dry_run, since=since, until=until, max_minutes=max_minutes)
     return run_broadcast.do_work(CFG, args, lambda m: print(f"  · {m}"), deps)
 
 
@@ -278,3 +278,122 @@ def test_preview_goes_to_my_own_chat():
     assert run_broadcast.chat_env_key({"notify_target": "preview"}) == "TELEGRAM_MY_CHAT_ID"
     assert run_broadcast.chat_env_key({}) == "TELEGRAM_MY_CHAT_ID"
     assert run_broadcast.chat_env_key({"notify_target": "group"}) == "NOTICE_530_CHAT_ID"
+
+
+# ───────── 검토(2026-12-01)에서 나온 것 ─────────
+
+def _led(deps):
+    return json.loads(deps.drive.read("P/13. 방송_인터뷰/_기록.json"))["events"]
+
+
+def _lengths(table):
+    return lambda vids: [Video(v.video_id, v.title, v.published, v.channel_id, table.get(v.video_id, 72)) for v in vids]
+
+
+def test_second_event_of_same_show_does_not_overwrite(deps):          # I1
+    deps.events = lambda a, b: [ev("a", "KBS1-R 전격시사", *T), ev("a2", "7:20 도착) KBS1-R 전격시사", *T)]
+    up = deps.uploads
+    deps.uploads = lambda ch, since: up(ch, since) + [Video("full", "[전격시사] 풀영상 이준석", datetime(2026, 11, 12, 7, 0, tzinfo=KST), ch)]
+    deps.durations = _lengths({"clip": 1450, "full": 6000})
+    out = run_once(deps)
+    assert out["counts"]["saved"] == 1 and len(deps.sent) == 1
+    assert "watch?v=clip" in deps.drive.read(f"{FOLDER}/방송 정보.md") and not _led(deps).get("a2", {}).get("video_id")
+    deps.now = START + timedelta(days=13, hours=3)
+    run_once(deps)
+    assert len(deps.sent) == 1                                  # 이미 저장한 방송에 "못 찾았다"가 가지 않는다
+
+
+def test_caption_error_still_leaves_the_address_on_give_up_day(deps):  # I2
+    from broadcast_caption import CaptionError
+    deps.caption = raises(CaptionError("HTTP 502"))
+    out = run_once(deps)
+    assert out["counts"] == {"airings": 1, "saved": 0, "waiting": 1, "failed": 0, "unknown": 0}
+    assert out["tasks"]["caption"][0] is False                  # 화면에는 오류로 보인다
+    deps.now = START + timedelta(days=13, hours=3)
+    run_once(deps)
+    assert "watch?v=clip" in deps.drive.read(f"{FOLDER}/방송 정보.md")
+
+
+def test_blocked_first_choice_is_not_replaced_by_the_second(deps):     # I4(a)
+    deps.durations = _lengths({"clip": 1450, "short": 900})
+
+    def caption(video_id):
+        deps.caption_calls.append(video_id)
+        if video_id == "clip":
+            raise CaptionBlocked("막힘")
+        return Caption(video_id, "제목", "채널", KBS, 900, SEGS)
+
+    deps.caption = caption
+    out = run_once(deps)
+    assert out["counts"]["waiting"] == 1 and deps.caption_calls == ["clip"] and not deps.drive.path_exists(FOLDER)
+
+
+def test_video_of_the_next_airing_is_not_taken(deps):                  # I4(b)
+    deps.events = lambda a, b: [ev("mon", "KBS1-R 전격시사", "2026-11-09T07:30:00+09:00", "2026-11-09T08:00:00+09:00"),
+                                ev("wed", "KBS1-R 전격시사", "2026-11-11T07:30:00+09:00", "2026-11-11T08:00:00+09:00")]
+    deps.uploads = lambda ch, since: [Video("wedV", "[전격시사] 이준석", datetime(2026, 11, 11, 7, 58, tzinfo=KST), ch)]
+    deps.durations = _lengths({"wedV": 1450})
+    out = run_once(deps)
+    assert out["counts"]["saved"] == 1 and out["counts"]["waiting"] == 1
+    assert _led(deps)["wed"]["video_id"] == "wedV" and not _led(deps).get("mon", {}).get("video_id")
+
+
+# ───────── 지난 방송 소급 (2단계) ─────────
+
+OLD = ("2025-03-11T07:30:00+09:00", "2025-03-11T08:00:00+09:00")
+OLD_FOLDER = "P/13. 방송_인터뷰/2025/20250311_KBS 전격시사"
+
+
+@pytest.fixture
+def old(deps):
+    """2026-12-01 에 2025-03-11 방송을 부른다. 올린 영상 목록으로는 닿지 못해 채널 안 검색을 쓴다."""
+    deps.now = datetime(2026, 12, 1, 15, 0, tzinfo=KST)
+    deps.events = lambda a, b: [ev("o", "KBS1-R 전격시사", *OLD)]
+    deps.uploads = raises(AssertionError("오래된 방송에 올린 영상 목록을 넘기면 안 된다"))
+    deps.searches = []
+
+    def search(channel, query):
+        deps.searches.append((channel, query))
+        return [Video("oldclip", "[전격시사] 이준석 의원", datetime(2025, 3, 11, 8, 10, tzinfo=KST), channel, 1450)]
+
+    deps.search = search
+    deps.durations = _lengths({"oldclip": 1450})
+    return deps
+
+
+def backfill(deps, **kw):
+    return run_once(deps, since="2025-03-01", until="2025-03-31", **kw)
+
+
+def test_old_airing_is_found_by_channel_search(old):
+    out = backfill(old)
+    assert out["counts"]["saved"] == 1 and "watch?v=oldclip" in old.drive.read(f"{OLD_FOLDER}/방송 정보.md")
+    assert old.searches == [(KBS, "이준석 전격시사")]
+
+
+def test_channel_search_runs_once_per_show(old):
+    old.events = lambda a, b: [ev("o", "KBS1-R 전격시사", *OLD),
+                               ev("o2", "KBS1-R 전격시사", "2025-03-20T07:30:00+09:00", "2025-03-20T08:00:00+09:00")]
+    backfill(old)
+    assert len(old.searches) == 1
+
+
+def test_backfill_sends_no_messages_then_or_later(old):
+    old.events = lambda a, b: [ev("o", "KBS1-R 전격시사", *OLD), ev("u", "OBS 뉴스 오늘 출연", *OLD)]
+    backfill(old)
+    assert old.sent == [] and _led(old)["o"]["notified"] == ["saved"] and _led(old)["u"]["notified"] == ["unknown"]
+
+
+def test_backfill_rerun_retries_only_the_unpolished(old):
+    old.llm = FakeLLM(error=LLMError("한도"))
+    backfill(old)
+    assert not old.drive.path_exists(f"{OLD_FOLDER}/다듬은 글.md") and _led(old)["o"]["polished"] is False
+    old.llm = FakeLLM()
+    assert backfill(old)["counts"]["saved"] == 1 and old.drive.path_exists(f"{OLD_FOLDER}/다듬은 글.md")
+    old.caption_calls.clear()
+    assert backfill(old)["counts"]["saved"] == 0 and old.caption_calls == []
+
+
+def test_time_limit_leaves_the_rest_waiting(old):
+    out = backfill(old, max_minutes=1e-9)
+    assert out["counts"] == {"airings": 1, "saved": 0, "waiting": 1, "failed": 0, "unknown": 0} and old.caption_calls == []

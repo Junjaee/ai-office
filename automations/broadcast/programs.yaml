@@ -49,11 +49,272 @@ programs:
     channels: ["UCL-WOj1FxKR8Hlzg5tvnWKg"]          # NATV 국회방송
     recorded: true
 
+  # ── 2026-12-01 지난 방송 소급에서 더한 것 (캘린더 2024-05-30~ 에 나온 프로그램, 채널은 유튜브 검색으로 확인) ──
+  - name: "SBS 김태현의 정치쇼"
+    aliases: ["정치쇼", "김태현 라디오", "김태현 녹음"]
+    channels: ["UCLv3v82YNNsa8EsxrcPMjGQ"]          # SBS 시사교양 라디오 - 시교라
+  - name: "SBS 뉴스직격"
+    aliases: ["뉴스직격"]
+    channels: ["UCkinYTS9IHqOEwR1Sze2JTw", "UCLv3v82YNNsa8EsxrcPMjGQ"]   # SBS 뉴스 · 시교라
+  - name: "SBS 뉴스브리핑"
+    aliases: ["뉴스브리핑"]
+    channels: ["UCkinYTS9IHqOEwR1Sze2JTw"]          # SBS 뉴스
+  - name: "SBS 스토브리그"
+    aliases: ["스토브리그"]
+    channels: ["UCkinYTS9IHqOEwR1Sze2JTw"]          # SBS 뉴스
+  - name: "스브스뉴스"
+    aliases: ["스브스뉴스"]
+    channels: ["UCQabORQKQRHP-iUqe-xIFvg"]          # 스브스뉴스
+    recorded: true
+  - name: "JTBC 오대영 라이브"
+    aliases: ["오대영 라이브"]                       # "오대영"만 적으면 진행자와의 약속까지 걸린다
+    channels: ["UCsU-I-vHLiaMfV_ceaYz5rQ"]          # JTBC News
+  - name: "JTBC 뉴스룸"
+    aliases: ["JTBC 뉴스룸"]
+    channels: ["UCsU-I-vHLiaMfV_ceaYz5rQ"]          # JTBC News
+  - name: "JTBC 장르만 여의도"
+    aliases: ["장르만 여의도"]
+    channels: ["UCsqWTNmoaNPvsfeCgaD7BpQ"]          # 장르만 여의도
+  - name: "JTBC 썰전"
+    aliases: ["썰전"]
+    channels: ["UCFL1sCAksD6_7JIZwwHcwjQ", "UCsU-I-vHLiaMfV_ceaYz5rQ"]   # JTBC Entertainment · JTBC News
+    recorded: true
+  - name: "CPBC 김준일의 뉴스공감"
+    aliases: ["뉴스공감"]
+    channels: ["UCw_dOaD8_uPFW9C2MDGxPAQ", "UCqdNP20Fms_nHlUbi1pF0iA"]   # cpbc라디오 · cpbc 뉴스
+  - name: "MBC 뉴스하이킥"
+    aliases: ["뉴스하이킥"]
+    channels: ["UCTTmtS2ljy1vyl_s-d_LEHQ"]          # MBC 라디오 시사
+  - name: "MBC 뉴스외전"
+    aliases: ["뉴스외전"]
+    channels: ["UCF4Wxdo3inmxP-Y59wXDsFw"]          # MBCNEWS
+  - name: "MBC 100분토론"
+    aliases: ["100분토론", "백분토론"]
+    channels: ["UCD46H9Pm3nLqCj7vv3pQkPA", "UCF4Wxdo3inmxP-Y59wXDsFw"]   # MBC 100분 토론 · MBCNEWS
+  - name: "CBS 한판승부"
+    aliases: ["한판승부"]
+    channels: ["UCV9gIwasozKlwz5U2Sa2q6g"]          # 박재홍의 한판승부
+  - name: "TV조선 강펀치"
+    aliases: ["강펀치"]
+    channels: ["UCWlV3Lz_55UaX4JsMj-z__Q"]          # 뉴스TVCHOSUN
+  - name: "TV조선 강적들"
+    aliases: ["강적들"]
+    channels: ["UCuw1hxBo5mDVUhgMzRDk3aw", "UC9nMI127g4Asi_oxJRL0RqA"]   # TVCHOSUN - TV조선 · 강적들
+    recorded: true
+  - name: "TV조선 신통방통"
+    aliases: ["신통방통"]
+    channels: ["UCWlV3Lz_55UaX4JsMj-z__Q"]          # 뉴스TVCHOSUN
+  - name: "TV조선 시사쇼 정치다"
+    aliases: ["시사쇼 정치다"]
+    channels: ["UCWlV3Lz_55UaX4JsMj-z__Q"]          # 뉴스TVCHOSUN
+  - name: "TV조선 엄튜브"
+    aliases: ["엄튜브"]
+    channels: ["UCXsbYbgwmk_zbTTdwCn_1Ig", "UCWlV3Lz_55UaX4JsMj-z__Q"]   # 엄튜브 · 뉴스TVCHOSUN
+  - name: "조선일보 두시엔 김광일"
+    aliases: ["두시엔 김광일"]
+    channels: ["UCdp4_yTBhQmB8E339Lafzow"]          # 조선일보
+  - name: "조선일보 쨍하고 해뜰날"
+    aliases: ["쨍하고 해뜰날"]
+    channels: ["UCdp4_yTBhQmB8E339Lafzow"]          # 조선일보
+  - name: "BBS 아침저널"
+    aliases: ["아침저널", "불교방송 라디오 출연"]
+    channels: ["UCq1jDKl5IRN_n7xhc2xFNJA"]          # BBS 아침저널
+  - name: "KBS 정관용의 시사본부"
+    aliases: ["시사본부"]
+    channels: ["UCMLJc_D3jgFcS_48G7i4V0A"]          # KBS 1라디오
+  - name: "KBS 뉴스레터K"
+    aliases: ["뉴스레터K"]
+    channels: ["UCMLJc_D3jgFcS_48G7i4V0A"]          # KBS 1라디오
+  - name: "KBS 세상의 모든 정보"
+    aliases: ["세상의 모든 정보"]
+    channels: ["UCMLJc_D3jgFcS_48G7i4V0A"]          # KBS 1라디오
+  - name: "KBS 일요진단"
+    aliases: ["일요진단"]
+    channels: ["UCcQTRi69dsVYHN3exePtZ1A"]          # KBS News
+  - name: "KBS광주 무등의 아침"
+    aliases: ["무등의 아침"]
+    channels: ["UCLqL_rpuTp1bIe5YuHjbufA"]          # KBS NEWS 전남광주
+  - name: "MBN 정운갑의 집중분석"
+    aliases: ["집중분석", "MBN 시사스페셜"]
+    channels: ["UCG9aFJTZ-lMCHAiO1KJsirg"]          # MBN News
+    recorded: true
+  - name: "MBN 뉴스와이드"
+    aliases: ["뉴스와이드"]
+    channels: ["UCG9aFJTZ-lMCHAiO1KJsirg"]          # MBN News
+  - name: "MBN 뉴스7"
+    aliases: ["MBN 뉴스 7"]
+    channels: ["UCG9aFJTZ-lMCHAiO1KJsirg"]          # MBN News
+  - name: "MBN 가보자GO"
+    aliases: ["가보자GO"]
+    channels: ["UCYyLIlOJyqkAFKlVjzX5img", "UC84IlgY5HIzxKBZOt8XM5UA"]   # MBN Entertainment · MPLAY
+    recorded: true
+  - name: "YTN 뉴스파이팅"
+    aliases: ["뉴스파이팅"]
+    channels: ["UCwRljhjVWtLqAKbsWGPU_OA"]          # YTN 라디오
+  - name: "YTN 김영수의 더 인터뷰"
+    aliases: ["더 인터뷰"]
+    channels: ["UCwRljhjVWtLqAKbsWGPU_OA"]          # YTN 라디오
+  - name: "YTN 뉴스퀘어"
+    aliases: ["뉴스퀘어"]
+    channels: ["UChlgI3UHCOnwUGzWzbJ3H5w"]          # YTN
+  - name: "YTN 이게 웬 날리지"
+    aliases: ["이게 웬 날리지"]
+    channels: ["UChlgI3UHCOnwUGzWzbJ3H5w"]          # YTN
+    recorded: true
+  - name: "채널A 뉴스A"
+    aliases: ["채널A 뉴스A"]
+    channels: ["UCfq4V1DAuaojnr2ryvWNysw"]          # 채널A News
+  - name: "연합뉴스TV"
+    aliases: ["연합뉴스TV 출연"]
+    channels: ["UCTHCOPwqNfZ0uiKOvFyhGwg"]          # 연합뉴스TV
+  - name: "kbc 여의도초대석"
+    aliases: ["여의도초대석"]
+    channels: ["UCWHcK8Uu0mBm4iFc_eoGinA"]          # kbc 여의도 초대석
+    recorded: true
+  - name: "KBC 뉴스메이커"
+    aliases: ["KBC 뉴스메이커"]
+    channels: ["UCVcLszfUBN9rTmc0A0uDRSQ"]          # KBC 뉴스
+    recorded: true
+  - name: "TBC 8뉴스"
+    aliases: ["TBC 8 뉴스"]
+    channels: ["UCREjdu30qQ0Mfrbz9t-gt9A"]          # TBC뉴스
+    recorded: true
+  - name: "TJB 대전방송"
+    aliases: ["TJB"]
+    channels: ["UCfyY-4xoQHDlRvCIXPhlubQ"]          # TJB NEWS
+    recorded: true
+  - name: "국회방송 민심탐험대"
+    aliases: ["민심탐험대"]
+    channels: ["UCL-WOj1FxKR8Hlzg5tvnWKg"]          # NATV 국회방송
+    recorded: true
+  - name: "시사IN 김은지의 뉴스IN"
+    aliases: ["김은지의 뉴스IN"]
+    channels: ["UCaVuYo_tiiNzTSmlnM-A2kQ"]          # 시사IN
+  - name: "아주경제 신율의 정치미각"
+    aliases: ["정치미각"]
+    channels: ["UCDMvEcwLM7Vth4h-lWFurAQ"]          # 아주ABC
+  - name: "머니투데이 터치다운"
+    aliases: ["터치다운"]
+    channels: ["UCoiydSu2BG9axZmoY8zpQrg"]          # 채널M
+  - name: "아시아경제 AK라디오"
+    aliases: ["AK라디오"]
+    channels: ["UCswHl6Hq9rNApoM4W7sDHpg"]          # 아시아경제 소종섭의 시사쇼
+    recorded: true
+  - name: "뉴스핌 윤동열의 시대유감"
+    aliases: ["시대유감"]
+    channels: ["UCq7af5lj-gUy1qeN9DlNI9g"]          # 뉴스핌TV
+  - name: "여의도너머 다깐다"
+    aliases: ["다깐다"]
+    channels: ["UCIDNr5dMPYQwwklOqJRUvWw"]          # 여의도너머
+  - name: "메디치미디어"
+    aliases: ["메디치미디어"]
+    channels: ["UCRRplhBrgNjauY9teZQbhOQ"]          # 메디치미디어
+    recorded: true
+  - name: "정규재tv"
+    aliases: ["정규재tv"]
+    channels: ["UC9V_EGoxpG97PDlCyioosnQ"]          # 정규재tv 시즌3
+    recorded: true
+  - name: "부읽남TV"
+    aliases: ["부읽남"]
+    channels: ["UC2QeHNJFfuQWB4cy3M-745g"]          # 부읽남TV
+    recorded: true
+  - name: "공부왕찐천재"
+    aliases: ["공부왕찐천재"]
+    channels: ["UCkxbPwdaV74Erdxt97Nt23w"]          # 공부왕찐천재 홍진경
+    recorded: true
+  - name: "이효석아카데미"
+    aliases: ["이효석 아카데미"]
+    channels: ["UCxvdCnvGODDyuvnELnLkQWw"]          # 이효석아카데미
+  - name: "에스오디"
+    aliases: ["에스오디"]
+    channels: ["UCSPMRoAphbObUYeDaX367Fg"]          # 에스오디 SOD
+    recorded: true
+
+  # 신문사·개인 유튜브, 지역 방송 — 제목에 "일보·신문·기자"가 있어도 이 이름이 있으면 방송으로 본다
+  - name: "동아일보 법정모독"
+    aliases: ["법정모독"]
+    channels: ["UCnHyx6H7fhKfUoAAaVGYvxQ"]          # 동아일보
+  - name: "동아일보 정치를 부탁해"
+    aliases: ["정치를 부탁해"]
+    channels: ["UCnHyx6H7fhKfUoAAaVGYvxQ"]          # 동아일보
+  - name: "조선일보 흑백여의도"
+    aliases: ["흑백여의도"]
+    channels: ["UCdp4_yTBhQmB8E339Lafzow"]          # 조선일보
+  - name: "이데일리 신율의 이슈메이커"
+    aliases: ["신율의 이슈메이커", "신율의 뉴스메이커"]
+    channels: ["UC8Sv6O3Ux8ePVqorx8aOBMg", "UCYmvYkfraHxTeIvMviuJUhw"]   # 이데일리TV · 이데일리 이슈메이커
+  - name: "시사저널 유튜브"
+    aliases: ["시사저널 유튜브"]
+    channels: ["UCYo4GYn_GeqRcdkraHe83GQ"]          # 시사저널 TV
+    recorded: true
+  - name: "아주경제 쎈터뷰"
+    aliases: ["쎈터뷰"]
+    channels: ["UCDMvEcwLM7Vth4h-lWFurAQ"]          # 아주ABC
+    recorded: true
+  - name: "김성회의 G식백과"
+    aliases: ["G식백과", "김성회 지식백과"]
+    channels: ["UCZ0bi2aVJngKLwFTU5g_fLQ"]          # 김성회의 G식백과
+  - name: "CBS 질문하는 기자"
+    aliases: ["질문하는 기자"]
+    channels: ["UCIvwdx6nCpysQto1gzVm4Rw", "UCa97kDUvLn9OSn9xTX0uM_g"]   # 이정주의 질문하는 기자 · CBS노컷뉴스
+  - name: "CBS 노컷뉴스 유튜브"
+    aliases: ["노컷뉴스-Y"]
+    channels: ["UCa97kDUvLn9OSn9xTX0uM_g"]          # CBS노컷뉴스
+  - name: "매일신문 유튜브"
+    aliases: ["매일신문 최훈민", "매일 신문 유튜브"]
+    channels: ["UCGrraKQiTF-ml0KqPQ8mrUA"]          # 매일신문
+  - name: "부산일보 유튜브"
+    aliases: ["부산일보 유튜브"]
+    channels: ["UCHMl6cx4Q1JsvTwAT2gA8Vw"]          # 부산일보TV
+  - name: "월간중앙 유튜브"
+    aliases: ["월간중앙 유튜브"]
+    channels: ["UCaKMfy3BxpLOvUUUhYhHmPQ"]          # 월간중앙
+    recorded: true
+  - name: "파이낸셜뉴스 유튜브"
+    aliases: ["파이낸셜뉴스 유튜브"]
+    channels: ["UCGntVCJZW44CxkV3stW1FHg"]          # 파이낸셜뉴스
+    recorded: true
+  - name: "뉴스1TV"
+    aliases: ["뉴스1TV", "뉴스1 유튜브"]
+    channels: ["UCHBvfByzuzamrZiL398jopQ"]          # 뉴스1TV
+    recorded: true
+  - name: "뉴스토마토 뉴스인사이다"
+    aliases: ["뉴스인사이다"]
+    channels: ["UCYUGo6ZfQZCTMrK9rMDijNQ"]          # 뉴스토마토
+  - name: "펜앤마이크"
+    aliases: ["펜앤마이크"]
+    channels: ["UCOqCunaF9qVN8bXwsK0HT3g"]          # 펜앤마이크TV
+    recorded: true
+  - name: "전인구경제연구소"
+    aliases: ["전인구"]
+    channels: ["UCznImSIaxZR7fdLCICLdgaQ"]          # 전인구경제연구소
+    recorded: true
+  - name: "교육대기자TV"
+    aliases: ["교육대기자"]
+    channels: ["UCy1x3GhPFHtno57QTFmZPhQ"]          # 교육대기자TV
+    recorded: true
+  - name: "EBN 산업경제"
+    aliases: ["EBN 산업경제"]
+    channels: ["UCqRZYiC0-5eKr9eXpavOH1Q"]          # EBN 산업경제
+    recorded: true
+  - name: "KBC 광주방송 대담"
+    aliases: ["KBC광주방송 대담", "KBC광주방송 신년대담", "민방대담"]
+    channels: ["UCVcLszfUBN9rTmc0A0uDRSQ", "UC-wL5ml0t2M_947DLIHdDjg"]   # KBC 뉴스 · KBC 콘텐츠
+    recorded: true
+  - name: "대구MBC 대담"
+    aliases: ["대구MBC 대담"]
+    channels: ["UCNbYt65wiTchnxD-KNwXsAA"]          # 대구MBC뉴스
+    recorded: true
+  - name: "울산MBC"
+    aliases: ["울산MBC"]
+    channels: ["UCMlbFuPcb-5s7_XWvtbRAiQ"]          # 울산MBC뉴스
+    recorded: true
+
 # 목록에 없는 새 방송을 놓치지 않으려는 낱말들 — 제목에 media_words 가 있는데 어느 프로그램에도 안 맞고
 # not_media_words 도 없으면 "모르는 방송 일정"으로 텔레그램에 한 번 알린다(저장은 하지 않는다).
 media_words: ["KBS", "MBC", "SBS", "CBS", "YTN", "JTBC", "MBN", "OBS", "TV조선", "티비조선", "채널A", "TBS", "BBS",
               "국회방송", "연합뉴스TV", "라디오", "유튜브", "출연", "생방", "녹화"]
 not_media_words: ["오찬", "만찬", "조찬", "식사", "포럼", "토론회", "세미나", "간담회", "신문", "일보", "월간", "주간",
-                  "기자", "반장", "촬영"]
+                  "기자", "반장", "촬영", "팀약", "리셉션", "차담", "면담", "업무보고", "마라톤", "음악회", "노조", "모금"]
 # 일정을 지우지 않고 앞에 적어 두는 경우가 있다("잠정 연기)…") — 이런 일정은 방송으로 보지 않는다
 cancel_words: ["취소", "연기", "순연", "불참"]

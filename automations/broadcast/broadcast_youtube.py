@@ -12,10 +12,12 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass, replace
 from datetime import datetime, timedelta
+from urllib.parse import quote
 
 import requests
 
 from broadcast_calendar import KST, Airing
+from broadcast_programs import norm
 
 API = "https://www.googleapis.com/youtube/v3"
 MIN_SEC, FULL_SEC = 600, 3600      # 10분 미만은 발췌, 60분 이상은 방송 전체
@@ -80,6 +82,46 @@ def uploads(channel_id: str, since: datetime, api_key: str, session, max_pages: 
     return out
 
 
+class _Silent:
+    """yt-dlp 가 아무것도 찍지 못하게 한다 — 오류 문구에 주소(채널 id·검색어)가 들어 있다."""
+    debug = warning = error = staticmethod(lambda *a, **k: None)
+
+
+def channel_search(channel_id: str, query: str, limit: int = 600) -> list[str]:
+    """채널 안에서 검색한 영상 id 들(관련도순, limit 개까지). 지난 방송 소급에 쓴다.
+
+    올린 영상 목록(uploads)은 최신순이라 2년 전 방송에는 닿지 못하고(뉴스 채널은 하루 150개를 올린다),
+    공식 창구의 검색은 한 번에 100단위라 수백 건을 찾으면 하루 한도를 넘는다. 유튜브 누리집의 채널 안 검색은
+    한도가 없다. 게시 시각은 주지 않으므로 details() 로 채운다. 2026-12-01 실측: 채널A 뉴스에서
+    "이준석 정치시그널" 505개 → 캘린더의 27건 가운데 27건의 영상이 그 안에 있었다.
+    """
+    from yt_dlp import YoutubeDL            # 소급 때만 쓴다 — 평소 실행은 이 모듈 없이도 돈다
+
+    url = f"https://www.youtube.com/channel/{channel_id}/search?query={quote(query)}"
+    opts = {"extract_flat": True, "quiet": True, "no_warnings": True, "playlistend": limit, "logger": _Silent()}
+    try:
+        with YoutubeDL(opts) as ydl:
+            info = ydl.extract_info(url, download=False) or {}
+    except Exception as exc:  # noqa: BLE001 - 문구에 주소가 들어 있다. 종류만 남긴다
+        raise YoutubeError(f"채널 검색 실패 ({type(exc).__name__})") from None
+    return [e["id"] for e in info.get("entries") or [] if e and e.get("id")]
+
+
+def details(ids: list[str], api_key: str, session) -> list[Video]:
+    """영상 id 들 → 제목·게시 시각·길이(50개에 1단위). 지워졌거나 비공개가 된 영상은 빠진다."""
+    out: list[Video] = []
+    for i in range(0, len(ids), 50):
+        data = _get(session, "videos", {"part": "snippet,contentDetails", "id": ",".join(ids[i:i + 50]), "key": api_key},
+                    "영상 정보")
+        for it in data.get("items") or []:
+            snippet = it.get("snippet") or {}
+            if it.get("id") and snippet.get("publishedAt"):
+                out.append(Video(it["id"], snippet.get("title") or "", _time(snippet["publishedAt"]),
+                                 snippet.get("channelId") or "",
+                                 _seconds((it.get("contentDetails") or {}).get("duration") or "")))
+    return out
+
+
 def _seconds(iso: str) -> int:
     """ISO 8601 길이(PT24M10S · PT1H26M33S · P1DT2H) → 초."""
     m = re.fullmatch(r"P(?:(\d+)D)?(?:T(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?)?", iso or "")
@@ -112,10 +154,21 @@ def window(airing: Airing) -> tuple[datetime, datetime]:
     return midnight, airing.start + timedelta(days=LIVE_DAYS)
 
 
-def candidates(airing: Airing, videos: list[Video], member: str, used: set[str]) -> list[Video]:
-    """그 방송의 영상일 수 있는 것: 범위 안에 올라왔고, 제목에 의원 이름이 있고, 아직 쓰지 않은 것."""
+def candidates(airing: Airing, videos: list[Video], member: str, used: set[str],
+               before: datetime | None = None) -> list[Video]:
+    """그 방송의 영상일 수 있는 것: 범위 안에 올라왔고, 제목에 의원 이름이 있고, 아직 쓰지 않은 것.
+
+    before = 같은 프로그램의 다음 방송 날 0시. 그 뒤에 올라온 것은 다음 방송의 영상이다 — 사흘 안에 두 번
+    나가면 뒤 방송의 영상이 앞 방송의 기록이 됐다(검토 2026-12-01).
+    제목에 프로그램 이름이 든 것이 하나라도 있으면 그것만 남긴다 — 뉴스 채널은 같은 날 다른 코너가 의원을
+    다룬 영상도 올리고, 그 자막에도 의원 이름이 나온다. 하나도 없으면 가리지 않는다(제목에 프로그램 이름을 안 적는 채널).
+    """
     lo, hi = window(airing)
-    return [v for v in videos if lo <= v.published <= hi and member in v.title and v.video_id not in used]
+    picked = [v for v in videos if lo <= v.published <= hi and (before is None or v.published < before)
+              and member in v.title and v.video_id not in used]
+    names = [norm(a) for a in (airing.program.aliases if airing.program else ())]
+    named = [v for v in picked if any(a and a in norm(v.title) for a in names)]
+    return named or picked
 
 
 def rank(videos: list[Video]) -> list[Video]:

@@ -50,10 +50,19 @@ def _has(title: str, words: tuple[str, ...]) -> bool:
     return any(norm(w) and norm(w) in title for w in words)
 
 
+def _cancelled(title: str, words: tuple[str, ...]) -> bool:
+    """취소·연기 낱말이 한 낱말의 머리나 꼬리에 있나("잠정 연기)", "방송취소").
+
+    제목을 붙여 놓고 찾으면 "출연 기사 배차"가 '연기'로 읽혀, 진짜 방송이 알림도 없이 빠진다(검토 2026-12-01).
+    """
+    tokens = re.sub(r"[^0-9a-z가-힣]+", " ", (title or "").lower()).split()
+    return any(tok.startswith(w) or tok.endswith(w) for tok in tokens for w in words if w)
+
+
 def classify(title: str, rules: Rules) -> Program | Literal["unknown"] | None:
     """일정 제목 → 그 프로그램 / "unknown"(방송 같은데 목록에 없음) / None(방송 아님)."""
     t = norm(title)
-    if not t or _has(t, rules.cancel_words):
+    if not t or _cancelled(title, rules.cancel_words):
         return None
     best: tuple[int, Program] | None = None
     for p in rules.programs:

@@ -61,3 +61,15 @@ def test_every_program_has_channel():
 
 def test_norm_ignores_case_spaces_and_marks():
     assert norm(" 7:20 도착) KBS1-R <전격시사>") == "720도착kbs1r전격시사"
+
+
+@pytest.mark.parametrize("title,name", [
+    ("[방송] 뉴스쇼 출연 - 기사 배차 7시", "CBS 뉴스쇼"),          # "출연 기사" 를 붙여 읽으면 '연기'가 된다
+    ("MBC 시선집중 출연 기념", "MBC 시선집중"),
+])
+def test_cancel_word_is_not_found_across_words(title, name):   # 검토 I3 — 진짜 방송이 알림 없이 빠졌다
+    assert classify(title, RULES).name == name
+
+
+def test_cancel_word_glued_to_other_words_still_counts():
+    assert classify("KBS1-R 전격시사 방송취소", RULES) is None

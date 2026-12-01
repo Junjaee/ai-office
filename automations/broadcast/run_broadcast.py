@@ -6,7 +6,10 @@
 사용:
   python run_broadcast.py                       # 실제 실행 (끝나면 상태 파일 커밋·push)
   python run_broadcast.py --dry-run             # 받지 않고 판별만(저장·알림·상태 파일 없음)
-  옵션: --config 경로, --since YYYY-MM-DD --until YYYY-MM-DD (기본: 지난 14일)
+  옵션: --config 경로, --since YYYY-MM-DD --until YYYY-MM-DD (기본: 지난 14일), --max-minutes N
+
+날짜를 손으로 주면 **지난 방송 소급**이다: 알림을 보내지 않고, 포기하지 않고, 한 달 넘은 방송은 채널 안 검색으로
+영상을 찾고, 자막은 받았는데 화자를 못 나눈 방송은 다시 다듬는다. 같은 범위를 몇 번 돌려도 남은 것만 한다.
 
 **공개 저장소라 출력·상태 파일·예외 문구에는 건수만 남긴다.** 일정 제목, 프로그램 이름, 영상 제목·주소,
 자막은 드라이브와 텔레그램에만 간다. 방송 하나를 다루다 난 예외는 종류만 세고 넘어간다.
@@ -37,13 +40,16 @@ except ImportError:  # 보고 모듈이 없으면 보고 없이 동작
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from broadcast_calendar import Airing, airings, fetch_events  # noqa: E402
-from broadcast_caption import Caption, CaptionBlocked, NoCaptions, fetch_caption  # noqa: E402
+from broadcast_caption import Caption, CaptionBlocked, CaptionError, NoCaptions, fetch_caption  # noqa: E402
 from broadcast_polish import PolishFailed, find_interview, raw_text, split_speakers  # noqa: E402
 from broadcast_programs import load_rules  # noqa: E402
 from broadcast_store import (  # noqa: E402
-    INFO, POLISHED, RAW, ROOT_NAME, airing_folder, ensure_folder, entry, info_md, load_ledger, put, save_ledger, used_videos,
+    INFO, POLISHED, RAW, ROOT_NAME, airing_folder, ensure_folder, entry, folder_name, info_md, load_ledger, put,
+    save_ledger, used_videos,
 )
-from broadcast_youtube import FULL_SEC, Video, candidates, durations, rank, uploads, window  # noqa: E402
+from broadcast_youtube import (  # noqa: E402
+    FULL_SEC, Video, candidates, channel_search, details, durations, rank, uploads, window,
+)
 
 KST = timezone(timedelta(hours=9))
 AUTOMATION_ID = "broadcast"
@@ -53,6 +59,8 @@ HERE = Path(__file__).resolve().parent
 RECORDED_NOTE = "녹화 방송 — 영상이 맞는지 확인해 주세요"
 NO_CAPTION_NOTE = "자막을 받지 못했습니다"
 TELEGRAM_FAIL = "텔레그램 전송 실패: "     # automations/common/telegram_bot.py 의 send_message 가 던지는 문구의 머리
+SEARCH_AFTER_DAYS = 30                     # 이보다 오래된 방송은 올린 영상 목록(최신순)으로 닿기 어렵다 → 채널 안 검색
+SETTLED_DAYS = 2                           # 올라온 지 이만큼 지났는데 자막이 없으면 앞으로도 없다
 
 
 @dataclass
@@ -60,6 +68,7 @@ class Deps:
     """바깥 세계. 테스트는 가짜를 넣는다."""
     events: Callable[[datetime, datetime], list[dict]]
     uploads: Callable[[str, datetime], list[Video]]
+    search: Callable[[str, str], list[Video]]          # (채널, 검색어) → 영상들. 지난 방송 소급 때만
     durations: Callable[[list[Video]], list[Video]]
     caption: Callable[[str], Caption]
     llm: Any
@@ -113,6 +122,7 @@ def build_deps(cfg: dict, dry_run: bool) -> Deps:
     return Deps(
         events=lambda since, until: fetch_events(calendar, cfg["calendar_id"], since, until),
         uploads=lambda channel, since: uploads(channel, since, api_key, session),
+        search=lambda channel, query: details(channel_search(channel, query), api_key, session),
         durations=lambda videos: durations(videos, api_key, session),
         caption=lambda video_id: fetch_caption(cfg["caption_base"], caption_token, video_id, session),
         llm=LLM(["claude_cli", "gemini"]),
@@ -177,11 +187,15 @@ class _Run:
         self.member = cfg["member"]
         self.parent = cfg["drive_parent_id"]
         self.stats = {"airings": 0, "saved": 0, "waiting": 0, "failed": 0, "unknown": 0}
-        self.captioned = self.polished = 0
+        self.captioned = self.polished = self.caption_errors = 0
+        self.days: dict[str, set[datetime]] = {}                 # 프로그램 → 이번 범위에서 방송한 날들(0시)
+        self.pools: dict[tuple[str, str], list[Video]] = {}      # (채널, 프로그램) → 채널 안 검색 결과
         found = deps.drive.find(self.parent, ROOT_NAME)
         # 시험 실행은 폴더도 만들지 않는다
         self.root_id = found["id"] if found else (None if dry_run else ensure_folder(deps.drive, self.parent, ROOT_NAME))
         self.ledger = load_ledger(deps.drive, self.root_id) if self.root_id else {"version": 1, "events": {}}
+        # 방송 폴더 이름(날짜_프로그램) → 그 방송을 맡은 일정. 도착 시각을 따로 적은 일정이 같은 방송을 또 집지 않게 한다
+        self.keys = {e["key"]: eid for eid, e in self.ledger["events"].items() if e.get("key")}
 
     # ── 기록·알림 ──
     def _save_ledger(self) -> None:
@@ -194,6 +208,9 @@ class _Run:
             return
         e = entry(self.ledger, airing.event_id)
         if kind in e["notified"]:
+            return
+        if self.manual:                     # 소급 — 수백 통을 보내지 않는다. 보낸 것으로 적어 나중에도 가지 않게 한다
+            e["notified"].append(kind)      # 기록 파일은 do_work 가 끝에 한 번 쓴다
             return
         try:
             self.deps.notify(text)
@@ -214,8 +231,12 @@ class _Run:
 
     def handle(self, airing: Airing) -> None:
         self.stats["airings"] += 1
+        if self.keys.setdefault(folder_name(airing), airing.event_id) != airing.event_id:
+            return                                              # 같은 날 같은 프로그램의 다른 일정이 맡았다
         e = self.ledger["events"].get(airing.event_id) or {}
-        if e.get("saved_at"):                                   # 끝난 방송 — 못 보낸 알림만 다시
+        # 소급에서는 자막은 받았는데 화자를 못 나눈 방송을 다시 다듬는다(클로드 한도에 걸린 날의 것)
+        redo = self.manual and e.get("captioned") and not e.get("polished")
+        if e.get("saved_at") and not redo:                      # 끝난 방송 — 못 보낸 알림만 다시
             video = Video(e["video_id"], "", airing.start, "") if e.get("video_id") else None
             self._notify_once(airing, "saved", notify_text("saved", airing, video, e.get("folder_id", ""),
                                                            bool(e.get("polished")), bool(e.get("captioned", True))))
@@ -227,15 +248,17 @@ class _Run:
         # 첫 시도가 곧 "2주 지남"이라, 유튜브가 한 번 막기만 해도 끝난 방송이 돼 버린다 — 그때는 포기하지 않는다.
         giving_up = (not self.manual
                      and self.deps.now - airing.start >= timedelta(days=int(self.cfg.get("give_up_days", 13))))
-        ranked = self._find_videos(airing)
+        ranked = self._find_videos(airing, e.get("video_id"))
         if self.dry:
             self.progress(f"시험 실행 — 영상 후보 {len(ranked)}개")
             self.stats["waiting"] += 1
             return
 
-        video, caption = self._fetch_caption(ranked)
+        video, caption, settled = self._fetch_caption(ranked)
         if caption is None:
-            if giving_up and video is not None:                 # 영상은 찾았다 — 주소만이라도 남긴다
+            if e.get("saved_at"):                               # 다시 다듬으려던 방송 — 저장해 둔 것을 그대로 둔다
+                self.stats["waiting"] += 1
+            elif video is not None and (giving_up or settled):  # 영상은 찾았다 — 주소만이라도 남긴다
                 self._save(airing, video, None, None)
             else:
                 if giving_up:
@@ -245,30 +268,50 @@ class _Run:
         self.captioned += 1
         self._save(airing, video, caption, self._polish(airing, video, caption))
 
-    def _find_videos(self, airing: Airing) -> list[Video]:
-        since = window(airing)[0]
+    def _channel_videos(self, airing: Airing, channel: str) -> list[Video]:
+        if self.manual and self.deps.now - airing.start > timedelta(days=SEARCH_AFTER_DAYS):
+            key = (channel, airing.program.name)
+            if key not in self.pools:                           # 프로그램마다 한 번만 찾는다
+                self.pools[key] = self.deps.search(channel, f"{self.member} {airing.program.aliases[0]}")
+            return self.pools[key]
+        return self.deps.uploads(channel, window(airing)[0])
+
+    def _find_videos(self, airing: Airing, own: str | None = None) -> list[Video]:
         seen: dict[str, Video] = {}
         for channel in airing.program.channels:
-            for v in self.deps.uploads(channel, since):
+            for v in self._channel_videos(airing, channel):
                 seen.setdefault(v.video_id, v)
-        picked = candidates(airing, list(seen.values()), self.member, used_videos(self.ledger))
+        day = airing.start.replace(hour=0, minute=0, second=0, microsecond=0)
+        later = [d for d in self.days.get(airing.program.name, ()) if d > day]
+        before = min(later) if later and not airing.program.recorded else None
+        picked = candidates(airing, list(seen.values()), self.member, used_videos(self.ledger) - {own}, before)
         if not picked:
             return []
         return rank(self.deps.durations(picked))[: int(self.cfg.get("max_candidates", 2))]
 
-    def _fetch_caption(self, ranked: list[Video]) -> tuple[Video | None, Caption | None]:
-        """고른 순서대로 자막을 받는다. (영상, 자막) — 자막을 못 받았으면 (찾은 영상 또는 None, None)."""
+    def _fetch_caption(self, ranked: list[Video]) -> tuple[Video | None, Caption | None, bool]:
+        """고른 순서대로 자막을 받는다. (영상, 자막, 확정) — 자막을 못 받았으면 (찾은 영상 또는 None, None, 확정).
+
+        다음 후보로 넘어가는 것은 앞 후보가 확실히 아닐 때만이다: 자막에 의원 이름이 없거나, 올라온 지 한참 됐는데
+        자막이 없을 때. 잠깐 막힌 것(503)이나 길이 고장 난 것(401·502)에 2순위로 넘어가면, 1순위가 받아질 수 있었는데도
+        2순위가 그 방송의 기록으로 굳는다(검토 2026-12-01). 확정 = 찾은 영상에 자막이 앞으로도 없다.
+        """
         fallback: Video | None = None
         for video in ranked:
             try:
                 caption = self.deps.caption(video.video_id)
-            except (NoCaptions, CaptionBlocked):
+            except NoCaptions:
                 fallback = fallback or video
-                continue
+                if self.deps.now - video.published > timedelta(days=SETTLED_DAYS):
+                    continue
+                return fallback, None, False                    # 갓 올라온 영상 — 자막이 곧 붙는다
+            except (CaptionBlocked, CaptionError) as exc:
+                self.caption_errors += isinstance(exc, CaptionError)
+                return fallback or video, None, False
             if self.member not in caption.text:                 # 의원이 안 나오는 영상 — 이 후보는 버린다
                 continue
-            return video, caption
-        return fallback, None
+            return video, caption, False
+        return fallback, None, fallback is not None
 
     def _polish(self, airing: Airing, video: Video, caption: Caption) -> str | None:
         """말한 사람을 나눈 글. 안 되면 None(원본만 저장한다)."""
@@ -297,7 +340,7 @@ class _Run:
 
         e = entry(self.ledger, airing.event_id)
         e.update(video_id=video.video_id, saved_at=now.isoformat(timespec="seconds"), polished=bool(polished),
-                 captioned=caption is not None, folder_id=folder)
+                 captioned=caption is not None, folder_id=folder, key=folder_name(airing))
         self._save_ledger()                                     # 알림보다 먼저 — 알림이 실패해도 다시 받지 않는다
         self.stats["saved"] += 1
         self._notify_once(airing, "saved", notify_text("saved", airing, video, folder, bool(polished), caption is not None))
@@ -321,8 +364,18 @@ def do_work(cfg: dict, args: argparse.Namespace, progress, deps: Deps | None = N
     found = airings(deps.events(since, until), rules, deps.now)
     run = _Run(cfg, deps, progress, dry_run, manual_range=bool(until_day or _day(getattr(args, "since", ""))))
     for airing in found:
+        if airing.program is not None:
+            run.days.setdefault(airing.program.name, set()).add(
+                airing.start.replace(hour=0, minute=0, second=0, microsecond=0))
+    limit = float(getattr(args, "max_minutes", 0) or 0)       # 소급은 몇 시간 걸린다 — 작업이 끊기기 전에 스스로 멈춘다
+    deadline = time.monotonic() + limit * 60 if limit > 0 else None
+    for airing in found:
         if airing.program is None:
             run.unknown(airing)
+            continue
+        if deadline is not None and time.monotonic() >= deadline:
+            run.stats["airings"] += 1                           # 남은 방송은 다음 실행에서
+            run.stats["waiting"] += 1
             continue
         try:
             run.handle(airing)
@@ -330,8 +383,10 @@ def do_work(cfg: dict, args: argparse.Namespace, progress, deps: Deps | None = N
             run.stats["failed"] += 1
             progress(f"방송 1건 실패 — {type(exc).__name__}")
 
+    if run.manual:
+        run._save_ledger()                                      # 보내지 않고 적어 둔 알림 표시
     s = run.stats
-    ok = s["failed"] == 0
+    ok = s["failed"] == 0 and run.caption_errors == 0
     find_note = f"방송 일정 {s['airings']}건" + (f", 목록에 없는 방송 {s['unknown']}건" if s["unknown"] else "")
     return {
         "counts": dict(s),
@@ -353,6 +408,7 @@ def parse_args(argv: list[str]) -> argparse.Namespace:
     p.add_argument("--config", default=str(HERE / "config.actions.yaml"), help="설정 파일 경로")
     p.add_argument("--since", default="", help="이 날부터의 일정 (YYYY-MM-DD, 기본: 지난 14일)")
     p.add_argument("--until", default="", help="이 날까지의 일정 (YYYY-MM-DD, 기본: 지금)")
+    p.add_argument("--max-minutes", type=float, default=0, help="이만큼 지나면 남은 방송은 다음 실행으로 (0 = 끝까지)")
     return p.parse_args(argv)
 
 
