@@ -532,3 +532,25 @@ def test_regular_run_ignores_broadcasts_older_than_two_weeks(press, monkeypatch)
     press.events = events
     out = run_once(press)
     assert seen["days"] == 45 and out["counts"]["airings"] == 0 and out["counts"]["unknown"] == 0 and press.sent == []
+
+
+def test_backfill_rests_when_captions_keep_getting_blocked(old):
+    """유튜브의 막힘은 몇 분씩 뭉친다. 막혔는데 쉬지 않고 다음 방송을 두드리면 한 번의 실행이 통째로 헛돈다(2026-12-01 소급 실측)."""
+    old.events = lambda a, b: [ev(f"o{i}", "KBS1-R 전격시사", f"2025-03-{10 + i}T07:30:00+09:00", f"2025-03-{10 + i}T08:00:00+09:00")
+                               for i in range(4)]
+    old.search = lambda ch, q, after=None, before=None: [] if after is not None else [
+        Video(f"v{i}", "[전격시사] 이준석 의원", datetime(2025, 3, 10 + i, 8, 10, tzinfo=KST), ch, 1450) for i in range(4)]
+    old.durations = _lengths({f"v{i}": 1450 for i in range(4)})
+    old.caption = raises(CaptionBlocked)
+    rests = []
+    old.sleep = rests.append
+    assert backfill(old)["counts"]["waiting"] == 4
+    assert rests == [120, 240, 300]                             # 첫 막힘 뒤부터, 길어지되 5분까지
+
+
+def test_regular_run_does_not_rest(deps):
+    deps.caption = raises(CaptionBlocked)
+    rests = []
+    deps.sleep = rests.append
+    run_once(deps)
+    assert rests == []

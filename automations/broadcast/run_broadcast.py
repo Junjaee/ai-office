@@ -78,6 +78,7 @@ class Deps:
     now: datetime
     press_search: Callable[[str], list] | None = None          # 구글 뉴스 검색어 → 기사들(지면 인터뷰)
     press_fetch: Callable[[str], tuple[str, str]] | None = None  # 구글 뉴스 주소 → (원문 주소, 본문)
+    sleep: Callable[[float], Any] = time.sleep
 
 
 class MissingEnv(RuntimeError):
@@ -215,6 +216,7 @@ class _Run:
         self.stats = {"airings": 0, "saved": 0, "waiting": 0, "failed": 0, "unknown": 0}
         self.captioned = self.polished = self.caption_errors = self.no_video = 0
         self.press_n = {"total": 0, "saved": 0, "waiting": 0, "blocked": 0}
+        self.blocked_streak = 0                                  # 자막이 연달아 막힌 방송 수
         self.days: dict[str, set[datetime]] = {}                 # 프로그램 → 이번 범위에서 방송한 날들(0시)
         self.pools: dict[tuple[str, str], list[Video]] = {}      # (채널, 프로그램) → 채널 안 검색 결과
         found = deps.drive.find(self.parent, ROOT_NAME)
@@ -330,6 +332,10 @@ class _Run:
             self.stats["waiting"] += 1
             return
 
+        # 유튜브의 막힘은 몇 분씩 뭉친다. 소급에서 막혔는데 쉬지 않고 다음 방송을 두드리면 한 번의 실행이 통째로
+        # 헛돌고(26분에 2건 — 2026-12-01), 두드릴수록 막힘이 길어진다. 연달아 막히면 2분·4분·5분 쉬었다 간다.
+        if self.manual and ranked and self.blocked_streak:
+            self.deps.sleep(min(120 * self.blocked_streak, 300))
         video, caption, settled = self._fetch_caption(ranked)
         self.no_video += not ranked
         if caption is None:
@@ -404,7 +410,9 @@ class _Run:
                 return fallback, None, False                    # 갓 올라온 영상 — 자막이 곧 붙는다
             except (CaptionBlocked, CaptionError) as exc:
                 self.caption_errors += isinstance(exc, CaptionError)
+                self.blocked_streak += 1
                 return fallback or video, None, False
+            self.blocked_streak = 0
             if self.member not in caption.text:                 # 의원이 안 나오는 영상 — 이 후보는 버린다
                 continue
             return video, caption, False
