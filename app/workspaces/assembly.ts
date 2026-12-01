@@ -135,9 +135,8 @@ export const AUTOMATIONS: AutomationDef[] = [
     workflow: "minutes.yml", // 예약 없음 — 수동으로만 (2026-09-11)
     takes: ["국회 회의록 사이트"], gives: ["드라이브 · 회의록"],
     tasks: [
-      { id: "collect", name: "회의록 수집", title: "회의록 기록관", role: "본회의·위원회 회의록 목록 조회와 PDF 저장", colors: ["#6b3d34", "#d9efee", "#006bce"] },
+      { id: "collect", name: "회의록 수집", title: "회의록 기록관", role: "본회의·상임위·특위·예결위·국정감사·국정조사 회의록을 찾아 PDF 저장", colors: ["#6b3d34", "#d9efee", "#006bce"] },
       { id: "replace", name: "확정본 교체", title: "확정본 교정원", role: "임시회의록이 확정본으로 바뀌면 다시 저장", colors: ["#2f2a3d", "#cfd6dc", "#b9cbdc"] },
-      { id: "audit", name: "국감·국조 수집", title: "국감 기록관", role: "국정감사·국정조사는 사이트에서 직접 수집", colors: ["#8a4a3c", "#b9cbdc", "#006bce"], planned: true },
     ],
   },
   {
