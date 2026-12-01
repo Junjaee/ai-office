@@ -1,8 +1,13 @@
 name: 진단 (네트워크)
 on:
   workflow_dispatch:
+    inputs:
+      job:
+        description: "돌릴 진단 (all = 전부, 아니면 job 이름 하나)"
+        default: "all"
 jobs:
   github-runner:
+    if: inputs.job == 'all' || inputs.job == 'github-runner'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -21,6 +26,7 @@ jobs:
 
   webcast-live:
     # 국회 생중계 AI 자막(webcast.go.kr)을 해외 서버에서 받을 수 있는지 (실시간 발언 요약 자동화 사전 조사, 2026-11-05)
+    if: inputs.job == 'all' || inputs.job == 'webcast-live'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -62,6 +68,7 @@ jobs:
           EOF
 
   office-runner:
+    if: inputs.job == 'all' || inputs.job == 'office-runner'
     runs-on: [self-hosted, windows, kr-office]
     timeout-minutes: 5
     steps:
@@ -77,6 +84,7 @@ jobs:
 
   childcare:
     # 아이사랑 로그인이 /logout 으로 되돌이치는 원인 찾기 (2026-11-10)
+    if: inputs.job == 'all' || inputs.job == 'childcare'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -90,3 +98,50 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: 들어가는 길별 주소 이동 경로
         run: python -X utf8 automations/childcare/probe_login.py
+
+  youtube:
+    # 유튜브 영상 찾기·자동 자막 받기와 방송사 인터뷰 전문 페이지를 해외 서버에서 쓸 수 있는지
+    # (의원 방송·라디오 출연 기록 자동화 사전 조사, 2026-12-01). 자막 본문은 찍지 않고 글자 수만 본다
+    if: inputs.job == 'all' || inputs.job == 'youtube'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - run: python3 -m pip install --quiet yt-dlp youtube-transcript-api requests
+      - name: 영상 정보·자동 자막 (yt-dlp)
+        run: |
+          cd /tmp
+          python3 -m yt_dlp "https://www.youtube.com/watch?v=9-6kcT2y2xs" --skip-download --write-auto-subs --sub-langs ko --sub-format json3 -o "yt_%(id)s" 2>&1 | tail -8 || true
+          python3 - <<'EOF'
+          import glob, json
+          files = glob.glob("/tmp/yt_*.json3")
+          print("자막 파일:", files or "없음")
+          for f in files:
+              d = json.load(open(f, encoding="utf-8"))
+              t = " ".join("".join(s.get("utf8", "") for s in e.get("segs", [])).strip() for e in d.get("events", []))
+              print("글자 수:", len(t))
+          EOF
+      - name: 영상 검색 (yt-dlp ytsearch)
+        run: python3 -m yt_dlp "ytsearch5:이준석 전격시사" --flat-playlist --print "%(id)s | %(channel)s | %(title).50s" 2>&1 | tail -6 || true
+      - name: 자막 (youtube-transcript-api)
+        run: |
+          python3 - <<'EOF'
+          from youtube_transcript_api import YouTubeTranscriptApi
+          try:
+              api = YouTubeTranscriptApi()
+              tr = api.fetch("9-6kcT2y2xs", languages=["ko"])
+              print("받은 조각:", len(tr), "글자 수:", sum(len(s.text) for s in tr))
+          except Exception as e:
+              print("실패:", type(e).__name__, str(e)[:300])
+          EOF
+      - name: 채널 새 영상 목록 (RSS) — 검색이 막힐 때 영상을 찾는 다른 길
+        run: |
+          cid=$(python3 -m yt_dlp "https://www.youtube.com/watch?v=9-6kcT2y2xs" --skip-download --print "%(channel_id)s" 2>/dev/null | tail -1)
+          echo "channel_id: ${cid:-못 얻음}"
+          [ -n "$cid" ] && curl -s -m 20 -A "Mozilla/5.0" "https://www.youtube.com/feeds/videos.xml?channel_id=$cid" -o /tmp/feed.xml -w "RSS HTTP %{http_code}\n" && echo "영상 항목 $(grep -c '<entry>' /tmp/feed.xml)건" || true
+      - name: 방송사 인터뷰 전문 페이지 (YTN·노컷뉴스)
+        run: |
+          for u in "https://www.ytn.co.kr/_ln/0101_202610230909102810" "https://nocutnews.co.kr/news/6596843"; do
+            curl -sL -m 25 -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126 Safari/537.36" "$u" -o /tmp/page.html -w "$u -> HTTP %{http_code}, %{size_download} bytes\n" || echo "$u -> FAIL"
+            echo "  화자 표시(◆◇) $(grep -o '[◆◇]' /tmp/page.html | wc -l)개"
+          done
+
