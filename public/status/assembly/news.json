@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": true,
+  "ok": false,
   "running": false,
-  "summary": "신규 31건, 실패 0건, 11초",
+  "summary": "신규 17건, 실패 1건, 17초",
   "counts": {
-    "new": 31,
-    "failed": 0,
-    "total": 7286
+    "new": 17,
+    "failed": 1,
+    "total": 7303
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 31건, 실패 0건, 11초",
-    "[신규] 조인철 의원, 화재안전 및 비상방송설비 음향성능 개선 토론회 개최 — 시민행정신문",
-    "[신규] 박선원 의원, 'AI· 스마트기기 활용 시험 부정행위, 어떻게 막을 것인가?' 국회 세미나 개최 — 시민행정신문",
-    "[신규] 고용노동부, 안전의 눈으로, 감사의 기준을 세우다. 'Safe-9 감사혁신 얼라이언스' 공동협약 체결 — 시민행정신문",
-    "[신규] 과학기술정보통신부, 전국민 인공지능 서비스 '모두의 AI'로 확정 — 시민행정신문"
+    "신규 17건, 실패 1건, 17초",
+    "[신규] 이준석, 李 `권력에 광인 행태` 언급에 `왜 자꾸 자기소개를?` — 매일신문",
+    "[신규] '청년당' 창당 깃발 든 90만 유튜버 전한길의 '무한도전' — www.hidomin.com",
+    "[신규] '피습 자작극' 정이한, 여론조사 불법공표 혐의 추가 기소 — 뉴시스, 노컷뉴스",
+    "[신규] '조희대 탄핵 반대' 이기인 단식 3일째…국힘 지도부·유승민 격려 방문 — 아시아경제"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 46909390312,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46909390312",
-  "request_id": "cron-202612021500",
+  "run_id": 46935341271,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46935341271",
+  "request_id": "cron-202612021800",
   "trigger": "schedule",
-  "started_at": "2026-12-03T00:01:25+09:00",
-  "duration_sec": 11,
+  "started_at": "2026-12-03T03:01:35+09:00",
+  "duration_sec": 17,
   "tasks": [
     {
       "id": "collect",
-      "status": "done",
-      "summary": "검색어 5개에서 204건"
+      "status": "error",
+      "summary": "검색어 5개에서 176건, 실패 1개"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 31건 (신규 31건) · 시민행정신문 10건, 뉴스1 7건, 뉴스핌 2건"
+      "summary": "오늘 48건 (신규 17건) · 뉴스1 11건, 시민행정신문 10건, 뉴스핌 4건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-03T00:01:36+09:00"
+  "updated_at": "2026-12-03T03:01:53+09:00"
 }
