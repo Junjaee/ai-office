@@ -21,7 +21,7 @@ from broadcast_programs import norm
 
 API = "https://www.googleapis.com/youtube/v3"
 MIN_SEC, FULL_SEC = 600, 3600      # 10분 미만은 발췌, 60분 이상은 방송 전체
-LIVE_DAYS, RECORDED_DAYS = 3, 14   # 방송 뒤 며칠 안에 올라온 영상까지 보나
+LIVE_DAYS, RECORDED_DAYS = 3, 21   # 방송 뒤 며칠 안에 올라온 영상까지 보나(녹화는 녹화일부터 — 가보자GO 는 15일 뒤 방영)
 MAX_PAGES = 200                    # 올린 영상 목록을 넘겨 보는 상한(50개씩 → 1만 개)
 
 
@@ -159,7 +159,7 @@ def window(airing: Airing) -> tuple[datetime, datetime]:
     """그 방송의 영상이 올라왔을 시각 범위.
 
     생방송은 방송일 0시부터 본다 — 방송 전체를 생중계로 올리는 채널은 게시 시각이 프로그램이 시작한 때라,
-    의원이 나온 시각인 일정 시작보다 이를 수 있다. 녹화는 캘린더 날짜가 녹화일이라 그 뒤 2주를 본다.
+    의원이 나온 시각인 일정 시작보다 이를 수 있다. 녹화는 캘린더 날짜가 녹화일이라 그 뒤 3주를 본다.
     """
     if airing.program is not None and airing.program.recorded:
         return airing.start, airing.start + timedelta(days=RECORDED_DAYS)

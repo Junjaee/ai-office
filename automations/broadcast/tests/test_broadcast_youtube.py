@@ -65,8 +65,9 @@ def test_window_live_starts_at_midnight_of_the_day():        # 생중계 영상�
     assert window(AIR) == (dt(11, 12, 0, 0), dt(11, 15, 7, 30))
 
 
-def test_window_recorded_is_two_weeks_after_recording():
-    assert window(REC) == (dt(8, 24, 16, 20), dt(9, 7, 16, 20))
+def test_window_recorded_is_three_weeks_after_recording():
+    """가보자GO 는 녹화 15일 뒤에 방영됐다 — 2주만 보다가 하루 차이로 놓쳤다(2026-12-02)."""
+    assert window(REC) == (dt(8, 24, 16, 20), dt(9, 14, 16, 20))
 
 
 def test_candidates_need_date_name_and_unused():

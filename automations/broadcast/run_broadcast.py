@@ -49,7 +49,7 @@ from broadcast_store import (  # noqa: E402
     save_ledger, used_videos,
 )
 from broadcast_youtube import (  # noqa: E402
-    FULL_SEC, Video, candidates, channel_search, details, durations, rank, search_window, uploads, window,
+    FULL_SEC, RECORDED_DAYS, Video, candidates, channel_search, details, durations, rank, search_window, uploads, window,
 )
 
 KST = timezone(timedelta(hours=9))
@@ -185,7 +185,8 @@ def notify_text(kind: str, airing: Airing, video: Video | None = None, folder_id
     if kind == "unknown":
         return f"📻 목록에 없는 방송 일정이 있습니다: {airing.title} ({day}). 프로그램 목록에 더할까요?"
     if kind == "missing":
-        return f"📻 {name} ({day}) 영상을 찾지 못했습니다. 2주 동안 찾아봤습니다."
+        weeks = "3주" if airing.program is not None and airing.program.recorded else "2주"
+        return f"📻 {name} ({day}) 영상을 찾지 못했습니다. {weeks} 동안 찾아봤습니다."
     lines = [f"📻 {name} ({day}) 저장했습니다", f"https://drive.google.com/drive/folders/{folder_id}"]
     if video is not None:
         lines.append(f"https://www.youtube.com/watch?v={video.video_id}")
@@ -324,8 +325,9 @@ class _Run:
 
         # 포기는 예약 실행이 2주 동안 여러 번 해 보고 안 됐을 때의 일이다. 날짜를 손으로 줘서 지난 방송을 부를 때는
         # 첫 시도가 곧 "2주 지남"이라, 유튜브가 한 번 막기만 해도 끝난 방송이 돼 버린다 — 그때는 포기하지 않는다.
-        giving_up = (not self.manual
-                     and self.deps.now - airing.start >= timedelta(days=int(self.cfg.get("give_up_days", 13))))
+        # 녹화 방송은 방영까지 2주가 넘게 걸리기도 해서 영상을 찾는 마지막 날(RECORDED_DAYS)까지 기다린다
+        last = RECORDED_DAYS if airing.program.recorded else int(self.cfg.get("give_up_days", 13))
+        giving_up = not self.manual and self.deps.now - airing.start >= timedelta(days=last)
         ranked = self._find_videos(airing, e.get("video_id"), e.get("rejected") or ())
         if self.dry:
             self.progress(f"시험 실행 — 영상 후보 {len(ranked)}개")
@@ -472,8 +474,10 @@ def do_work(cfg: dict, args: argparse.Namespace, progress, deps: Deps | None = N
     found = airings(deps.events(since, until), rules, deps.now)
     run = _Run(cfg, deps, progress, dry_run, manual_range=bool(until_day or _day(getattr(args, "since", ""))))
     recent = deps.now - timedelta(days=lookback)
+    recorded_since = deps.now - timedelta(days=RECORDED_DAYS + 1)
     if not run.manual:
-        found = [a for a in found if a.start >= recent or (a.program is not None and a.program.kind == "press")]
+        found = [a for a in found if a.start >= recent or (a.program is not None and (
+            a.program.kind == "press" or (a.program.recorded and a.start >= recorded_since)))]
     for airing in found:
         if airing.program is not None:
             run.days.setdefault(airing.program.name, set()).add(

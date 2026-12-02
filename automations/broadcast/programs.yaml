@@ -287,7 +287,7 @@ programs:
     recorded: true
   - name: "전인구경제연구소"
     aliases: ["전인구"]
-    channels: ["UCznImSIaxZR7fdLCICLdgaQ"]          # 전인구경제연구소
+    channels: ["UCznImSIaxZR7fdLCICLdgaQ", "UC1BidQrI74hWSIN3EMdvTVQ"]   # 전인구경제연구소 · 이준석(함께 찍은 영상은 의원 채널에 올라왔다)
     recorded: true
   - name: "교육대기자TV"
     aliases: ["교육대기자"]
@@ -371,4 +371,5 @@ media_words: ["KBS", "MBC", "SBS", "CBS", "YTN", "JTBC", "MBN", "OBS", "TV조선
 not_media_words: ["오찬", "만찬", "조찬", "식사", "포럼", "토론회", "세미나", "간담회", "신문", "일보", "월간", "주간",
                   "기자", "반장", "촬영", "팀약", "리셉션", "차담", "면담", "업무보고", "마라톤", "음악회", "노조", "모금"]
 # 일정을 지우지 않고 앞에 적어 두는 경우가 있다("잠정 연기)…") — 이런 일정은 방송으로 보지 않는다
-cancel_words: ["취소", "연기", "순연", "불참"]
+# "미팅"은 제작진과의 사전 회의 — 방송되지 않는다("가보자go! 의원님 사전 미팅")
+cancel_words: ["취소", "연기", "순연", "불참", "미팅"]

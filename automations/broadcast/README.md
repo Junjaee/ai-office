@@ -110,7 +110,7 @@ gh workflow run broadcast.yml -f request_id=backfill-1 -f since=2024-05-30     #
 python -m yt_dlp "ytsearch3:<프로그램 이름> 이준석" --flat-playlist --print "%(channel_id)s | %(channel)s | %(title).40s"
 ```
 
-녹화 프로그램이면 `recorded: true` — 캘린더 날짜가 녹화일이라 영상을 2주 동안 찾고, 저장할 때 "영상이 맞는지 확인해 주세요"를 붙인다.
+녹화 프로그램이면 `recorded: true` — 캘린더 날짜가 녹화일이라 영상을 3주 동안 찾고(가보자GO 는 녹화 15일 뒤 방영), 저장할 때 "영상이 맞는지 확인해 주세요"를 붙인다.
 
 ## 설정과 비밀값
 

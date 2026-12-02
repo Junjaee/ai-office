@@ -554,3 +554,16 @@ def test_regular_run_does_not_rest(deps):
     deps.sleep = rests.append
     run_once(deps)
     assert rests == []
+
+
+def test_regular_run_waits_three_weeks_for_a_recorded_show(press, monkeypatch):
+    """녹화 방송은 방영까지 2주가 넘게 걸리기도 한다 — 예약 실행이 14일째에 버리거나 13일째에 포기하면 안 된다."""
+    monkeypatch.setitem(CFG, "press_lookback_days", 45)
+    press.events = lambda a, b: [ev("r", "[TV조선-청년내일] (4시반 도착)", "2026-11-12T16:30:00+09:00", "2026-11-12T17:30:00+09:00")]
+    press.uploads = lambda ch, since: []
+    press.now = datetime(2026, 11, 29, 10, 20, tzinfo=KST)    # 17일째
+    out = run_once(press)
+    assert out["counts"]["airings"] == 1 and out["counts"]["waiting"] == 1 and press.sent == []
+    press.now = datetime(2026, 12, 3, 18, 20, tzinfo=KST)     # 녹화 21일 뒤의 첫 실행 — 이제 그만둔다
+    run_once(press)
+    assert len(press.sent) == 1 and "찾지 못했습니다" in press.sent[0]

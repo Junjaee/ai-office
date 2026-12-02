@@ -105,3 +105,15 @@ def test_program_wins_over_press():
 def test_monthly_magazine_waits_longer():
     assert classify("신동아 인터뷰", RULES).days == 45 and classify("한겨레 인터뷰", RULES).days == 14
     assert all(p.days >= 14 and p.sources for p in RULES.press)
+
+
+def test_pre_meeting_is_not_a_broadcast():
+    """제작진과의 사전 미팅은 방송되지 않는다 — 영상을 찾을 일도, '못 받음'으로 셀 일도 없다."""
+    assert classify("가보자go! 의원님 사전 미팅", RULES) is None
+    assert classify("가보자GO! 녹화(의원님! 아파트에 오후 3시 30분 전 도착 요망)", RULES).name == "MBN 가보자GO"
+
+
+def test_jeon_ingu_is_also_looked_for_on_the_members_channel():
+    """전인구 대담은 의원 본인 채널에 올라왔다(2026-09-11)."""
+    p = classify("[컨텐츠 제작] 유튜버 전인구 샌드위치 점심(여의도 공원 등)", RULES)
+    assert "UC1BidQrI74hWSIN3EMdvTVQ" in p.channels
