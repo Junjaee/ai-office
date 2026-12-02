@@ -3,9 +3,9 @@
   "dept": "qa",
   "ok": true,
   "running": false,
-  "summary": "재경위 자막 376줄 · 구간 0 · 요약 0/0실패 · 전송 0묶음 · 산회",
+  "summary": "예결위 자막 303줄 · 구간 0 · 요약 0/0실패 · 전송 0묶음 · 산회",
   "counts": {
-    "captions": 376,
+    "captions": 303,
     "segments": 0,
     "summarized": 0,
     "summary_failed": 0,
@@ -17,17 +17,17 @@
     "질의순서 없이 진행"
   ],
   "link": "",
-  "run_id": 46355808670,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46355808670",
-  "request_id": "cron-202611300450",
+  "run_id": 46836031363,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46836031363",
+  "request_id": "cron-202612020750",
   "trigger": "schedule",
-  "started_at": "2026-11-30T13:51:30+09:00",
-  "duration_sec": 14844,
+  "started_at": "2026-12-02T16:51:30+09:00",
+  "duration_sec": 2923,
   "tasks": [
     {
       "id": "listen",
       "status": "done",
-      "summary": "자막 376줄, 구간 0"
+      "summary": "자막 303줄, 구간 0"
     },
     {
       "id": "summarize",
@@ -41,5 +41,5 @@
     }
   ],
   "id": "speech",
-  "updated_at": "2026-11-30T17:58:56+09:00"
+  "updated_at": "2026-12-02T17:40:14+09:00"
 }

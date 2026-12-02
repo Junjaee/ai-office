@@ -1,0 +1,1 @@
+{"automation": "speech", "run_id": 46836031363, "request_id": "cron-202612020750", "trigger": "schedule", "started_at": "2026-12-02T16:51:30+09:00", "duration_sec": 2923, "ok": true, "summary": "예결위 자막 303줄 · 구간 0 · 요약 0/0실패 · 전송 0묶음 · 산회", "url": "https://github.com/Junjaee/ai-office/actions/runs/46836031363", "recorded_at": "2026-12-02T17:40:14+09:00"}
