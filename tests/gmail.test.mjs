@@ -1,7 +1,8 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import {
-  LEDGER_COOLDOWN_MS, LEDGER_WATCH_QUERY, MAIL_COOLDOWN_MS, MAIL_WATCH_QUERY, accessToken, coolEnough,
+  LEDGER_COOLDOWN_MS, LEDGER_WATCH_QUERY, MAIL_COOLDOWN_MS, MAIL_WATCH_QUERY, OFFICE_COOLDOWN_MS, OFFICE_WATCH_QUERY,
+  accessToken, coolEnough,
   countMessages, googleCreds, lastRunMs, newMailCount, resetTokenCache, shouldWake,
 } from "../worker/gmail.ts";
 
@@ -100,6 +101,14 @@ test("카드 문자 검색어: [카드SMS] 제목이고 가계부가 라벨을 �
   assert.match(LEDGER_WATCH_QUERY, /newer_than:2d/);
   // 월 탭이 없어 보류된 문자(파이썬이 대기 라벨을 붙인다)는 깨우는 사유가 아니다 — 안 빼면 탭이 생길 때까지 계속 깨운다
   assert.match(LEDGER_WATCH_QUERY, /-label:카드동기화대기/);
+});
+
+test("의원실 메일 검색어: 정리됨·대기 라벨이 붙은 것은 뺀다 (안 빼면 처리 못 한 메일이 계속 깨운다)", () => {
+  assert.match(OFFICE_WATCH_QUERY, /^label:의원실 /);
+  assert.match(OFFICE_WATCH_QUERY, /-label:의원실-정리됨/);
+  assert.match(OFFICE_WATCH_QUERY, /-label:의원실-대기/);
+  assert.match(OFFICE_WATCH_QUERY, /newer_than:2d/);
+  assert.equal(OFFICE_COOLDOWN_MS, 5 * 60 * 1000);
 });
 
 test("가계부 깨우기: 새 메일이 있고 쉬는 시간이 지났을 때만 (쉬는 시간 10분)", () => {

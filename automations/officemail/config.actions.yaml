@@ -1,0 +1,18 @@
+# 의원실 메일 — GitHub Actions 실행용 설정. 비밀값은 여기 두지 않고 환경변수(GitHub Secrets)로 받는다.
+#   GOOGLE_*(공용 토큰, gmail.modify) · NOTICE_530_BOT_TOKEN + TELEGRAM_MY_CHAT_ID(개인 대화방) · CLAUDE_CODE_OAUTH_TOKEN
+# 메일 주소는 여기에도 코드에도 적지 않는다 — 아는 것은 라벨 이름(의원실)뿐이다.
+# 갈래 정의·AI 지침·라벨 이름은 officemail_rules.py 에 있다.
+
+lookback_days: 7    # 며칠 안의 새 메일만 본다 (대기분은 날짜와 상관없이 다시 본다)
+max_per_run: 20     # 한 번에 볼 최대 메일 수. 넘으면 다음 실행이 이어서 본다
+
+# 결과물은 텔레그램 개인 대화방뿐이라 폴더 단추가 없다
+result_link: ""
+
+# 상태 보고: 저장소 루트(체크아웃 위치)에 커밋
+office_repo: "."
+office_workspace: "assembly"   # 상태 파일을 쓸 사무실 (public/status/<id>/)
+next_run: "새 메일이 오면 (1분마다 확인)"   # 카드에 보일 문구. 예약이 아니라 Worker 가 지메일을 보고 깨운다
+
+# 화면의 직원(하위 작업) id. 원천은 app/workspaces/assembly.ts 의 automations[].tasks[] (테스트로 일치 강제)
+tasks: [sort, brief, file]

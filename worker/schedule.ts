@@ -89,6 +89,13 @@ export const MAIL_JOB: ScheduledJob = {
   note: "상임위 메일 — 새 메일이 오면(1분마다 확인)",
 };
 
+/** 새 의원실 메일이 왔을 때 깨울 워크플로 (worker/gmail.ts 의 OFFICE_WATCH_QUERY 확인 결과로 실행한다) */
+export const OFFICE_JOB: ScheduledJob = {
+  workflow: "officemail.yml",
+  cron: "",
+  note: "의원실 메일 — 새 메일이 오면(1분마다 확인)",
+};
+
 /** 카드 문자가 오면 깨울 워크플로 (예약표의 6시간 항목과 별개. 같은 분에 둘 다면 하나만 — worker/index.ts) */
 export const LEDGER_WATCH_JOB: ScheduledJob = {
   workflow: "ledger.yml",

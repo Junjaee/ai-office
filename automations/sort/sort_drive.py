@@ -20,6 +20,7 @@ KST = timezone(timedelta(hours=9))
 FOLDER_MIME = "application/vnd.google-apps.folder"
 LOG_NAME = "_정리기록.md"
 TEXT_CHARS = 1200        # 분류에 쓸 본문 앞부분 길이
+MAX_RAW = 20 * 1024 * 1024   # 압축을 풀었을 때 이보다 큰 구역은 읽지 않는다(작은 파일이 수천만 자로 풀리는 압축 폭탄 막기)
 CONTROL = re.compile(r"[\x00-\x1f\x7f-\x9f-]")
 
 
@@ -67,6 +68,8 @@ def _hwpx_text(data: bytes) -> str:
     out = []
     with zipfile.ZipFile(io.BytesIO(data)) as z:
         for name in sorted(n for n in z.namelist() if n.startswith("Contents/section")):
+            if z.getinfo(name).file_size > MAX_RAW:
+                continue
             out.append(re.sub(r"<[^>]+>", " ", z.read(name).decode("utf-8", "ignore")))
             if sum(len(x) for x in out) > TEXT_CHARS * 3:
                 break
@@ -85,7 +88,7 @@ def _hwp_text(data: bytes) -> str:
     for entry in sorted(e for e in ole.listdir() if e and e[0] == "BodyText"):
         body = ole.openstream(entry).read()
         if compressed:
-            body = zlib.decompress(body, -15)
+            body = zlib.decompressobj(-15).decompress(body, MAX_RAW)
         i = 0
         while i < len(body) - 4:
             header = int.from_bytes(body[i:i + 4], "little")

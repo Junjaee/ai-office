@@ -22,6 +22,14 @@ export const MAIL_COOLDOWN_MS = 3 * 60 * 1000;
  * 보류분은 6시간 예약 실행이나 다음 새 문자 때 다시 시도된다. */
 export const LEDGER_WATCH_QUERY = 'subject:"[카드SMS]" -label:카드동기화완료 -label:카드동기화대기 newer_than:2d';
 
+/** 의원실 공용 메일함에서 전달돼 온 메일(개인 지메일 필터가 `의원실` 라벨을 붙인다) 중 아직 손대지 않은 것.
+ * 파이썬(automations/officemail)은 본 메일을 반드시 `의원실/정리됨` 이나 `의원실/대기`(텔레그램 전송 실패)로 끝낸다 —
+ * 둘 다 여기서 빼야 처리 못 한 메일 하나가 계속 깨우지 않는다. 빗금이 든 라벨은 검색어에서 '-' 로 쓴다(2026-12-02 실측). */
+export const OFFICE_WATCH_QUERY = 'label:의원실 -label:의원실-정리됨 -label:의원실-대기 newer_than:2d';
+
+/** 메일마다 AI 가 읽으므로 한 실행이 몇 분 걸린다 — 그 사이 온 메일은 다음 실행이 함께 본다 */
+export const OFFICE_COOLDOWN_MS = 5 * 60 * 1000;
+
 /** 카드 문자는 쇼핑 한 번에 여러 통 오므로 10분 안의 것은 한 번에 처리한다(실행 분 절약, 실패 반복도 하루 144회로 제한) */
 export const LEDGER_COOLDOWN_MS = 10 * 60 * 1000;
 

@@ -10,9 +10,9 @@ import { handleSpeechState, hasMarker, speechNext } from "./speech-state.ts";
 import { handleCaption } from "./caption.ts";
 import { SPEECH_WORKFLOW, activeChannels, fetchMeetings, isRunning, shouldWakeSpeech } from "./webcast.ts";
 import { kstDateKey } from "./run-api.ts";
-import { LEDGER_WATCH_JOB, MAIL_JOB, SCHEDULES, cronRequestId, dueJobs } from "./schedule.ts";
+import { LEDGER_WATCH_JOB, MAIL_JOB, OFFICE_JOB, SCHEDULES, cronRequestId, dueJobs } from "./schedule.ts";
 import {
-  LEDGER_COOLDOWN_MS, LEDGER_WATCH_QUERY, MAIL_COOLDOWN_MS, MAIL_WATCH_QUERY, lastRunMs,
+  LEDGER_COOLDOWN_MS, LEDGER_WATCH_QUERY, MAIL_COOLDOWN_MS, MAIL_WATCH_QUERY, OFFICE_COOLDOWN_MS, OFFICE_WATCH_QUERY, lastRunMs,
   accessToken, coolEnough, googleCreds, newMailCount, shouldWake,
 } from "./gmail.ts";
 
@@ -54,6 +54,7 @@ function depsFor(env: Env): RunApiDeps {
 /** 마지막으로 깨운 시각 — 실행이 도는 동안 또 깨우지 않는다(같은 isolate 안에서만 기억) */
 let lastMailDispatchMs: number | null = null;
 let lastLedgerDispatchMs: number | null = null;
+let lastOfficeDispatchMs: number | null = null;
 
 /** 검색어에 맞는 미처리 메일 수. 토큰이 없거나 실패하면 0(예약 처리는 그대로 진행한다). */
 async function unreadCount(env: Env, query: string, nowMs: number): Promise<number> {
@@ -157,6 +158,17 @@ const worker = {
     } catch (err) {
       console.error(`메일 깨우기 확인 실패 — ${err instanceof Error ? err.message : String(err)}`);
     }
+    // 의원실 메일: 아직 손대지 않은(정리됨·대기 라벨이 없는) 메일이 있을 때만 깨운다
+    try {
+      if (coolEnough(lastOfficeDispatchMs, nowMs, OFFICE_COOLDOWN_MS)
+          && shouldWake(await unreadCount(env, OFFICE_WATCH_QUERY, nowMs), lastOfficeDispatchMs, nowMs, OFFICE_COOLDOWN_MS)) {
+        const recent = await ranRecently(OFFICE_JOB.workflow, OFFICE_COOLDOWN_MS);
+        if (recent === null) jobs.push(OFFICE_JOB);
+        else lastOfficeDispatchMs = recent;
+      }
+    } catch (err) {
+      console.error(`의원실 메일 깨우기 확인 실패 — ${err instanceof Error ? err.message : String(err)}`);
+    }
     // 6시간 예약과 같은 분이면 예약 쪽 하나만 깨운다
     try {
       if (!jobs.some((j) => j.workflow === LEDGER_WATCH_JOB.workflow)
@@ -210,6 +222,7 @@ const worker = {
       try {
         await github.dispatch(job.workflow, { request_id: requestId, ...(job.inputs ?? {}) });
         if (job.workflow === MAIL_JOB.workflow) lastMailDispatchMs = now.getTime();
+        if (job.workflow === OFFICE_JOB.workflow) lastOfficeDispatchMs = now.getTime();
         // 6시간 예약으로 깨웠을 때도 기록 — 그 뒤 10분은 감시가 쉰다
         if (job.workflow === LEDGER_WATCH_JOB.workflow) lastLedgerDispatchMs = now.getTime();
         console.log(`예약 실행 요청: ${job.workflow} (${job.note}) ${requestId}`);
