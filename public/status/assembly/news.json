@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": false,
+  "ok": true,
   "running": false,
-  "summary": "신규 17건, 실패 1건, 17초",
+  "summary": "신규 4건, 실패 0건, 17초",
   "counts": {
-    "new": 17,
-    "failed": 1,
-    "total": 7303
+    "new": 4,
+    "failed": 0,
+    "total": 7307
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 17건, 실패 1건, 17초",
-    "[신규] 이준석, 李 `권력에 광인 행태` 언급에 `왜 자꾸 자기소개를?` — 매일신문",
-    "[신규] '청년당' 창당 깃발 든 90만 유튜버 전한길의 '무한도전' — www.hidomin.com",
-    "[신규] '피습 자작극' 정이한, 여론조사 불법공표 혐의 추가 기소 — 뉴시스, 노컷뉴스",
-    "[신규] '조희대 탄핵 반대' 이기인 단식 3일째…국힘 지도부·유승민 격려 방문 — 아시아경제"
+    "신규 4건, 실패 0건, 17초",
+    "[신규] 김정철 \"조희대 탄핵 강행땐 李정권 퇴진 운동 나서야\"[인터뷰] — 이데일리",
+    "[신규] (보도설명) 가업상속공제 개편안(재경위 대안)에 따르면 위원회 심사를 거쳐 업종 전환이 허용되고, 이 경우 기존 업종과 신규 업종 사업영위기간이 합산되어 적용됩니다. — 대한민국 정책브리핑",
+    "[신규] “지주사 잡으려다 자회사 주가만 누른다”…‘주가 누르기 방지법’ 핵심 빠진 반쪽짜리 논란 — 뉴스퀘스트",
+    "[신규] 시의회 예결위원장 최찬규 의원 선출 — 안산신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 46935341271,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46935341271",
-  "request_id": "cron-202612021800",
+  "run_id": 46969669505,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46969669505",
+  "request_id": "cron-202612022100",
   "trigger": "schedule",
-  "started_at": "2026-12-03T03:01:35+09:00",
+  "started_at": "2026-12-03T06:01:27+09:00",
   "duration_sec": 17,
   "tasks": [
     {
       "id": "collect",
-      "status": "error",
-      "summary": "검색어 5개에서 176건, 실패 1개"
+      "status": "done",
+      "summary": "검색어 5개에서 179건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 48건 (신규 17건) · 뉴스1 11건, 시민행정신문 10건, 뉴스핌 4건"
+      "summary": "오늘 52건 (신규 4건) · 뉴스1 11건, 시민행정신문 10건, 뉴스핌 4건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-03T03:01:53+09:00"
+  "updated_at": "2026-12-03T06:01:45+09:00"
 }
