@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": false,
+  "ok": true,
   "running": false,
-  "summary": "신규 16건, 실패 1건, 20초",
+  "summary": "신규 20건, 실패 0건, 17초",
   "counts": {
-    "new": 16,
-    "failed": 1,
-    "total": 7180
+    "new": 20,
+    "failed": 0,
+    "total": 7200
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 16건, 실패 1건, 20초",
-    "[신규] 국민의힘에서 튕겨나간 이준석, 왜 '컴백' 기회를 못 잡을까? — 최보식의언론",
-    "[신규] 이재명 대통령, 대구 월배시장·월배신시장 방문 — 시민행정신문",
-    "[신규] [스트레이트뉴스 여론조사] 차기 대선 적합도 오세훈 18.6%, 장동혁 14.3%, 한동훈 13.4% — 스트레이트뉴스",
-    "[신규] 이재명 대통령 \"5극3특 중심 지방 주도 성장…초광역권 단위 국토 재설계\" — 시민행정신문"
+    "신규 20건, 실패 0건, 17초",
+    "[신규] 이준석, 李대통령 '무거운 왕관' 발언에 \"취약한 자존감에 대한 상실불안감\" — 뉴스핌",
+    "[신규] 이준석 \"이재명, 자꾸 자기소개...취약한 자존감에 상실불안감\" — 펜앤마이크",
+    "[신규] 李 \"권력에 '광인' 행태 보이는 사람 있어\"…이준석 \"자기소개하는 이유가 뭔가\" — 데일리안",
+    "[신규] 대법원장 탄핵 반대 단식장 찾은 국힘…보수연대 접점 넓히는 개혁신당 — 부산일보"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 46775083196,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46775083196",
-  "request_id": "cron-202612020000",
+  "run_id": 46799377469,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46799377469",
+  "request_id": "cron-202612020300",
   "trigger": "schedule",
-  "started_at": "2026-12-02T09:01:28+09:00",
-  "duration_sec": 20,
+  "started_at": "2026-12-02T12:01:32+09:00",
+  "duration_sec": 17,
   "tasks": [
     {
       "id": "collect",
-      "status": "error",
-      "summary": "검색어 5개에서 118건, 실패 1개"
+      "status": "done",
+      "summary": "검색어 5개에서 126건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 69건 (신규 16건) · 뉴스1 5건, 뉴시스 4건, 시민행정신문 3건"
+      "summary": "오늘 89건 (신규 20건) · 뉴시스 6건, 연합뉴스 6건, 뉴스1 5건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-02T09:01:48+09:00"
+  "updated_at": "2026-12-02T12:01:49+09:00"
 }
