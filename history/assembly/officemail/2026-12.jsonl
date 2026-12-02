@@ -1,0 +1,1 @@
+{"automation": "officemail", "run_id": 46788346588, "request_id": "cron-202612020134", "trigger": "schedule", "started_at": "2026-12-02T10:35:48+09:00", "duration_sec": 77, "ok": true, "summary": "알림 4건, 무시 10건, 기타 2건, 1.3분", "url": "https://github.com/Junjaee/ai-office/actions/runs/46788346588", "recorded_at": "2026-12-02T10:37:05+09:00"}
