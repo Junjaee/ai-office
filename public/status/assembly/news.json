@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 20건, 실패 0건, 17초",
+  "summary": "신규 32건, 실패 0건, 16초",
   "counts": {
-    "new": 20,
+    "new": 32,
     "failed": 0,
-    "total": 7200
+    "total": 7232
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 20건, 실패 0건, 17초",
-    "[신규] 이준석, 李대통령 '무거운 왕관' 발언에 \"취약한 자존감에 대한 상실불안감\" — 뉴스핌",
-    "[신규] 이준석 \"이재명, 자꾸 자기소개...취약한 자존감에 상실불안감\" — 펜앤마이크",
-    "[신규] 李 \"권력에 '광인' 행태 보이는 사람 있어\"…이준석 \"자기소개하는 이유가 뭔가\" — 데일리안",
-    "[신규] 대법원장 탄핵 반대 단식장 찾은 국힘…보수연대 접점 넓히는 개혁신당 — 부산일보"
+    "신규 32건, 실패 0건, 16초",
+    "[신규] 소방청, 아파트 세대점검, 과태료 부담을 줄입니다! — 시민행정신문",
+    "[신규] 수협은행, 행장 인선에 '앞선' 부행장 연임…'이상 신호' — FETV",
+    "[신규] 2026 KBO 윈터미팅 개최 — 시민행정신문",
+    "[신규] 대한민국시장군수구청장협의회, 국회 방문해 지방재정 안정성 확보 건의 — 시민행정신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 46799377469,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46799377469",
-  "request_id": "cron-202612020300",
+  "run_id": 46821345639,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46821345639",
+  "request_id": "cron-202612020600",
   "trigger": "schedule",
-  "started_at": "2026-12-02T12:01:32+09:00",
-  "duration_sec": 17,
+  "started_at": "2026-12-02T15:01:27+09:00",
+  "duration_sec": 16,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 126건"
+      "summary": "검색어 5개에서 156건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 89건 (신규 20건) · 뉴시스 6건, 연합뉴스 6건, 뉴스1 5건"
+      "summary": "오늘 121건 (신규 32건) · 시민행정신문 12건, 뉴시스 8건, 연합뉴스 6건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-02T12:01:49+09:00"
+  "updated_at": "2026-12-02T15:01:43+09:00"
 }
