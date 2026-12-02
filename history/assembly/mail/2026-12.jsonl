@@ -1,0 +1,1 @@
+{"automation": "mail", "run_id": 46792817536, "request_id": "cron-202612020208", "trigger": "schedule", "started_at": "2026-12-02T11:09:30+09:00", "duration_sec": 8, "ok": true, "summary": "새 메일 1건, 알림 1건, 실패 0건, 첨부 1건, 드라이브 저장 1건, 8초", "url": "https://github.com/Junjaee/ai-office/actions/runs/46792817536", "recorded_at": "2026-12-02T11:09:39+09:00"}
