@@ -9,6 +9,7 @@
 calendar_id: "1cad154d55cbc50b2d6f7205d0e583e845c725d89a89177461c814662e6815c2@group.calendar.google.com"   # 530호 일정 (비공개)
 drive_parent_id: "1v4HQgeaGstU3Arwr7Kr5D7uUYzk5Amdp"   # 01. 의정활동 — 그 아래 "13. 방송_인터뷰" 를 만든다
 member: "이준석"            # 영상 제목과 자막에 이 이름이 있어야 그 방송의 영상으로 본다
+member_channel: "UC1BidQrI74hWSIN3EMdvTVQ"   # 의원 본인 유튜브 채널 — 여기 영상은 자막에 이름이 없어도 의원 출연으로 본다
 
 lookback_days: 14           # 지난 며칠의 일정을 보나. 녹화 방송이 전파를 타기까지의 여유다
 press_lookback_days: 45     # 지면 인터뷰의 기사를 기다리느라 캘린더를 여기까지 읽는다(월간지는 한 달 뒤에 나온다). 방송은 위 14일만

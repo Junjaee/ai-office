@@ -567,3 +567,13 @@ def test_regular_run_waits_three_weeks_for_a_recorded_show(press, monkeypatch):
     press.now = datetime(2026, 12, 3, 18, 20, tzinfo=KST)     # 녹화 21일 뒤의 첫 실행 — 이제 그만둔다
     run_once(press)
     assert len(press.sent) == 1 and "찾지 못했습니다" in press.sent[0]
+
+
+def test_video_on_the_members_own_channel_needs_no_name_in_captions(deps, monkeypatch):
+    """의원 채널의 대담 영상은 자막에 이름이 안 나올 수 있다 — 상대가 '대표님'이라고만 부른다(2026-09-11 전인구 대담)."""
+    own = "UC1BidQrI74hWSIN3EMdvTVQ"
+    monkeypatch.setitem(CFG, "member_channel", own)
+    deps.uploads = lambda ch, since: [Video("own", "[전격시사] 이준석 대담", datetime(2026, 11, 12, 7, 58, tzinfo=KST), own)]
+    deps.durations = _lengths({"own": 1450})
+    deps.caption = lambda vid: Caption(vid, "제목", "이준석", own, 1450, ((0, "대표님 안녕하세요."), (2000, "네 안녕하세요.")))
+    assert run_once(deps)["counts"]["saved"] == 1

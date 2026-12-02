@@ -415,7 +415,10 @@ class _Run:
                 self.blocked_streak += 1
                 return fallback or video, None, False
             self.blocked_streak = 0
-            if self.member not in caption.text:                 # 의원이 안 나오는 영상 — 이 후보는 버린다
+            # 의원이 안 나오는 영상 — 이 후보는 버린다. 의원 본인 채널의 영상은 예외다: 상대가 '대표님'이라고만 불러
+            # 자막에 이름이 한 번도 안 나오기도 한다(2026-09-11 전인구 대담).
+            own = video.channel_id and video.channel_id == self.cfg.get("member_channel")
+            if self.member not in caption.text and not own:
                 continue
             return video, caption, False
         return fallback, None, fallback is not None
