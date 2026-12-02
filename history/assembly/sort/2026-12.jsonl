@@ -1,0 +1,1 @@
+{"automation": "sort", "run_id": 46792817536, "request_id": "cron-202612020208", "trigger": "schedule", "started_at": "2026-12-02T11:09:46+09:00", "duration_sec": 42, "ok": true, "summary": "정리 1건, 보류 7건, 새 폴더 1건, 42초", "url": "https://github.com/Junjaee/ai-office/actions/runs/46792817536", "recorded_at": "2026-12-02T11:10:29+09:00"}
