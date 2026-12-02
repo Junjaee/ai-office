@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 32건, 실패 0건, 16초",
+  "summary": "신규 56건, 실패 0건, 13초",
   "counts": {
-    "new": 32,
+    "new": 56,
     "failed": 0,
-    "total": 7232
+    "total": 7288
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 32건, 실패 0건, 16초",
-    "[신규] 소방청, 아파트 세대점검, 과태료 부담을 줄입니다! — 시민행정신문",
-    "[신규] 수협은행, 행장 인선에 '앞선' 부행장 연임…'이상 신호' — FETV",
-    "[신규] 2026 KBO 윈터미팅 개최 — 시민행정신문",
-    "[신규] 대한민국시장군수구청장협의회, 국회 방문해 지방재정 안정성 확보 건의 — 시민행정신문"
+    "신규 56건, 실패 0건, 13초",
+    "[신규] 이 대통령, 유시민 저격?...장동혁 \"거울 봤나\"·\"이준석 \"자기 소개\" [앵커리포트] — YTN",
+    "[신규] 단식투쟁장 찾은 이준석 의원 — 뉴시스",
+    "[신규] 단식투쟁장 찾은 이준석 개혁신당 의원 — 뉴시스",
+    "[신규] 대화 나누는 이기인-이준석 — 뉴시스"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 46821345639,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46821345639",
-  "request_id": "cron-202612020600",
+  "run_id": 46846741624,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46846741624",
+  "request_id": "cron-202612020900",
   "trigger": "schedule",
-  "started_at": "2026-12-02T15:01:27+09:00",
-  "duration_sec": 16,
+  "started_at": "2026-12-02T18:01:27+09:00",
+  "duration_sec": 13,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 156건"
+      "summary": "검색어 5개에서 152건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 121건 (신규 32건) · 시민행정신문 12건, 뉴시스 8건, 연합뉴스 6건"
+      "summary": "오늘 177건 (신규 56건) · 뉴시스 20건, 시민행정신문 12건, 뉴스1 8건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-02T15:01:43+09:00"
+  "updated_at": "2026-12-02T18:01:40+09:00"
 }
