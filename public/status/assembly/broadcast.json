@@ -3,9 +3,9 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "방송 2건 중 저장 0건, 대기 1건, 이미 저장 1건, 29초",
+  "summary": "방송 1건 중 저장 0건, 대기 1건, 6초",
   "counts": {
-    "airings": 2,
+    "airings": 1,
     "saved": 0,
     "waiting": 1,
     "failed": 0,
@@ -13,21 +13,21 @@
   },
   "next_run": "하루 4번 (10·13·18·22시)",
   "log": [
-    "방송 2건 중 저장 0건, 대기 1건, 이미 저장 1건, 29초",
-    "방송 2건 중 저장 0건, 대기 1건, 이미 저장 1건"
+    "방송 1건 중 저장 0건, 대기 1건, 6초",
+    "방송 1건 중 저장 0건, 대기 1건"
   ],
   "link": "https://drive.google.com/drive/folders/1PVgzeaP9jFuxt_4IpcnvOt2gQneLtneF",
-  "run_id": 46793018534,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46793018534",
-  "request_id": "backfill-gaboja",
+  "run_id": 46793033078,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46793033078",
+  "request_id": "backfill-jeoningu",
   "trigger": "manual",
-  "started_at": "2026-12-02T11:11:10+09:00",
-  "duration_sec": 29,
+  "started_at": "2026-12-02T11:12:23+09:00",
+  "duration_sec": 6,
   "tasks": [
     {
       "id": "find",
       "status": "done",
-      "summary": "방송 일정 2건"
+      "summary": "방송 일정 1건"
     },
     {
       "id": "caption",
@@ -51,5 +51,5 @@
     }
   ],
   "id": "broadcast",
-  "updated_at": "2026-12-02T11:11:39+09:00"
+  "updated_at": "2026-12-02T11:12:30+09:00"
 }
