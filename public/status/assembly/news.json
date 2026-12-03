@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 52건, 실패 0건, 15초",
+  "summary": "신규 59건, 실패 0건, 14초",
   "counts": {
-    "new": 52,
+    "new": 59,
     "failed": 0,
-    "total": 7367
+    "total": 7426
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 52건, 실패 0건, 15초",
-    "[신규] 이재명 대통령, '자본시장 대전환위원회'위원장 면담 — 시민행정신문",
-    "[신규] 서울특별시의회 김경우 보건복지위원장, '제12회 좋은돌봄 서울한마당' 참석 — 시민행정신문",
-    "[신규] 김문수 의원, 순천 주요 현안 예산 201억 증액 — 시민행정신문",
-    "[신규] 김교흥 의원, GTX-D·E노선 제5차 국가철도망구축계획 반영 성공 — 시민행정신문"
+    "신규 59건, 실패 0건, 14초",
+    "[신규] 때리기만 한 첫 토론…‘커피원가’ ‘호텔경제론’ 이재명 집중 공세 — JTBC",
+    "[신규] 구글 \"방미통위 시정명령 취지 공감... 성실하게 이행할 것\" — 시민행정신문",
+    "[신규] 새만금, '글로벌 푸드테크 허브' 도약을 위한 미래 전략 모색 — 시민행정신문",
+    "[신규] 2026 신한 SOL KBO 골든글러브 12월 8일(화) 개최 — 시민행정신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 47024306022,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47024306022",
-  "request_id": "cron-202612030300",
+  "run_id": 47046802100,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47046802100",
+  "request_id": "cron-202612030600",
   "trigger": "schedule",
-  "started_at": "2026-12-03T12:01:35+09:00",
-  "duration_sec": 15,
+  "started_at": "2026-12-03T15:01:25+09:00",
+  "duration_sec": 14,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 199건"
+      "summary": "검색어 5개에서 255건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 112건 (신규 52건) · 시민행정신문 15건, 뉴스1 14건, 뉴스핌 7건"
+      "summary": "오늘 171건 (신규 59건) · 시민행정신문 26건, 뉴스1 18건, 데일리안 13건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-03T12:01:51+09:00"
+  "updated_at": "2026-12-03T15:01:40+09:00"
 }
