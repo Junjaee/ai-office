@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 16건, 실패 0건, 11초",
+  "summary": "신규 8건, 실패 0건, 14초",
   "counts": {
-    "new": 16,
+    "new": 8,
     "failed": 0,
-    "total": 7454
+    "total": 7462
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 16건, 실패 0건, 11초",
-    "[신규] 서귀포시 주민자치위원회협의회, 주민자치 역량강화 워크숍 개최 — 외교저널",
-    "[신규] 송미령 농식품부 장관, 한식 셰프들과 한식산업 발전 및 글로벌 미래 인재 양성 방안 논의 — 시민행정신문",
-    "[신규] [돌비뉴스] \"이재명 지지 선언을, 아\"…‘말실수’ 손학규 과거에도 — JTBC",
-    "[신규] [인사] 대한항공 — 데일리한국"
+    "신규 8건, 실패 0건, 14초",
+    "[신규] 이기인 \"조희대 탄핵 반대해달라\"…李 \"이런데서 그런 얘기 안돼\" — 연합뉴스TV",
+    "[신규] 이기인 \"조희대 탄핵 반대해달라\"…李 \"이런 데서 그런 얘기 하는 거 아니야\" — 주간조선",
+    "[신규] 국힘, '조희대 탄핵·조작기소 특검' 대여투쟁 고삐…주말에도 장외집회 — 뉴시스",
+    "[신규] 이기인 \"조희대 탄핵 반대해달라\"…李 \"이런데서 그런 얘기 하는거 아냐\" — 한국경제, 네이트"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 47168927220,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47168927220",
-  "request_id": "cron-202612031800",
+  "run_id": 47202061118,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47202061118",
+  "request_id": "cron-202612032100",
   "trigger": "schedule",
-  "started_at": "2026-12-04T03:01:39+09:00",
-  "duration_sec": 11,
+  "started_at": "2026-12-04T06:01:22+09:00",
+  "duration_sec": 14,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 220건"
+      "summary": "검색어 5개에서 214건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 39건 (신규 16건) · 데일리한국 6건, 시민행정신문 4건, JTBC 2건"
+      "summary": "오늘 47건 (신규 8건) · 데일리한국 6건, 시민행정신문 4건, JTBC 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-04T03:01:51+09:00"
+  "updated_at": "2026-12-04T06:01:37+09:00"
 }
