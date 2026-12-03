@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": false,
+  "ok": true,
   "running": false,
-  "summary": "신규 47건, 실패 1건, 23초",
+  "summary": "신규 23건, 실패 0건, 20초",
   "counts": {
-    "new": 47,
-    "failed": 1,
-    "total": 7517
+    "new": 23,
+    "failed": 0,
+    "total": 7438
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 47건, 실패 1건, 23초",
-    "[신규] 원안위원장 \"원전 안전은 제작 단계부터\" 두산에너빌리티㈜ 현장 점검 — 시민행정신문",
-    "[신규] [시간들] 여의도 동물농장과 내로남불의 자루 — 연합뉴스",
-    "[신규] 서울시의회, 지방의회법 국회 행안위 통과 '환영', '의회법 제정'9부 능선 넘어···2027년 지방자치 새 원년 열어야 — 시민행정신문",
-    "[신규] 계엄 못 막았나 안 막았나…'내란 부작위' 법원 판단 보니 — 연합뉴스"
+    "신규 23건, 실패 0건, 20초",
+    "[신규] 양천구의회, 최초 ‘입법평가위원회’ 출범 — 시민행정신문",
+    "[신규] 2027년 과학기술정보통신부 예산 29.7조 원 확정 — 시민행정신문",
+    "[신규] 한성숙 국무총리, 울산 자율운항선박 성능실증센터 현장방문 — 시민행정신문",
+    "[신규] 개혁신당 이기인, 李 대통령 만나 \"대법원장 탄핵 반대해달라\" — 머니투데이"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 47101428134,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47101428134",
-  "request_id": "cron-202612031200",
+  "run_id": 47133402075,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47133402075",
+  "request_id": "cron-202612031500",
   "trigger": "schedule",
-  "started_at": "2026-12-03T21:01:34+09:00",
-  "duration_sec": 23,
+  "started_at": "2026-12-04T00:01:29+09:00",
+  "duration_sec": 20,
   "tasks": [
     {
       "id": "collect",
-      "status": "error",
-      "summary": "검색어 5개에서 156건, 실패 1개"
+      "status": "done",
+      "summary": "검색어 5개에서 224건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 262건 (신규 47건) · 시민행정신문 44건, 뉴스1 21건, 데일리안 14건"
+      "summary": "오늘 23건 (신규 23건) · 시민행정신문 3건, 머니투데이 2건, JTBC 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-03T21:01:57+09:00"
+  "updated_at": "2026-12-04T00:01:49+09:00"
 }
