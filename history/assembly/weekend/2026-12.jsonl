@@ -1,0 +1,1 @@
+{"automation": "weekend", "run_id": 47062735965, "request_id": "cron-202612030800", "trigger": "schedule", "started_at": "2026-12-03T17:01:27+09:00", "duration_sec": 3, "ok": true, "summary": "주말 일정 6건, 전송 1건, 3초", "url": "https://github.com/Junjaee/ai-office/actions/runs/47062735965", "recorded_at": "2026-12-03T17:01:31+09:00"}
