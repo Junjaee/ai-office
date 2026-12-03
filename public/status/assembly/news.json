@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": true,
+  "ok": false,
   "running": false,
-  "summary": "신규 44건, 실패 0건, 19초",
+  "summary": "신규 47건, 실패 1건, 23초",
   "counts": {
-    "new": 44,
-    "failed": 0,
-    "total": 7470
+    "new": 47,
+    "failed": 1,
+    "total": 7517
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 44건, 실패 0건, 19초",
-    "[신규] 제주시,‘2026 공직자 감사의 날’개최 — 외교저널",
-    "[신규] 재외동포청, 도쿄서 올해 한글학교 교육공동체 역량강화 연수 마무리 — 외교저널",
-    "[신규] 모두가 인공지능의 혜택을 누리고 있는가? 제2회 ｢인공지능 쟁점 공론화 시민토론회｣ 개최 — 시민행정신문",
-    "[신규] 문화체육관광부, '디지털관광주민증' 혜택 개선, 인구감소지역 여행 더 특별하게 — 시민행정신문"
+    "신규 47건, 실패 1건, 23초",
+    "[신규] 원안위원장 \"원전 안전은 제작 단계부터\" 두산에너빌리티㈜ 현장 점검 — 시민행정신문",
+    "[신규] [시간들] 여의도 동물농장과 내로남불의 자루 — 연합뉴스",
+    "[신규] 서울시의회, 지방의회법 국회 행안위 통과 '환영', '의회법 제정'9부 능선 넘어···2027년 지방자치 새 원년 열어야 — 시민행정신문",
+    "[신규] 계엄 못 막았나 안 막았나…'내란 부작위' 법원 판단 보니 — 연합뉴스"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 47071835510,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47071835510",
-  "request_id": "cron-202612030900",
+  "run_id": 47101428134,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47101428134",
+  "request_id": "cron-202612031200",
   "trigger": "schedule",
-  "started_at": "2026-12-03T18:01:30+09:00",
-  "duration_sec": 19,
+  "started_at": "2026-12-03T21:01:34+09:00",
+  "duration_sec": 23,
   "tasks": [
     {
       "id": "collect",
-      "status": "done",
-      "summary": "검색어 5개에서 209건"
+      "status": "error",
+      "summary": "검색어 5개에서 156건, 실패 1개"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 215건 (신규 44건) · 시민행정신문 31건, 뉴스1 19건, 데일리안 13건"
+      "summary": "오늘 262건 (신규 47건) · 시민행정신문 44건, 뉴스1 21건, 데일리안 14건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-03T18:01:50+09:00"
+  "updated_at": "2026-12-03T21:01:57+09:00"
 }
