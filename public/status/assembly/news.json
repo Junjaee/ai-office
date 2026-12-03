@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 59건, 실패 0건, 14초",
+  "summary": "신규 44건, 실패 0건, 19초",
   "counts": {
-    "new": 59,
+    "new": 44,
     "failed": 0,
-    "total": 7426
+    "total": 7470
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 59건, 실패 0건, 14초",
-    "[신규] 때리기만 한 첫 토론…‘커피원가’ ‘호텔경제론’ 이재명 집중 공세 — JTBC",
-    "[신규] 구글 \"방미통위 시정명령 취지 공감... 성실하게 이행할 것\" — 시민행정신문",
-    "[신규] 새만금, '글로벌 푸드테크 허브' 도약을 위한 미래 전략 모색 — 시민행정신문",
-    "[신규] 2026 신한 SOL KBO 골든글러브 12월 8일(화) 개최 — 시민행정신문"
+    "신규 44건, 실패 0건, 19초",
+    "[신규] 제주시,‘2026 공직자 감사의 날’개최 — 외교저널",
+    "[신규] 재외동포청, 도쿄서 올해 한글학교 교육공동체 역량강화 연수 마무리 — 외교저널",
+    "[신규] 모두가 인공지능의 혜택을 누리고 있는가? 제2회 ｢인공지능 쟁점 공론화 시민토론회｣ 개최 — 시민행정신문",
+    "[신규] 문화체육관광부, '디지털관광주민증' 혜택 개선, 인구감소지역 여행 더 특별하게 — 시민행정신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 47046802100,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47046802100",
-  "request_id": "cron-202612030600",
+  "run_id": 47071835510,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47071835510",
+  "request_id": "cron-202612030900",
   "trigger": "schedule",
-  "started_at": "2026-12-03T15:01:25+09:00",
-  "duration_sec": 14,
+  "started_at": "2026-12-03T18:01:30+09:00",
+  "duration_sec": 19,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 255건"
+      "summary": "검색어 5개에서 209건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 171건 (신규 59건) · 시민행정신문 26건, 뉴스1 18건, 데일리안 13건"
+      "summary": "오늘 215건 (신규 44건) · 시민행정신문 31건, 뉴스1 19건, 데일리안 13건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-03T15:01:40+09:00"
+  "updated_at": "2026-12-03T18:01:50+09:00"
 }
