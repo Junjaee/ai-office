@@ -3,37 +3,35 @@
   "dept": "review",
   "ok": true,
   "running": false,
-  "summary": "신규 2건, 전송 1건, 실패 0건, 1.7분",
+  "summary": "신규 0건, 전송 0건, 실패 0건, 39초",
   "counts": {
-    "new": 2,
-    "sent": 1,
+    "new": 0,
+    "sent": 0,
     "failed": 0
   },
   "next_run": "매일 09:00",
   "log": [
-    "신규 2건, 전송 1건, 실패 0건, 1.7분",
-    "[신규] [고시] 공원조성계획 결정(변경)고시-동탄센트럴파크",
-    "[신규]⭐ [일반공고] 공시송달 공고의 건[「건축법」 위반 이행강제금 부과처분의 사전통지(산척동"
+    "신규 0건, 전송 0건, 실패 0건, 39초"
   ],
   "link": "",
-  "run_id": 46775091991,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46775091991",
-  "request_id": "cron-202612020000",
+  "run_id": 46999691500,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46999691500",
+  "request_id": "cron-202612030000",
   "trigger": "schedule",
-  "started_at": "2026-12-02T09:01:29+09:00",
-  "duration_sec": 99,
+  "started_at": "2026-12-03T09:01:26+09:00",
+  "duration_sec": 39,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "신규 2건, 첨부 4건"
+      "summary": "신규 0건"
     },
     {
       "id": "notify",
       "status": "done",
-      "summary": "1건 발송, 무음 1건"
+      "summary": "0건 발송"
     }
   ],
   "id": "hscity",
-  "updated_at": "2026-12-02T09:03:09+09:00"
+  "updated_at": "2026-12-03T09:02:06+09:00"
 }
