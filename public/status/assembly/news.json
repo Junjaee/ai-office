@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 26건, 실패 0건, 12초",
+  "summary": "신규 14건, 실패 0건, 15초",
   "counts": {
-    "new": 26,
+    "new": 14,
     "failed": 0,
-    "total": 7611
+    "total": 7625
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 26건, 실패 0건, 12초",
-    "[신규] 이준석 \"대한민국 내각에 인종혐오자 안 돼\"…한준호 사퇴 촉구 | — 연합투데이",
-    "[신규] '훈훈석' 합계 19%, 장동혁은 4%…장래 정치지도자 선호도 [한국갤럽] — 데일리안",
-    "[신규] '대법원장 탄핵 중단 촉구' 단식 농성 중인 이기인 개혁신당 비대위원장 격려하는 정점식 원내대표 — 뉴스1",
-    "[신규] 韓·張 영주 방문 앞두고 드러난 TK 민심…한동훈 17% 오세훈 13% 장동혁 4% — 경북매일"
+    "신규 14건, 실패 0건, 15초",
+    "[신규] 한준호, 이번엔 인종차별 논란…\"세상에서 제일 더러운 인종들\" — 주간조선",
+    "[신규] 이재명 대통령, 내란사건 중·경 합동 특별수사본부 격려 방문 — 시민행정신문",
+    "[신규] 한준호 \"중국계, 말레이계, 인도계, 세상에서 제일 더러운 인종\" — 뷰스앤뉴스",
+    "[신규] 개혁신당 비대위원장 텐트 찾는 국민의힘 — 채널A"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 47302563032,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47302563032",
-  "request_id": "cron-202612040900",
+  "run_id": 47330316182,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47330316182",
+  "request_id": "cron-202612041200",
   "trigger": "schedule",
-  "started_at": "2026-12-04T18:01:24+09:00",
-  "duration_sec": 12,
+  "started_at": "2026-12-04T21:01:24+09:00",
+  "duration_sec": 15,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 176건"
+      "summary": "검색어 5개에서 159건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 196건 (신규 26건) · 시민행정신문 19건, 뉴스1 11건, JTBC 7건"
+      "summary": "오늘 210건 (신규 14건) · 시민행정신문 20건, 뉴스1 11건, JTBC 7건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-04T18:01:37+09:00"
+  "updated_at": "2026-12-04T21:01:39+09:00"
 }
