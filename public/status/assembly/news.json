@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 8건, 실패 0건, 14초",
+  "summary": "신규 8건, 실패 0건, 12초",
   "counts": {
     "new": 8,
     "failed": 0,
-    "total": 7462
+    "total": 7470
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 8건, 실패 0건, 14초",
-    "[신규] 이기인 \"조희대 탄핵 반대해달라\"…李 \"이런데서 그런 얘기 안돼\" — 연합뉴스TV",
-    "[신규] 이기인 \"조희대 탄핵 반대해달라\"…李 \"이런 데서 그런 얘기 하는 거 아니야\" — 주간조선",
-    "[신규] 국힘, '조희대 탄핵·조작기소 특검' 대여투쟁 고삐…주말에도 장외집회 — 뉴시스",
-    "[신규] 이기인 \"조희대 탄핵 반대해달라\"…李 \"이런데서 그런 얘기 하는거 아냐\" — 한국경제, 네이트"
+    "신규 8건, 실패 0건, 12초",
+    "[신규] 이 대통령 \"철통같은 사이버 보안 장성 구축\"…범정부 대응체계 주문 — 시민행정신문",
+    "[신규] [속보] 홍준표 “국민의힘, 망둥이들 전성시대 돼버렸다” — 경기일보",
+    "[신규] 이기인 \"특검 직접 임명\" 직격…李대통령 면전선 \"탄핵 반대\" — 한국신용신문",
+    "[신규] 이 대통령 면전서 “조희대 탄핵 반대해달라” 기습 요구…돌아온 반응은? — 위키트리"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 47202061118,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47202061118",
-  "request_id": "cron-202612032100",
+  "run_id": 47232527708,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47232527708",
+  "request_id": "cron-202612040000",
   "trigger": "schedule",
-  "started_at": "2026-12-04T06:01:22+09:00",
-  "duration_sec": 14,
+  "started_at": "2026-12-04T09:01:26+09:00",
+  "duration_sec": 12,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 214건"
+      "summary": "검색어 5개에서 222건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 47건 (신규 8건) · 데일리한국 6건, 시민행정신문 4건, JTBC 2건"
+      "summary": "오늘 55건 (신규 8건) · 데일리한국 6건, 시민행정신문 5건, JTBC 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-04T06:01:37+09:00"
+  "updated_at": "2026-12-04T09:01:40+09:00"
 }
