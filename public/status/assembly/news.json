@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 27건, 실패 0건, 16초",
+  "summary": "신규 10건, 실패 0건, 12초",
   "counts": {
-    "new": 27,
+    "new": 10,
     "failed": 0,
-    "total": 7561
+    "total": 7571
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 27건, 실패 0건, 16초",
-    "[신규] 식품의약품안전처, 무신고 소분·판매한 과·채가공품 회수 조치 — 시민행정신문",
-    "[신규] 법무부, 브로커 개입에 따른 외국인근로자 인권침해, 범정부가 함께 막는다 — 외교저널",
-    "[신규] 방송미디어통신위원회, 인공지능 활용 지역문화 소재 방송프로그램 선봬 — 시민행정신문",
-    "[신규] [풀영상] 7월 26일 (화) 정치부회의 다시보기 — JTBC"
+    "신규 10건, 실패 0건, 12초",
+    "[신규] [포토] \"잘 어울여요\" 박근혜의 날개달린 운동화 — JTBC",
+    "[신규] 장래 정치지도자 선호도 한동훈 10%·오세훈 8%·조국 6% [한국갤럽] — 광명포스트",
+    "[신규] 용인시의사회, 복지부 비급여 관리 ‘이중 잣대’… 정책 개선 건의 — 용인신문",
+    "[신규] 개혁신당 \"강금실 후보자, 중국 지방정부 고문 재위촉 조건 답해야\" — 한국사회복지저널"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 47360068797,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47360068797",
-  "request_id": "cron-202612041500",
+  "run_id": 47393142550,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47393142550",
+  "request_id": "cron-202612041800",
   "trigger": "schedule",
-  "started_at": "2026-12-05T00:01:29+09:00",
-  "duration_sec": 16,
+  "started_at": "2026-12-05T03:01:29+09:00",
+  "duration_sec": 12,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 169건"
+      "summary": "검색어 5개에서 173건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 27건 (신규 27건) · 시민행정신문 5건, 동아일보 2건, 디스커버리뉴스(DISCOVERYNEWS) 2건"
+      "summary": "오늘 37건 (신규 10건) · 시민행정신문 5건, JTBC 2건, 동아일보 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-05T00:01:46+09:00"
+  "updated_at": "2026-12-05T03:01:42+09:00"
 }
