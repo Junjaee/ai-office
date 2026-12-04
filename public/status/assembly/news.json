@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": true,
+  "ok": false,
   "running": false,
-  "summary": "신규 10건, 실패 0건, 12초",
+  "summary": "신규 6건, 실패 1건, 17초",
   "counts": {
-    "new": 10,
-    "failed": 0,
-    "total": 7571
+    "new": 6,
+    "failed": 1,
+    "total": 7577
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 10건, 실패 0건, 12초",
-    "[신규] [포토] \"잘 어울여요\" 박근혜의 날개달린 운동화 — JTBC",
-    "[신규] 장래 정치지도자 선호도 한동훈 10%·오세훈 8%·조국 6% [한국갤럽] — 광명포스트",
-    "[신규] 용인시의사회, 복지부 비급여 관리 ‘이중 잣대’… 정책 개선 건의 — 용인신문",
-    "[신규] 개혁신당 \"강금실 후보자, 중국 지방정부 고문 재위촉 조건 답해야\" — 한국사회복지저널"
+    "신규 6건, 실패 1건, 17초",
+    "[신규] 한준호 \"연대 입학 기간 착오\" vs. 야당 “국민 우롱 거취 결단” — YTN",
+    "[신규] 윤상현, 홍준표 비판에 \"한동훈에 갈아탄 것 아냐…예의 지켰으면\" — 이데일리",
+    "[신규] 한동훈 10%·오세훈 8%·조국 6%···차기 대권주자 선호도 범야권 우세 — 직썰",
+    "[신규] 장래 정치 지도자 선호도 한동훈 10% 1위…오세훈 8%·조국 6% [갤럽] > 뉴스포커스 — SeattleN"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 47393142550,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47393142550",
-  "request_id": "cron-202612041800",
+  "run_id": 47424345891,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47424345891",
+  "request_id": "cron-202612042100",
   "trigger": "schedule",
-  "started_at": "2026-12-05T03:01:29+09:00",
-  "duration_sec": 12,
+  "started_at": "2026-12-05T06:01:28+09:00",
+  "duration_sec": 17,
   "tasks": [
     {
       "id": "collect",
-      "status": "done",
-      "summary": "검색어 5개에서 173건"
+      "status": "error",
+      "summary": "검색어 5개에서 157건, 실패 1개"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 37건 (신규 10건) · 시민행정신문 5건, JTBC 2건, 동아일보 2건"
+      "summary": "오늘 43건 (신규 6건) · 시민행정신문 5건, JTBC 2건, 동아일보 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-05T03:01:42+09:00"
+  "updated_at": "2026-12-05T06:01:45+09:00"
 }
