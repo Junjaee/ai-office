@@ -17,11 +17,11 @@
     "방송 3건 중 저장 0건, 대기 2건, 이미 저장 1건"
   ],
   "link": "https://drive.google.com/drive/folders/1PVgzeaP9jFuxt_4IpcnvOt2gQneLtneF",
-  "run_id": 47305662337,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47305662337",
-  "request_id": "cron-202612040920",
+  "run_id": 47342852403,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47342852403",
+  "request_id": "cron-202612041320",
   "trigger": "schedule",
-  "started_at": "2026-12-04T18:21:34+09:00",
+  "started_at": "2026-12-04T22:21:41+09:00",
   "duration_sec": 4,
   "tasks": [
     {
@@ -51,5 +51,5 @@
     }
   ],
   "id": "broadcast",
-  "updated_at": "2026-12-04T18:21:39+09:00"
+  "updated_at": "2026-12-04T22:21:46+09:00"
 }
