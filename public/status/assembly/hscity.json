@@ -3,35 +3,39 @@
   "dept": "review",
   "ok": true,
   "running": false,
-  "summary": "신규 0건, 전송 0건, 실패 0건, 39초",
+  "summary": "신규 5건, 전송 1건, 실패 0건, 1.9분",
   "counts": {
-    "new": 0,
-    "sent": 0,
+    "new": 5,
+    "sent": 1,
     "failed": 0
   },
   "next_run": "매일 09:00",
   "log": [
-    "신규 0건, 전송 0건, 실패 0건, 39초"
+    "신규 5건, 전송 1건, 실패 0건, 1.9분",
+    "[신규]⭐ [일반공고] 공시송달 공고의 건[「건축법」 위반 이행강제금 부과 처분의 사전통지(방교",
+    "[신규]⭐ [일반공고] 공시송달 공고의 건[「건축법」 위반 건축물 시정명령 통보(장지동 1007",
+    "[신규] [일반공고] 2026년 11월 지방소득세 납세고지서 반송분 공시송달 공고",
+    "[신규] [일반공고] 2026년 11월 지방소득세 독촉고지서 반송분 공시송달 공고"
   ],
   "link": "",
-  "run_id": 46999691500,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/46999691500",
-  "request_id": "cron-202612030000",
+  "run_id": 47232535674,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47232535674",
+  "request_id": "cron-202612040000",
   "trigger": "schedule",
-  "started_at": "2026-12-03T09:01:26+09:00",
-  "duration_sec": 39,
+  "started_at": "2026-12-04T09:01:37+09:00",
+  "duration_sec": 112,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "신규 0건"
+      "summary": "신규 5건, 첨부 8건"
     },
     {
       "id": "notify",
       "status": "done",
-      "summary": "0건 발송"
+      "summary": "1건 발송, 무음 4건"
     }
   ],
   "id": "hscity",
-  "updated_at": "2026-12-03T09:02:06+09:00"
+  "updated_at": "2026-12-04T09:03:30+09:00"
 }
