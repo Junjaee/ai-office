@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 55건, 실패 0건, 13초",
+  "summary": "신규 26건, 실패 0건, 12초",
   "counts": {
-    "new": 55,
+    "new": 26,
     "failed": 0,
-    "total": 7585
+    "total": 7611
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 55건, 실패 0건, 13초",
-    "[신규] [KBS 열린토론] “한동훈, 이준석, 조국…누가 먼저 돌아갈까?” — KBS 뉴스",
-    "[신규] \"싱가포르에 더러운 인종들 모여\"…한준호 15년 전 발언에 이준석 \"행안부 장관 후보자 사퇴하라\" — JTBC",
-    "[신규] 한준호, 15년전 \"싱가포르에 더러운 인종 모여\" 발언…이준석 \"후보자 사퇴하라\" — 매일신문",
-    "[신규] 이준석·한동훈, 한준호 동시 저격…\"인종혐오자 사퇴\" \"허언증 안돼\" — 조세일보"
+    "신규 26건, 실패 0건, 12초",
+    "[신규] 이준석 \"대한민국 내각에 인종혐오자 안 돼\"…한준호 사퇴 촉구 | — 연합투데이",
+    "[신규] '훈훈석' 합계 19%, 장동혁은 4%…장래 정치지도자 선호도 [한국갤럽] — 데일리안",
+    "[신규] '대법원장 탄핵 중단 촉구' 단식 농성 중인 이기인 개혁신당 비대위원장 격려하는 정점식 원내대표 — 뉴스1",
+    "[신규] 韓·張 영주 방문 앞두고 드러난 TK 민심…한동훈 17% 오세훈 13% 장동혁 4% — 경북매일"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 47278047740,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47278047740",
-  "request_id": "cron-202612040600",
+  "run_id": 47302563032,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47302563032",
+  "request_id": "cron-202612040900",
   "trigger": "schedule",
-  "started_at": "2026-12-04T15:01:24+09:00",
-  "duration_sec": 13,
+  "started_at": "2026-12-04T18:01:24+09:00",
+  "duration_sec": 12,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 206건"
+      "summary": "검색어 5개에서 176건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 170건 (신규 55건) · 시민행정신문 19건, 뉴스1 10건, 데일리한국 7건"
+      "summary": "오늘 196건 (신규 26건) · 시민행정신문 19건, 뉴스1 11건, JTBC 7건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-04T15:01:38+09:00"
+  "updated_at": "2026-12-04T18:01:37+09:00"
 }
