@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 16건, 실패 0건, 16초",
+  "summary": "신규 29건, 실패 0건, 13초",
   "counts": {
-    "new": 16,
+    "new": 29,
     "failed": 0,
-    "total": 7593
+    "total": 7622
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 16건, 실패 0건, 16초",
-    "[신규] 과기정통부, 인공지능 대리인 사업자 및 이음터·통신사와 간담회 개최 — 시민행정신문",
-    "[신규] 이재명 대통령, 제1회 국민주권의 날 기념식 참석 — 시민행정신문",
-    "[신규] 행정안전부, 2027년 업무 계획에 청년 아이디어 담는 '2030청년자문단 워크숍' 개최 — 시민행정신문",
-    "[신규] [여객선 세월호 침몰 사고] 4월20일 JTBC 뉴스특보 — JTBC"
+    "신규 29건, 실패 0건, 13초",
+    "[신규] 박정 의원, 접경지 광역단체에 '평화지대 상생 발전' 제안 — 뉴스핌",
+    "[신규] [프로야구] KBO 윈터미팅 성료…2027시즌 운영·발전 방안 논의 — 뉴스핌",
+    "[신규] 경기도교육청 '특수교육 교육과정 운영 성과공유회' 개최 — 뉴스핌",
+    "[신규] 연천군 '자살 예방 우수 지자체' 선정…국회자살예방포럼 대표상 수상 — 뉴스핌"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 47451186665,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47451186665",
-  "request_id": "cron-202612050000",
+  "run_id": 47470821201,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47470821201",
+  "request_id": "cron-202612050300",
   "trigger": "schedule",
-  "started_at": "2026-12-05T09:01:31+09:00",
-  "duration_sec": 16,
+  "started_at": "2026-12-05T12:01:22+09:00",
+  "duration_sec": 13,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 186건"
+      "summary": "검색어 5개에서 146건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 59건 (신규 16건) · 시민행정신문 8건, JTBC 4건, G1방송 2건"
+      "summary": "오늘 88건 (신규 29건) · 뉴스핌 20건, 시민행정신문 9건, JTBC 4건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-05T09:01:47+09:00"
+  "updated_at": "2026-12-05T12:01:36+09:00"
 }
