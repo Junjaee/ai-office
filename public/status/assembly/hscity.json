@@ -3,39 +3,36 @@
   "dept": "review",
   "ok": true,
   "running": false,
-  "summary": "신규 5건, 전송 1건, 실패 0건, 1.9분",
+  "summary": "신규 1건, 전송 1건, 실패 0건, 27초",
   "counts": {
-    "new": 5,
+    "new": 1,
     "sent": 1,
     "failed": 0
   },
   "next_run": "매일 09:00",
   "log": [
-    "신규 5건, 전송 1건, 실패 0건, 1.9분",
-    "[신규]⭐ [일반공고] 공시송달 공고의 건[「건축법」 위반 이행강제금 부과 처분의 사전통지(방교",
-    "[신규]⭐ [일반공고] 공시송달 공고의 건[「건축법」 위반 건축물 시정명령 통보(장지동 1007",
-    "[신규] [일반공고] 2026년 11월 지방소득세 납세고지서 반송분 공시송달 공고",
-    "[신규] [일반공고] 2026년 11월 지방소득세 독촉고지서 반송분 공시송달 공고"
+    "신규 1건, 전송 1건, 실패 0건, 27초",
+    "[신규] [도정소식] “경기남부광역철도 등 숙원사업 29개가 국가철도망에 반영됐습니다!”…추 "
   ],
   "link": "",
-  "run_id": 47232535674,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47232535674",
-  "request_id": "cron-202612040000",
+  "run_id": 47451194922,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47451194922",
+  "request_id": "cron-202612050000",
   "trigger": "schedule",
-  "started_at": "2026-12-04T09:01:37+09:00",
-  "duration_sec": 112,
+  "started_at": "2026-12-05T09:01:32+09:00",
+  "duration_sec": 27,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "신규 5건, 첨부 8건"
+      "summary": "신규 1건"
     },
     {
       "id": "notify",
       "status": "done",
-      "summary": "1건 발송, 무음 4건"
+      "summary": "1건 발송, 무음 0건"
     }
   ],
   "id": "hscity",
-  "updated_at": "2026-12-04T09:03:30+09:00"
+  "updated_at": "2026-12-05T09:02:00+09:00"
 }
