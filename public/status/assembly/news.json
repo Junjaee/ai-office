@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": false,
+  "ok": true,
   "running": false,
-  "summary": "신규 11건, 실패 1건, 16초",
+  "summary": "신규 12건, 실패 0건, 15초",
   "counts": {
-    "new": 11,
-    "failed": 1,
-    "total": 7659
+    "new": 12,
+    "failed": 0,
+    "total": 7568
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 11건, 실패 1건, 16초",
-    "[신규] 싱가포르 국회의장 만난 이준석, 현지 언론엔 한준호 인종비하 발언 \"참담하다\" — 매일신문",
-    "[신규] 갈마감리교회·(사)물방울, 빗속에서도 빛난 ‘사랑의 연탄 나눔’ 봉사 펼쳐 — 굿처치뉴스",
-    "[신규] 野 \"韓 학력세탁 고발\"…'연대 출신' 與의원 \"동문 자랑스럽다\"(종합2보) — 연합뉴스",
-    "[신규] 나경원·유승민에 한동훈도 “응원”…이기인 천막에 모인 범야권 왜 — 중앙일보"
+    "신규 12건, 실패 0건, 15초",
+    "[신규] 이준석, 한준호 지명 철회 촉구…“인종혐오 발언 현지 확산” — 경기일보",
+    "[신규] [속보]이준석 “지금 싱가포르 와있는데, 한준호 ‘더러운 인종’ 발언 일파만파” — 문화일보",
+    "[신규] [속보] 싱가포르 찾은 이준석 \"韓 혐오 발언 현지서 확산\" 지명 철회 촉구 — 대전일보",
+    "[신규] 싱가포르 간 이준석 “한준호 발언 현지서 확산… 이 대통령이 분명하게 정리해야” — 위키트리"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 47517375196,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47517375196",
-  "request_id": "cron-202612051200",
+  "run_id": 47533718485,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47533718485",
+  "request_id": "cron-202612051500",
   "trigger": "schedule",
-  "started_at": "2026-12-05T21:01:26+09:00",
-  "duration_sec": 16,
+  "started_at": "2026-12-06T00:01:23+09:00",
+  "duration_sec": 15,
   "tasks": [
     {
       "id": "collect",
-      "status": "error",
-      "summary": "검색어 5개에서 58건, 실패 1개"
+      "status": "done",
+      "summary": "검색어 5개에서 50건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 125건 (신규 11건) · 뉴스핌 22건, 시민행정신문 12건, JTBC 4건"
+      "summary": "오늘 12건 (신규 12건) · KNEWSLA 1건, 경기일보 1건, 경북도민일보 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-05T21:01:43+09:00"
+  "updated_at": "2026-12-06T00:01:39+09:00"
 }
