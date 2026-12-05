@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": true,
+  "ok": false,
   "running": false,
-  "summary": "신규 29건, 실패 0건, 13초",
+  "summary": "신규 19건, 실패 1건, 19초",
   "counts": {
-    "new": 29,
-    "failed": 0,
-    "total": 7622
+    "new": 19,
+    "failed": 1,
+    "total": 7641
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 29건, 실패 0건, 13초",
-    "[신규] 박정 의원, 접경지 광역단체에 '평화지대 상생 발전' 제안 — 뉴스핌",
-    "[신규] [프로야구] KBO 윈터미팅 성료…2027시즌 운영·발전 방안 논의 — 뉴스핌",
-    "[신규] 경기도교육청 '특수교육 교육과정 운영 성과공유회' 개최 — 뉴스핌",
-    "[신규] 연천군 '자살 예방 우수 지자체' 선정…국회자살예방포럼 대표상 수상 — 뉴스핌"
+    "신규 19건, 실패 1건, 19초",
+    "[신규] 제주도-대통령 직속 기본사회위원회, 제주형 기본사회 실현 맞손 — 외교저널",
+    "[신규] 외교부, 2026년도 재외공관장회의 '다자외교' 중점의제 전략회의 개최 — 시민행정신문",
+    "[신규] 복지부, 국립중앙의료원 '컨트롤타워' 격상…공공병원 '기관 단위 지불제' 도입 — 뉴스핌",
+    "[신규] 2026 한중(옌청) 산업단지 경제무역협력 교류회, 중국 옌청서 개최 — 시민행정신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 47470821201,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47470821201",
-  "request_id": "cron-202612050300",
+  "run_id": 47486699274,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47486699274",
+  "request_id": "cron-202612050600",
   "trigger": "schedule",
-  "started_at": "2026-12-05T12:01:22+09:00",
-  "duration_sec": 13,
+  "started_at": "2026-12-05T15:01:20+09:00",
+  "duration_sec": 19,
   "tasks": [
     {
       "id": "collect",
-      "status": "done",
-      "summary": "검색어 5개에서 146건"
+      "status": "error",
+      "summary": "검색어 5개에서 100건, 실패 1개"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 88건 (신규 29건) · 뉴스핌 20건, 시민행정신문 9건, JTBC 4건"
+      "summary": "오늘 107건 (신규 19건) · 뉴스핌 22건, 시민행정신문 11건, JTBC 4건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-05T12:01:36+09:00"
+  "updated_at": "2026-12-05T15:01:40+09:00"
 }
