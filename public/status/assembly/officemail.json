@@ -18,11 +18,11 @@
     "새 메일 1통 · 알림 1 · 무시 0 · 기타 0"
   ],
   "link": "",
-  "run_id": 47511849448,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47511849448",
-  "request_id": "cron-202612051055",
+  "run_id": 47513903375,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47513903375",
+  "request_id": "cron-202612051119",
   "trigger": "schedule",
-  "started_at": "2026-12-05T19:56:34+09:00",
+  "started_at": "2026-12-05T20:20:29+09:00",
   "duration_sec": 8,
   "tasks": [
     {
@@ -42,5 +42,5 @@
     }
   ],
   "id": "officemail",
-  "updated_at": "2026-12-05T19:56:42+09:00"
+  "updated_at": "2026-12-05T20:20:38+09:00"
 }
