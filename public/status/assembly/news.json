@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": false,
+  "ok": true,
   "running": false,
-  "summary": "신규 6건, 실패 1건, 17초",
+  "summary": "신규 16건, 실패 0건, 16초",
   "counts": {
-    "new": 6,
-    "failed": 1,
-    "total": 7577
+    "new": 16,
+    "failed": 0,
+    "total": 7593
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 6건, 실패 1건, 17초",
-    "[신규] 한준호 \"연대 입학 기간 착오\" vs. 야당 “국민 우롱 거취 결단” — YTN",
-    "[신규] 윤상현, 홍준표 비판에 \"한동훈에 갈아탄 것 아냐…예의 지켰으면\" — 이데일리",
-    "[신규] 한동훈 10%·오세훈 8%·조국 6%···차기 대권주자 선호도 범야권 우세 — 직썰",
-    "[신규] 장래 정치 지도자 선호도 한동훈 10% 1위…오세훈 8%·조국 6% [갤럽] > 뉴스포커스 — SeattleN"
+    "신규 16건, 실패 0건, 16초",
+    "[신규] 과기정통부, 인공지능 대리인 사업자 및 이음터·통신사와 간담회 개최 — 시민행정신문",
+    "[신규] 이재명 대통령, 제1회 국민주권의 날 기념식 참석 — 시민행정신문",
+    "[신규] 행정안전부, 2027년 업무 계획에 청년 아이디어 담는 '2030청년자문단 워크숍' 개최 — 시민행정신문",
+    "[신규] [여객선 세월호 침몰 사고] 4월20일 JTBC 뉴스특보 — JTBC"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 47424345891,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47424345891",
-  "request_id": "cron-202612042100",
+  "run_id": 47451186665,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47451186665",
+  "request_id": "cron-202612050000",
   "trigger": "schedule",
-  "started_at": "2026-12-05T06:01:28+09:00",
-  "duration_sec": 17,
+  "started_at": "2026-12-05T09:01:31+09:00",
+  "duration_sec": 16,
   "tasks": [
     {
       "id": "collect",
-      "status": "error",
-      "summary": "검색어 5개에서 157건, 실패 1개"
+      "status": "done",
+      "summary": "검색어 5개에서 186건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 43건 (신규 6건) · 시민행정신문 5건, JTBC 2건, 동아일보 2건"
+      "summary": "오늘 59건 (신규 16건) · 시민행정신문 8건, JTBC 4건, G1방송 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-05T06:01:45+09:00"
+  "updated_at": "2026-12-05T09:01:47+09:00"
 }
