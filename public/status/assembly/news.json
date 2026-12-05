@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": false,
+  "ok": true,
   "running": false,
-  "summary": "신규 19건, 실패 1건, 19초",
+  "summary": "신규 7건, 실패 0건, 13초",
   "counts": {
-    "new": 19,
-    "failed": 1,
-    "total": 7641
+    "new": 7,
+    "failed": 0,
+    "total": 7648
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 19건, 실패 1건, 19초",
-    "[신규] 제주도-대통령 직속 기본사회위원회, 제주형 기본사회 실현 맞손 — 외교저널",
-    "[신규] 외교부, 2026년도 재외공관장회의 '다자외교' 중점의제 전략회의 개최 — 시민행정신문",
-    "[신규] 복지부, 국립중앙의료원 '컨트롤타워' 격상…공공병원 '기관 단위 지불제' 도입 — 뉴스핌",
-    "[신규] 2026 한중(옌청) 산업단지 경제무역협력 교류회, 중국 옌청서 개최 — 시민행정신문"
+    "신규 7건, 실패 0건, 13초",
+    "[신규] 외신 번진 한준호 '인종 비하' 논란…홍콩 언론 \"더러운 인종\" 보도 — 뉴시스",
+    "[신규] 김정우 서울시의원, “AI가 ‘생각의 목발’ 아닌 ‘날개’ 되도록 공교육 기준 세워야” — 시민행정신문",
+    "[신규] '조희대 탄핵 반대' 이기인 단식장에 사회민주당 최고위원들도 방문…\"진심 한 분께라도 더 전해지길\" — 펜앤마이크",
+    "[신규] 'K보너스' 추경론 부상…野 \"총선용 현금살포\" — 연합뉴스"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 47486699274,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47486699274",
-  "request_id": "cron-202612050600",
+  "run_id": 47501997385,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47501997385",
+  "request_id": "cron-202612050900",
   "trigger": "schedule",
-  "started_at": "2026-12-05T15:01:20+09:00",
-  "duration_sec": 19,
+  "started_at": "2026-12-05T18:01:29+09:00",
+  "duration_sec": 13,
   "tasks": [
     {
       "id": "collect",
-      "status": "error",
-      "summary": "검색어 5개에서 100건, 실패 1개"
+      "status": "done",
+      "summary": "검색어 5개에서 74건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 107건 (신규 19건) · 뉴스핌 22건, 시민행정신문 11건, JTBC 4건"
+      "summary": "오늘 114건 (신규 7건) · 뉴스핌 22건, 시민행정신문 12건, JTBC 4건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-05T15:01:40+09:00"
+  "updated_at": "2026-12-05T18:01:43+09:00"
 }
