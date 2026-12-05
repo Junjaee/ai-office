@@ -3,37 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 2건, 실패 0건, 15초",
+  "summary": "신규 4건, 실패 0건, 14초",
   "counts": {
-    "new": 2,
+    "new": 4,
     "failed": 0,
-    "total": 7570
+    "total": 7574
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 2건, 실패 0건, 15초",
-    "[신규] 싱가포르 간 이준석 “韓 인종혐오 발언 현지서 확산…지명 철회해야” — 대전일보",
-    "[신규] [속보] 재경위, 신현송 한은총재 후 — 이투데이"
+    "신규 4건, 실패 0건, 14초",
+    "[신규] 이기인 \"단식 출구전략? 없다…개혁신당 존재 이유는 지금 이 순간\" — 노컷뉴스",
+    "[신규] [시사플랫폼] 천하람, “순천 지역구는 쉽지 않은 선택…호남에 더 노력할 것” — KBS 뉴스",
+    "[신규] [돌직구 인터뷰] 단식투쟁 이기인 “청산 대상은 조희대 아닌 ‘내란 장사’ 조국당” — 에너지경제신문",
+    "[신규] 개혁신당 김성열 \"하남갑 출마…뇌물·계엄 없이 능력으로\" — 아시아경제"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 47551148429,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47551148429",
-  "request_id": "cron-202612051800",
+  "run_id": 47568699317,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47568699317",
+  "request_id": "cron-202612052100",
   "trigger": "schedule",
-  "started_at": "2026-12-06T03:01:28+09:00",
-  "duration_sec": 15,
+  "started_at": "2026-12-06T06:01:28+09:00",
+  "duration_sec": 14,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 51건"
+      "summary": "검색어 5개에서 54건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 14건 (신규 2건) · 대전일보 2건, KNEWSLA 1건, 경기일보 1건"
+      "summary": "오늘 18건 (신규 4건) · 대전일보 2건, KBS 뉴스 1건, KNEWSLA 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-06T03:01:43+09:00"
+  "updated_at": "2026-12-06T06:01:43+09:00"
 }
