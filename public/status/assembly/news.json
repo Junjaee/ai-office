@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": true,
+  "ok": false,
   "running": false,
-  "summary": "신규 7건, 실패 0건, 13초",
+  "summary": "신규 11건, 실패 1건, 16초",
   "counts": {
-    "new": 7,
-    "failed": 0,
-    "total": 7648
+    "new": 11,
+    "failed": 1,
+    "total": 7659
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 7건, 실패 0건, 13초",
-    "[신규] 외신 번진 한준호 '인종 비하' 논란…홍콩 언론 \"더러운 인종\" 보도 — 뉴시스",
-    "[신규] 김정우 서울시의원, “AI가 ‘생각의 목발’ 아닌 ‘날개’ 되도록 공교육 기준 세워야” — 시민행정신문",
-    "[신규] '조희대 탄핵 반대' 이기인 단식장에 사회민주당 최고위원들도 방문…\"진심 한 분께라도 더 전해지길\" — 펜앤마이크",
-    "[신규] 'K보너스' 추경론 부상…野 \"총선용 현금살포\" — 연합뉴스"
+    "신규 11건, 실패 1건, 16초",
+    "[신규] 싱가포르 국회의장 만난 이준석, 현지 언론엔 한준호 인종비하 발언 \"참담하다\" — 매일신문",
+    "[신규] 갈마감리교회·(사)물방울, 빗속에서도 빛난 ‘사랑의 연탄 나눔’ 봉사 펼쳐 — 굿처치뉴스",
+    "[신규] 野 \"韓 학력세탁 고발\"…'연대 출신' 與의원 \"동문 자랑스럽다\"(종합2보) — 연합뉴스",
+    "[신규] 나경원·유승민에 한동훈도 “응원”…이기인 천막에 모인 범야권 왜 — 중앙일보"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 47501997385,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47501997385",
-  "request_id": "cron-202612050900",
+  "run_id": 47517375196,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47517375196",
+  "request_id": "cron-202612051200",
   "trigger": "schedule",
-  "started_at": "2026-12-05T18:01:29+09:00",
-  "duration_sec": 13,
+  "started_at": "2026-12-05T21:01:26+09:00",
+  "duration_sec": 16,
   "tasks": [
     {
       "id": "collect",
-      "status": "done",
-      "summary": "검색어 5개에서 74건"
+      "status": "error",
+      "summary": "검색어 5개에서 58건, 실패 1개"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 114건 (신규 7건) · 뉴스핌 22건, 시민행정신문 12건, JTBC 4건"
+      "summary": "오늘 125건 (신규 11건) · 뉴스핌 22건, 시민행정신문 12건, JTBC 4건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-05T18:01:43+09:00"
+  "updated_at": "2026-12-05T21:01:43+09:00"
 }
