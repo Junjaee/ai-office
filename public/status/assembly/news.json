@@ -3,39 +3,36 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 5건, 실패 0건, 14초",
+  "summary": "신규 1건, 실패 0건, 15초",
   "counts": {
-    "new": 5,
+    "new": 1,
     "failed": 0,
-    "total": 7546
+    "total": 7547
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 5건, 실패 0건, 14초",
-    "[신규] 국민의힘 불참 속, 국회 첫 재경위… — 이투데이",
-    "[신규] 예결위 추경 심사…與 “골든타임 사수 — 이투데이",
-    "[신규] 道 예산안 68억원 삭감 국힘 단독 의결…강원특별자치도·민주당 반발 — 강원일보",
-    "[신규] 도의회 8조원대 예산안 국힘 단독 의결…여야 파열음 — 강원도민일보"
+    "신규 1건, 실패 0건, 15초",
+    "[신규] 與 '조희대 탄핵' 시동에 野 대응 수위 높여 …국힘, 개혁신당과 공동 전선 가능성 — 뉴시스"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 47682576764,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47682576764",
-  "request_id": "cron-202612061800",
+  "run_id": 47701165629,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47701165629",
+  "request_id": "cron-202612062100",
   "trigger": "schedule",
-  "started_at": "2026-12-07T03:01:28+09:00",
-  "duration_sec": 14,
+  "started_at": "2026-12-07T06:01:36+09:00",
+  "duration_sec": 15,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 112건"
+      "summary": "검색어 5개에서 109건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 12건 (신규 5건) · 이투데이 2건, YTN 1건, www.dt.co.kr 1건"
+      "summary": "오늘 13건 (신규 1건) · 이투데이 2건, YTN 1건, www.dt.co.kr 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-07T03:01:43+09:00"
+  "updated_at": "2026-12-07T06:01:52+09:00"
 }
