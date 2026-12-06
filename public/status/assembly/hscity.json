@@ -3,36 +3,37 @@
   "dept": "review",
   "ok": true,
   "running": false,
-  "summary": "신규 1건, 전송 1건, 실패 0건, 27초",
+  "summary": "신규 2건, 전송 2건, 실패 0건, 35초",
   "counts": {
-    "new": 1,
-    "sent": 1,
+    "new": 2,
+    "sent": 2,
     "failed": 0
   },
   "next_run": "매일 09:00",
   "log": [
-    "신규 1건, 전송 1건, 실패 0건, 27초",
-    "[신규] [도정소식] “경기남부광역철도 등 숙원사업 29개가 국가철도망에 반영됐습니다!”…추 "
+    "신규 2건, 전송 2건, 실패 0건, 35초",
+    "[신규] [입찰공고] [긴급]용역 입찰 공고[2027년 화성시 수질복원센터 하수슬러지 운반  ",
+    "[신규] [입찰공고] [긴급]용역 입찰 공고[2027년 화성시 수질복원센터 협잡물 운반, 처리"
   ],
   "link": "",
-  "run_id": 47451194922,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47451194922",
-  "request_id": "cron-202612050000",
+  "run_id": 47585446416,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47585446416",
+  "request_id": "cron-202612060000",
   "trigger": "schedule",
-  "started_at": "2026-12-05T09:01:32+09:00",
-  "duration_sec": 27,
+  "started_at": "2026-12-06T09:01:30+09:00",
+  "duration_sec": 35,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "신규 1건"
+      "summary": "신규 2건, 첨부 4건"
     },
     {
       "id": "notify",
       "status": "done",
-      "summary": "1건 발송, 무음 0건"
+      "summary": "2건 발송, 무음 0건"
     }
   ],
   "id": "hscity",
-  "updated_at": "2026-12-05T09:02:00+09:00"
+  "updated_at": "2026-12-06T09:02:07+09:00"
 }
