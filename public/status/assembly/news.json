@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 43건, 실패 0건, 15초",
+  "summary": "신규 13건, 실패 0건, 9초",
   "counts": {
-    "new": 43,
+    "new": 13,
     "failed": 0,
-    "total": 7661
+    "total": 7674
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 43건, 실패 0건, 15초",
-    "[신규] 농림축산식품부, 겨울철 호우·우박 등 피해 및 대비상황 긴급점검 추진 — 시민행정신문",
-    "[신규] `더러운 인종·똑똑하지 않아`…한준호 `싱가포르 비하 발언` 외신에 사과 — 매일신문",
-    "[신규] 김종민 의원, 소담동 주민과 ‘행정수도특별법 시민보고회’ 개최 — 시민행정신문",
-    "[신규] 박정현 의원, 2027년도 대덕구 관련 국비 약 2,759억 원 확보! — 시민행정신문"
+    "신규 13건, 실패 0건, 9초",
+    "[신규] 갈마감리교회·(사)물방울, 독거노인 10가구에 연탄 3000장 전달 — 로컬투데이",
+    "[신규] TK 의원들, 民心 잘 읽고 보수통합 나서길 — 경북매일",
+    "[신규] 장동혁 ‘단식 만류’ 방문 예고…개혁신당은 ‘이 답변’ 기다린다 — 한겨레",
+    "[신규] 국민의힘·개혁신당, 조희대 대법원장 탄핵 저지 공조 — 일간경기"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 47630827912,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47630827912",
-  "request_id": "cron-202612060900",
+  "run_id": 47646854076,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47646854076",
+  "request_id": "cron-202612061200",
   "trigger": "schedule",
-  "started_at": "2026-12-06T18:01:23+09:00",
-  "duration_sec": 15,
+  "started_at": "2026-12-06T21:01:25+09:00",
+  "duration_sec": 9,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 140건"
+      "summary": "검색어 5개에서 132건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 105건 (신규 43건) · 뉴스1 8건, 시민행정신문 5건, 재경일보 4건"
+      "summary": "오늘 118건 (신규 13건) · 뉴스1 9건, 시민행정신문 5건, 뉴시스 4건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-06T18:01:39+09:00"
+  "updated_at": "2026-12-06T21:01:35+09:00"
 }
