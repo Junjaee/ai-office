@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": true,
+  "ok": false,
   "running": false,
-  "summary": "신규 4건, 실패 0건, 14초",
+  "summary": "신규 3건, 실패 1건, 20초",
   "counts": {
-    "new": 4,
-    "failed": 0,
-    "total": 7574
+    "new": 3,
+    "failed": 1,
+    "total": 7577
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 4건, 실패 0건, 14초",
-    "[신규] 이기인 \"단식 출구전략? 없다…개혁신당 존재 이유는 지금 이 순간\" — 노컷뉴스",
-    "[신규] [시사플랫폼] 천하람, “순천 지역구는 쉽지 않은 선택…호남에 더 노력할 것” — KBS 뉴스",
-    "[신규] [돌직구 인터뷰] 단식투쟁 이기인 “청산 대상은 조희대 아닌 ‘내란 장사’ 조국당” — 에너지경제신문",
-    "[신규] 개혁신당 김성열 \"하남갑 출마…뇌물·계엄 없이 능력으로\" — 아시아경제"
+    "신규 3건, 실패 1건, 20초",
+    "[신규] 이준석 바람 영향?…박용진, 與 대선후보 적합도 3위 — 채널A",
+    "[신규] “한준호 자랑스럽다”는 연대 동문 민주 의원…학력세탁 고발하겠다는 국힘 — 부산일보",
+    "[신규] '曺 탄핵 저지' 범야권 연대 주목…장동혁, 이기인 단식장 찾나 — 뉴스1",
+    "[실패] 예결위: 뉴스 요청 실패: '예결위' 기사 목록을 받지 못했습니다 (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%98%88%EA%B2%B0%EC%9C%84%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko)"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 47568699317,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47568699317",
-  "request_id": "cron-202612052100",
+  "run_id": 47585441818,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47585441818",
+  "request_id": "cron-202612060000",
   "trigger": "schedule",
-  "started_at": "2026-12-06T06:01:28+09:00",
-  "duration_sec": 14,
+  "started_at": "2026-12-06T09:01:30+09:00",
+  "duration_sec": 20,
   "tasks": [
     {
       "id": "collect",
-      "status": "done",
-      "summary": "검색어 5개에서 54건"
+      "status": "error",
+      "summary": "검색어 5개에서 46건, 실패 1개"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 18건 (신규 4건) · 대전일보 2건, KBS 뉴스 1건, KNEWSLA 1건"
+      "summary": "오늘 21건 (신규 3건) · 대전일보 2건, KBS 뉴스 1건, KNEWSLA 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-06T06:01:43+09:00"
+  "updated_at": "2026-12-06T09:01:51+09:00"
 }
