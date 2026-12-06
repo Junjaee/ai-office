@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 13건, 실패 0건, 14초",
+  "summary": "신규 28건, 실패 0건, 17초",
   "counts": {
-    "new": 13,
+    "new": 28,
     "failed": 0,
-    "total": 7590
+    "total": 7618
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 13건, 실패 0건, 14초",
-    "[신규] 싱가포르까지 퍼진 한준호 인종 비하 발언…현지 찾은 이준석 \"참담하다\" — 주간조선",
-    "[신규] 이준석 \"인종혐오 장관 안 돼\"…외신도 한준호 발언 대서특필 — 한국경제",
-    "[신규] 싱가포르 간 이준석 \"한준호 '더러운 인종' 혐오 발언, 참담한 마음\" — 한국일보",
-    "[신규] 이준석 \"싱가포르서 한준호 '인종 발언' 일파만파\" — 뉴시스"
+    "신규 28건, 실패 0건, 17초",
+    "[신규] 이준석 “인종혐오 행안부 장관 안 돼…李 대통령이 정리해야” — 시사저널",
+    "[신규] [영상] 15일 출격 '모두의 AI' 많이 쓰면 데이터 배당, 공부하면 지역화폐? — 경인방송 뉴스",
+    "[신규] “외국인 정책 맡을 후보 ‘인종 비하’”…외신까지 번진 한준호 논란 — 중앙일보",
+    "[신규] 이준석, 싱가포르서 한준호 지명 철회 촉구 : 정치 — 재경일보"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 47601067151,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47601067151",
-  "request_id": "cron-202612060300",
+  "run_id": 47615779859,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47615779859",
+  "request_id": "cron-202612060600",
   "trigger": "schedule",
-  "started_at": "2026-12-06T12:01:52+09:00",
-  "duration_sec": 14,
+  "started_at": "2026-12-06T15:01:23+09:00",
+  "duration_sec": 17,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 67건"
+      "summary": "검색어 5개에서 106건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 34건 (신규 13건) · 뉴스1 2건, 대전일보 2건, 이데일리 2건"
+      "summary": "오늘 62건 (신규 28건) · 뉴스1 3건, 뉴시스 3건, 이데일리 3건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-06T12:02:07+09:00"
+  "updated_at": "2026-12-06T15:01:41+09:00"
 }
