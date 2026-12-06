@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": false,
+  "ok": true,
   "running": false,
-  "summary": "신규 3건, 실패 1건, 20초",
+  "summary": "신규 13건, 실패 0건, 14초",
   "counts": {
-    "new": 3,
-    "failed": 1,
-    "total": 7577
+    "new": 13,
+    "failed": 0,
+    "total": 7590
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 3건, 실패 1건, 20초",
-    "[신규] 이준석 바람 영향?…박용진, 與 대선후보 적합도 3위 — 채널A",
-    "[신규] “한준호 자랑스럽다”는 연대 동문 민주 의원…학력세탁 고발하겠다는 국힘 — 부산일보",
-    "[신규] '曺 탄핵 저지' 범야권 연대 주목…장동혁, 이기인 단식장 찾나 — 뉴스1",
-    "[실패] 예결위: 뉴스 요청 실패: '예결위' 기사 목록을 받지 못했습니다 (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%98%88%EA%B2%B0%EC%9C%84%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko)"
+    "신규 13건, 실패 0건, 14초",
+    "[신규] 싱가포르까지 퍼진 한준호 인종 비하 발언…현지 찾은 이준석 \"참담하다\" — 주간조선",
+    "[신규] 이준석 \"인종혐오 장관 안 돼\"…외신도 한준호 발언 대서특필 — 한국경제",
+    "[신규] 싱가포르 간 이준석 \"한준호 '더러운 인종' 혐오 발언, 참담한 마음\" — 한국일보",
+    "[신규] 이준석 \"싱가포르서 한준호 '인종 발언' 일파만파\" — 뉴시스"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 47585441818,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47585441818",
-  "request_id": "cron-202612060000",
+  "run_id": 47601067151,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47601067151",
+  "request_id": "cron-202612060300",
   "trigger": "schedule",
-  "started_at": "2026-12-06T09:01:30+09:00",
-  "duration_sec": 20,
+  "started_at": "2026-12-06T12:01:52+09:00",
+  "duration_sec": 14,
   "tasks": [
     {
       "id": "collect",
-      "status": "error",
-      "summary": "검색어 5개에서 46건, 실패 1개"
+      "status": "done",
+      "summary": "검색어 5개에서 67건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 21건 (신규 3건) · 대전일보 2건, KBS 뉴스 1건, KNEWSLA 1건"
+      "summary": "오늘 34건 (신규 13건) · 뉴스1 2건, 대전일보 2건, 이데일리 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-06T09:01:51+09:00"
+  "updated_at": "2026-12-06T12:02:07+09:00"
 }
