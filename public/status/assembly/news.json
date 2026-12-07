@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 50건, 실패 0건, 11초",
+  "summary": "신규 33건, 실패 0건, 17초",
   "counts": {
-    "new": 50,
+    "new": 33,
     "failed": 0,
-    "total": 7606
+    "total": 7639
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 50건, 실패 0건, 11초",
-    "[신규] '한동훈 복당' 갈라진 국힘…\"총선 승리 위해 필요\" vs \"분란의 씨앗\" — 이데일리",
-    "[신규] 전시와 시상, 공연이 한자리에…인사동 아라아트센터서 K-컬처 행사 — 시민행정신문",
-    "[신규] 일대일이면 민주당이 이기는가 — 평화나무",
-    "[신규] SCMP, 한준호 “경솔한 표현 사과”…싱가포르 ‘제일 더러운 인종’ 발언 — OBC 뉴스"
+    "신규 33건, 실패 0건, 17초",
+    "[신규] AG 금메달리스트 이준석, 테크볼 세계선수권 5위 — 중앙일보",
+    "[신규] 이재명 대통령 부부, 청와대 관저 입주 — 시민행정신문",
+    "[신규] 서귀포시, 겨울무 수확기 현장 방문 및 관계자 격려 — 외교저널",
+    "[신규] 이재강 의원, 폭우 뚫고 경기북부 3개 지역위와 ‘중랑천 국가하천 승격 촉구’합동 줍깅 성료 — 시민행정신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 47739408901,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47739408901",
-  "request_id": "cron-202612070300",
+  "run_id": 47760485892,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47760485892",
+  "request_id": "cron-202612070600",
   "trigger": "schedule",
-  "started_at": "2026-12-07T12:01:43+09:00",
-  "duration_sec": 11,
+  "started_at": "2026-12-07T15:01:28+09:00",
+  "duration_sec": 17,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 141건"
+      "summary": "검색어 5개에서 130건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 72건 (신규 50건) · 뉴스핌 8건, 뉴스1 5건, 뉴시스 4건"
+      "summary": "오늘 105건 (신규 33건) · 뉴스핌 8건, 뉴스1 7건, 시민행정신문 5건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-07T12:01:55+09:00"
+  "updated_at": "2026-12-07T15:01:45+09:00"
 }
