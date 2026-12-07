@@ -3,36 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 1건, 실패 0건, 15초",
+  "summary": "신규 9건, 실패 0건, 13초",
   "counts": {
-    "new": 1,
+    "new": 9,
     "failed": 0,
-    "total": 7547
+    "total": 7556
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 1건, 실패 0건, 15초",
-    "[신규] 與 '조희대 탄핵' 시동에 野 대응 수위 높여 …국힘, 개혁신당과 공동 전선 가능성 — 뉴시스"
+    "신규 9건, 실패 0건, 13초",
+    "[신규] 장동혁, 개혁신당 단식장 방문…‘조희대 탄핵’ 야권 공조 주목 — 주간경향",
+    "[신규] 장동혁, 개혁신당 단식장 찾는다…‘조희대 탄핵 저지’ 야권 공조 불붙나 — 서울경제",
+    "[신규] 장동혁, 이르면 오늘 이기인 단식장 방문…범야권 공조 주목 — 뉴스1",
+    "[신규] 민주당, 조희대 탄핵 절차 본격화...국민의힘 저지 총력 — 뉴스톱"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 47701165629,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47701165629",
-  "request_id": "cron-202612062100",
+  "run_id": 47719587811,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47719587811",
+  "request_id": "cron-202612070000",
   "trigger": "schedule",
-  "started_at": "2026-12-07T06:01:36+09:00",
-  "duration_sec": 15,
+  "started_at": "2026-12-07T09:01:36+09:00",
+  "duration_sec": 13,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 109건"
+      "summary": "검색어 5개에서 112건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 13건 (신규 1건) · 이투데이 2건, YTN 1건, www.dt.co.kr 1건"
+      "summary": "오늘 22건 (신규 9건) · 강원일보 2건, 이투데이 2건, THE인천​ 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-07T06:01:52+09:00"
+  "updated_at": "2026-12-07T09:01:49+09:00"
 }
