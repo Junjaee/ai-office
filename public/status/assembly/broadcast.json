@@ -3,26 +3,26 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "방송 3건 중 저장 0건, 대기 2건, 이미 저장 1건, 14초",
+  "summary": "방송 3건 중 저장 0건, 대기 1건, 이미 저장 2건, 3초",
   "counts": {
     "airings": 3,
     "saved": 0,
-    "waiting": 2,
+    "waiting": 1,
     "failed": 0,
     "unknown": 0
   },
   "next_run": "하루 4번 (10·13·18·22시)",
   "log": [
-    "방송 3건 중 저장 0건, 대기 2건, 이미 저장 1건, 14초",
-    "방송 3건 중 저장 0건, 대기 2건, 이미 저장 1건"
+    "방송 3건 중 저장 0건, 대기 1건, 이미 저장 2건, 3초",
+    "방송 3건 중 저장 0건, 대기 1건, 이미 저장 2건"
   ],
   "link": "https://drive.google.com/drive/folders/1PVgzeaP9jFuxt_4IpcnvOt2gQneLtneF",
-  "run_id": 47728431420,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47728431420",
-  "request_id": "cron-202612070120",
+  "run_id": 47748627881,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47748627881",
+  "request_id": "cron-202612070420",
   "trigger": "schedule",
-  "started_at": "2026-12-07T10:21:33+09:00",
-  "duration_sec": 14,
+  "started_at": "2026-12-07T13:21:31+09:00",
+  "duration_sec": 3,
   "tasks": [
     {
       "id": "find",
@@ -32,7 +32,7 @@
     {
       "id": "caption",
       "status": "done",
-      "summary": "자막 0건 받음, 2건 대기 (영상 못 찾음 2건)"
+      "summary": "자막 0건 받음, 1건 대기 (영상 못 찾음 1건)"
     },
     {
       "id": "polish",
@@ -51,5 +51,5 @@
     }
   ],
   "id": "broadcast",
-  "updated_at": "2026-12-07T10:21:48+09:00"
+  "updated_at": "2026-12-07T13:21:35+09:00"
 }
