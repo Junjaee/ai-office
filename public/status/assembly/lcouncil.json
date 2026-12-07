@@ -3,40 +3,40 @@
   "dept": "research",
   "ok": false,
   "running": false,
-  "summary": "신규 299건, 교체 1건, 실패 5건, 186.1분",
+  "summary": "신규 295건, 교체 0건, 실패 5건, 187.5분",
   "counts": {
-    "new": 299,
-    "replaced": 1,
+    "new": 295,
+    "replaced": 0,
     "failed": 5,
-    "total": 14937
+    "total": 14056
   },
   "next_run": "매일 02:00",
   "log": [
-    "신규 299건, 교체 1건, 실패 5건, 186.1분",
-    "[실패] 서울특별시의회 제261회 문화체육관광위원회 제1차[폐회중](2015.07.20 월요일): 요청 실패(3회): https://ms.smc.seoul.kr/record/recordView.do?key=d788de9c44653e32512d",
-    "[신규] 서울특별시의회 제7대/제211회/행정자치위원회_제1차_2008-11-11.txt",
-    "[신규] 서울특별시의회 제7대/제211회/행정자치위원회_제2차_2008-11-26.txt",
-    "[신규] 서울특별시의회 제7대/제211회/행정자치위원회_제3차_2008-11-27.txt"
+    "신규 295건, 교체 0건, 실패 5건, 187.5분",
+    "[신규] 서울특별시의회 제12대/제340회/운영위원회_제2차_2026-12-01.txt",
+    "[신규] 서울특별시의회 제12대/제340회/행정자치위원회_제2차_2026-11-13.txt",
+    "[신규] 서울특별시의회 제12대/제340회/도시안전건설위원회행정사무감사_2026-11-05.txt",
+    "[신규] 서울특별시의회 제12대/제340회/주택공간위원회행정사무감사_2026-11-03.txt"
   ],
   "link": "https://drive.google.com/drive/folders/10Pf9m4v1R08Znthq4wrhw5g-yv4szs3S",
-  "run_id": 47676487024,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47676487024",
-  "request_id": "cron-202612061700",
+  "run_id": 47873492273,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47873492273",
+  "request_id": "cron-202612071700",
   "trigger": "schedule",
-  "started_at": "2026-12-07T02:01:26+09:00",
-  "duration_sec": 11168,
+  "started_at": "2026-12-08T02:01:26+09:00",
+  "duration_sec": 11247,
   "tasks": [
     {
       "id": "scan",
       "status": "error",
-      "summary": "의회 4/5곳 확인, 회의록 14855건"
+      "summary": "의회 3/5곳 확인, 회의록 13958건"
     },
     {
       "id": "fetch",
       "status": "error",
-      "summary": "신규 299건, 교체 1건"
+      "summary": "신규 295건, 교체 0건"
     }
   ],
   "id": "lcouncil",
-  "updated_at": "2026-12-07T05:07:35+09:00"
+  "updated_at": "2026-12-08T05:08:54+09:00"
 }
