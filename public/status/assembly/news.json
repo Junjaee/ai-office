@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 33건, 실패 0건, 17초",
+  "summary": "신규 75건, 실패 0건, 14초",
   "counts": {
-    "new": 33,
+    "new": 75,
     "failed": 0,
-    "total": 7639
+    "total": 7714
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 33건, 실패 0건, 17초",
-    "[신규] AG 금메달리스트 이준석, 테크볼 세계선수권 5위 — 중앙일보",
-    "[신규] 이재명 대통령 부부, 청와대 관저 입주 — 시민행정신문",
-    "[신규] 서귀포시, 겨울무 수확기 현장 방문 및 관계자 격려 — 외교저널",
-    "[신규] 이재강 의원, 폭우 뚫고 경기북부 3개 지역위와 ‘중랑천 국가하천 승격 촉구’합동 줍깅 성료 — 시민행정신문"
+    "신규 75건, 실패 0건, 14초",
+    "[신규] 이준석, 한준호 `양치기 소년` 저격글 되돌려주며 `진실된 이력 몇 개나 되나, 사퇴하라` — 매일신문",
+    "[신규] 방송미디어통신위원회, 방송사업자 재허가·재승인 이렇게 바뀝니다! — 시민행정신문",
+    "[신규] 윤상현, 한동훈 복당은 OK…가처분엔 \"당 분열, 패배의 길\" — 조세일보",
+    "[신규] 국민 눈높이에서 철도 안전의 답을 찾다 … 제9회 철도안전 혁신대회 성료 — 외교저널"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 47760485892,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47760485892",
-  "request_id": "cron-202612070600",
+  "run_id": 47785698725,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47785698725",
+  "request_id": "cron-202612070900",
   "trigger": "schedule",
-  "started_at": "2026-12-07T15:01:28+09:00",
-  "duration_sec": 17,
+  "started_at": "2026-12-07T18:01:32+09:00",
+  "duration_sec": 14,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 130건"
+      "summary": "검색어 5개에서 163건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 105건 (신규 33건) · 뉴스핌 8건, 뉴스1 7건, 시민행정신문 5건"
+      "summary": "오늘 180건 (신규 75건) · 뉴시스 11건, 시민행정신문 11건, 뉴스핌 9건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-07T15:01:45+09:00"
+  "updated_at": "2026-12-07T18:01:47+09:00"
 }
