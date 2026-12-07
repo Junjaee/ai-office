@@ -3,37 +3,35 @@
   "dept": "review",
   "ok": true,
   "running": false,
-  "summary": "신규 2건, 전송 2건, 실패 0건, 35초",
+  "summary": "신규 0건, 전송 0건, 실패 0건, 15초",
   "counts": {
-    "new": 2,
-    "sent": 2,
+    "new": 0,
+    "sent": 0,
     "failed": 0
   },
   "next_run": "매일 09:00",
   "log": [
-    "신규 2건, 전송 2건, 실패 0건, 35초",
-    "[신규] [입찰공고] [긴급]용역 입찰 공고[2027년 화성시 수질복원센터 하수슬러지 운반  ",
-    "[신규] [입찰공고] [긴급]용역 입찰 공고[2027년 화성시 수질복원센터 협잡물 운반, 처리"
+    "신규 0건, 전송 0건, 실패 0건, 15초"
   ],
   "link": "",
-  "run_id": 47585446416,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47585446416",
-  "request_id": "cron-202612060000",
+  "run_id": 47719592498,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47719592498",
+  "request_id": "cron-202612070000",
   "trigger": "schedule",
-  "started_at": "2026-12-06T09:01:30+09:00",
-  "duration_sec": 35,
+  "started_at": "2026-12-07T09:01:41+09:00",
+  "duration_sec": 15,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "신규 2건, 첨부 4건"
+      "summary": "신규 0건"
     },
     {
       "id": "notify",
       "status": "done",
-      "summary": "2건 발송, 무음 0건"
+      "summary": "0건 발송"
     }
   ],
   "id": "hscity",
-  "updated_at": "2026-12-06T09:02:07+09:00"
+  "updated_at": "2026-12-07T09:01:57+09:00"
 }
