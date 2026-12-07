@@ -3,27 +3,27 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 13건, 실패 0건, 17초",
+  "summary": "신규 6건, 실패 0건, 16초",
   "counts": {
-    "new": 13,
+    "new": 6,
     "failed": 0,
-    "total": 7631
+    "total": 7637
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 13건, 실패 0건, 17초",
-    "[신규] 국토교통부, 코레일+ 앱, 이렇게 달라집니다! — 시민행정신문",
-    "[신규] 2026 신한 SOL KBO 골든글러브 관전 포인트 — 시민행정신문",
-    "[신규] 개혁신당발 범보수 대연대…쉽지 않은 이유는? — 서드앵글",
-    "[신규] 개혁신당 이기인, 조희대 탄핵 반대 단식 8일차 “단식 만류하지 말고, 대법원장 탄핵을 만류해달라” — www.everynews.co.kr"
+    "신규 6건, 실패 0건, 16초",
+    "[신규] 박용갑 의원 대표발의, 지역 완결적 의료체계 구축 위한 '국립대학병원 설치법' 복지위 통과 — 시민행정신문",
+    "[신규] 한 달째 '그들만의 장외투쟁'…국힘, 개혁신당 연대엔 신중한 이유 — 더팩트",
+    "[신규] '단식 8일째' 이기인 \"보수 야권, 사법부 독립 연대 빅텐트 만들자\" — YTN",
+    "[신규] 장동혁, 이기인 단식 농성장 찾아 격려...\"함께 싸울 방법 고민\" — YTN"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 47848761160,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47848761160",
-  "request_id": "cron-202612071500",
+  "run_id": 47885577093,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47885577093",
+  "request_id": "cron-202612071800",
   "trigger": "schedule",
-  "started_at": "2026-12-08T00:01:30+09:00",
-  "duration_sec": 17,
+  "started_at": "2026-12-08T03:01:32+09:00",
+  "duration_sec": 16,
   "tasks": [
     {
       "id": "collect",
@@ -33,9 +33,9 @@
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 13건 (신규 13건) · 시민행정신문 2건, 아시아투데이 2건, www.everynews.co.kr 1건"
+      "summary": "오늘 19건 (신규 6건) · 시민행정신문 3건, YTN 2건, 아시아투데이 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-08T00:01:47+09:00"
+  "updated_at": "2026-12-08T03:01:50+09:00"
 }
