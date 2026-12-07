@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 9건, 실패 0건, 13초",
+  "summary": "신규 50건, 실패 0건, 11초",
   "counts": {
-    "new": 9,
+    "new": 50,
     "failed": 0,
-    "total": 7556
+    "total": 7606
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 9건, 실패 0건, 13초",
-    "[신규] 장동혁, 개혁신당 단식장 방문…‘조희대 탄핵’ 야권 공조 주목 — 주간경향",
-    "[신규] 장동혁, 개혁신당 단식장 찾는다…‘조희대 탄핵 저지’ 야권 공조 불붙나 — 서울경제",
-    "[신규] 장동혁, 이르면 오늘 이기인 단식장 방문…범야권 공조 주목 — 뉴스1",
-    "[신규] 민주당, 조희대 탄핵 절차 본격화...국민의힘 저지 총력 — 뉴스톱"
+    "신규 50건, 실패 0건, 11초",
+    "[신규] '한동훈 복당' 갈라진 국힘…\"총선 승리 위해 필요\" vs \"분란의 씨앗\" — 이데일리",
+    "[신규] 전시와 시상, 공연이 한자리에…인사동 아라아트센터서 K-컬처 행사 — 시민행정신문",
+    "[신규] 일대일이면 민주당이 이기는가 — 평화나무",
+    "[신규] SCMP, 한준호 “경솔한 표현 사과”…싱가포르 ‘제일 더러운 인종’ 발언 — OBC 뉴스"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 47719587811,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47719587811",
-  "request_id": "cron-202612070000",
+  "run_id": 47739408901,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47739408901",
+  "request_id": "cron-202612070300",
   "trigger": "schedule",
-  "started_at": "2026-12-07T09:01:36+09:00",
-  "duration_sec": 13,
+  "started_at": "2026-12-07T12:01:43+09:00",
+  "duration_sec": 11,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 112건"
+      "summary": "검색어 5개에서 141건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 22건 (신규 9건) · 강원일보 2건, 이투데이 2건, THE인천​ 1건"
+      "summary": "오늘 72건 (신규 50건) · 뉴스핌 8건, 뉴스1 5건, 뉴시스 4건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-07T09:01:49+09:00"
+  "updated_at": "2026-12-07T12:01:55+09:00"
 }
