@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 42건, 실패 0건, 14초",
+  "summary": "신규 20건, 실패 0건, 15초",
   "counts": {
-    "new": 42,
+    "new": 20,
     "failed": 0,
-    "total": 7823
+    "total": 7735
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 42건, 실패 0건, 14초",
-    "[신규] 행정수도특별법 또 보류... 김종민 의원 “12월 국토위 심의 반드시 끝내야” — 시민행정신문",
-    "[신규] 김현정 국회의원, 평택시 다함께돌봄센터협회 간담회 개최 — 시민행정신문",
-    "[신규] 한병도 의원, ‘교육복지 강화 패키지법’ 대표발의 — 시민행정신문",
-    "[신규] 산림청 국산목재 활용 자생식물 종자 공급센터 준공식 개최 — 시민행정신문"
+    "신규 20건, 실패 0건, 15초",
+    "[신규] \"어디서 이런 사람들만 나오는지\"...이준석 의원, 한준호 행안장관 후보자 '잇단 허언'에 일침 — 사이렌스",
+    "[신규] 외교부, 제2차 한국진출 인도기업 간담회 개최 — 시민행정신문",
+    "[신규] 식품의약품안전처, 생명 존중과 과학의 만남 식약처, 동물대체시험법 활용 높인다 — 시민행정신문",
+    "[신규] 방송미디어통신위원회, 크리에이터 권익보호를 위한 표준계약서 논의한다 — 시민행정신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 48055306393,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48055306393",
-  "request_id": "cron-202612081200",
+  "run_id": 48088289274,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48088289274",
+  "request_id": "cron-202612081500",
   "trigger": "schedule",
-  "started_at": "2026-12-08T21:01:29+09:00",
-  "duration_sec": 14,
+  "started_at": "2026-12-09T00:01:28+09:00",
+  "duration_sec": 15,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 215건"
+      "summary": "검색어 5개에서 213건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 205건 (신규 42건) · 시민행정신문 36건, 뉴시스 14건, 뉴스1 6건"
+      "summary": "오늘 20건 (신규 20건) · 시민행정신문 4건, 사이렌스 3건, KBS 뉴스 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-08T21:01:44+09:00"
+  "updated_at": "2026-12-09T00:01:43+09:00"
 }
