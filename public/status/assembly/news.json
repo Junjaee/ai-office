@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 11건, 실패 0건, 11초",
+  "summary": "신규 10건, 실패 0건, 13초",
   "counts": {
-    "new": 11,
+    "new": 10,
     "failed": 0,
-    "total": 7746
+    "total": 7756
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 11건, 실패 0건, 11초",
-    "[신규] 이준석 “비전문가 인사검증이 尹정권 몰락의 시작” — 문화일보",
-    "[신규] 국방부장관, 카메룬 국방장관과 양자회담 — 시민행정신문",
-    "[신규] 영어·수학·체스·미술까지… 다방면에서 두각 나타낸 차세대 융합형 인재 — 시민행정신문",
-    "[신규] 한동훈의 위험천만 복당 베팅 \"결국 신당 창당뿐···굿바이 한동훈\"ㅣ허민의 정치카페 [문화일보] — 문화일보"
+    "신규 10건, 실패 0건, 13초",
+    "[신규] 이준석, 단식중인 이기인 외면한 與향해 쓴소리 — www.newszoom.kr",
+    "[신규] 한동훈 제명 가처분과 국민의힘의 권력 갈등…반복되는 보수정당의 내홍과 정치의 사법화 — 시사프리즘",
+    "[신규] 한준호 행안장관 후보자, 육아휴직 중 유학·대학원 중복 입학도 논란 — 사이렌스",
+    "[신규] 국힘, 의총서 '曺 탄핵안' 대응방안 논의…개혁신당과 공동성명도 — 연합뉴스"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 48125100349,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48125100349",
-  "request_id": "cron-202612081800",
+  "run_id": 48160297690,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48160297690",
+  "request_id": "cron-202612082100",
   "trigger": "schedule",
-  "started_at": "2026-12-09T03:01:21+09:00",
-  "duration_sec": 11,
+  "started_at": "2026-12-09T06:01:19+09:00",
+  "duration_sec": 13,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 225건"
+      "summary": "검색어 5개에서 221건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 31건 (신규 11건) · 시민행정신문 6건, 사이렌스 4건, 뉴스핌 2건"
+      "summary": "오늘 41건 (신규 10건) · 시민행정신문 6건, 사이렌스 5건, 뉴스핌 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-09T03:01:33+09:00"
+  "updated_at": "2026-12-09T06:01:33+09:00"
 }
