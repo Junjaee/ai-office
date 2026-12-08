@@ -3,37 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 2건, 실패 0건, 17초",
+  "summary": "신규 13건, 실패 0건, 15초",
   "counts": {
-    "new": 2,
+    "new": 13,
     "failed": 0,
-    "total": 7639
+    "total": 7652
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 2건, 실패 0건, 17초",
-    "[신규] 단식 8일째 이기인 찾은 장동혁 \"함께 싸울 방법 고민할 것\" — 한국일보",
-    "[신규] 화성특례시의회 예결위, 2027년 본예산 심사 앞두고 AI혁신센터 점검 — 뉴스타운"
+    "신규 13건, 실패 0건, 15초",
+    "[신규] 이준석 \"비전문가 인사검증이 尹정권 몰락의 시작…李, 검증담당자 문책해야\" — 뉴스1",
+    "[신규] “언제나 진실하라”고 호통치던 한준호에…이준석 “얼굴 두꺼운 사람, 사퇴하라” — www.dt.co.kr",
+    "[신규] 전국소방기술경연대회, '산불진화' 종목 신설 추진 — 시민행정신문",
+    "[신규] 윤상현 \"정치는 정치로 풀어야…한동훈 복당할 수밖에 없을 것\" — 뉴시스"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 47917959515,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47917959515",
-  "request_id": "cron-202612072100",
+  "run_id": 47949784155,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47949784155",
+  "request_id": "cron-202612080000",
   "trigger": "schedule",
-  "started_at": "2026-12-08T06:01:31+09:00",
-  "duration_sec": 17,
+  "started_at": "2026-12-08T09:01:27+09:00",
+  "duration_sec": 15,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 188건"
+      "summary": "검색어 5개에서 200건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 21건 (신규 2건) · 시민행정신문 3건, YTN 2건, 아시아투데이 2건"
+      "summary": "오늘 34건 (신규 13건) · 시민행정신문 4건, 뉴스1 3건, YTN 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-08T06:01:50+09:00"
+  "updated_at": "2026-12-08T09:01:43+09:00"
 }
