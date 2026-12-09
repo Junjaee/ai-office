@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 40건, 실패 0건, 10초",
+  "summary": "신규 27건, 실패 0건, 14초",
   "counts": {
-    "new": 40,
+    "new": 27,
     "failed": 0,
-    "total": 7989
+    "total": 7979
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 40건, 실패 0건, 10초",
-    "[신규] 열흘 단식 끝낸 이기인, 장외로 전선 이동 — 공공뉴스",
-    "[신규] 더불어민주당, 이준석 의원에 \"노무현 대통령 탄핵과 비교 사과하라\" 촉구 — 한국사회복지저널",
-    "[신규] 우주항공청, 제6회 국가우주위원회 개최 — 시민행정신문",
-    "[신규] 외교부'제2차 코리아데스크 연합회의' 개최 — 시민행정신문"
+    "신규 27건, 실패 0건, 14초",
+    "[신규] 소방청, '제18회 대한민국 소방산업대상' 시상식 개최...소방산업 혁신 이끈 기업·기술 포상 — 시민행정신문",
+    "[신규] 국민의힘과 개혁신당, 탄핵반대 공동성명 발표 등 연대.... 한동훈 의원은 조국혁신당 측과 공개토론 — 정경시사 FOCUS",
+    "[신규] 필리버스터, 철야 농성, 장외 집회…야 “모든 수단 동원해 저지” — KBS 뉴스",
+    "[신규] '曺 탄핵 규탄' 국힘, 국회 보이콧·개혁신당 공동성명...자통, 광화문 결집 강조 — 자유일보"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 48297197673,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48297197673",
-  "request_id": "cron-202612091200",
+  "run_id": 48330916896,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48330916896",
+  "request_id": "cron-202612091500",
   "trigger": "schedule",
-  "started_at": "2026-12-09T21:01:30+09:00",
-  "duration_sec": 10,
+  "started_at": "2026-12-10T00:01:23+09:00",
+  "duration_sec": 14,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 206건"
+      "summary": "검색어 5개에서 227건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 274건 (신규 40건) · 시민행정신문 37건, 뉴스1 14건, 뉴시스 14건"
+      "summary": "오늘 27건 (신규 27건) · 전북도민일보 2건, KBS 뉴스 1건, 강원신문 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-09T21:01:41+09:00"
+  "updated_at": "2026-12-10T00:01:38+09:00"
 }
