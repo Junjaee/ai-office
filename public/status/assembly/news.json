@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 42건, 실패 0건, 15초",
+  "summary": "신규 40건, 실패 0건, 10초",
   "counts": {
-    "new": 42,
+    "new": 40,
     "failed": 0,
-    "total": 7949
+    "total": 7989
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 42건, 실패 0건, 15초",
-    "[신규] ‘박근혜 키즈’ 이준석 \"날 끌어내 준 그분께 항상 감사\" — JTBC",
-    "[신규] 개혁신당 이기인, `조희대 탄핵안 국회 보고`에 열흘 만에 단식 중단 — 부산일보",
-    "[신규] 이기인, '曺탄핵안 국회 보고'에 열흘 만에 단식 중단 — 연합뉴스",
-    "[신규] \"굳세어라, 개혁신당\"…열흘 단식 마침표, 투쟁은 진행형 — 이데일리"
+    "신규 40건, 실패 0건, 10초",
+    "[신규] 열흘 단식 끝낸 이기인, 장외로 전선 이동 — 공공뉴스",
+    "[신규] 더불어민주당, 이준석 의원에 \"노무현 대통령 탄핵과 비교 사과하라\" 촉구 — 한국사회복지저널",
+    "[신규] 우주항공청, 제6회 국가우주위원회 개최 — 시민행정신문",
+    "[신규] 외교부'제2차 코리아데스크 연합회의' 개최 — 시민행정신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 48266383350,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48266383350",
-  "request_id": "cron-202612090900",
+  "run_id": 48297197673,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48297197673",
+  "request_id": "cron-202612091200",
   "trigger": "schedule",
-  "started_at": "2026-12-09T18:01:22+09:00",
-  "duration_sec": 15,
+  "started_at": "2026-12-09T21:01:30+09:00",
+  "duration_sec": 10,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 214건"
+      "summary": "검색어 5개에서 206건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 234건 (신규 42건) · 시민행정신문 17건, 뉴시스 14건, 뉴스1 13건"
+      "summary": "오늘 274건 (신규 40건) · 시민행정신문 37건, 뉴스1 14건, 뉴시스 14건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-09T18:01:38+09:00"
+  "updated_at": "2026-12-09T21:01:41+09:00"
 }
