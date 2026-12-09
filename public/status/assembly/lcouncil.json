@@ -3,40 +3,40 @@
   "dept": "research",
   "ok": false,
   "running": false,
-  "summary": "신규 219건, 교체 0건, 실패 4건, 200.2분",
+  "summary": "신규 26건, 교체 0건, 실패 3건, 185.5분",
   "counts": {
-    "new": 219,
+    "new": 26,
     "replaced": 0,
-    "failed": 4,
-    "total": 19510
+    "failed": 3,
+    "total": 7090
   },
   "next_run": "매일 02:00",
   "log": [
-    "신규 219건, 교체 0건, 실패 4건, 200.2분",
-    "[신규] 서울특별시의회 제12대/제340회/행정자치위원회행정사무감사_2026-11-09.txt",
-    "[신규] 서울특별시의회 제12대/제340회/행정자치위원회행정사무감사_2026-11-09.txt",
-    "[신규] 서울특별시의회 제12대/제340회/기획경제위원회행정사무감사_2026-11-10.txt",
-    "[신규] 서울특별시의회 제12대/제340회/환경수자원위원회행정사무감사_2026-11-06.txt"
+    "신규 26건, 교체 0건, 실패 3건, 185.5분",
+    "[실패] 서울특별시의회: 국회 사이트에 연결할 수 없어요 (요청 실패(3회): https://ms.smc.seoul.kr/record/orderList.do — HTTPSConnectionPool(host='ms.smc.seoul.kr',)",
+    "[실패] 경상남도의회: 실행 중 문제가 생겼어요 ([SSL: UNEXPECTED_EOF_WHILE_READING] unexpected eof while reading (_ssl.c:2663))",
+    "[실패] 인천광역시의회: 국회 사이트에 연결할 수 없어요 (요청 실패(3회): https://record.icouncil.go.kr/assem/search/simple/session.do — HTTPSConnectionPool(host=')",
+    "[신규] 전남광주통합특별시의회 제1대/제2026회/교육위원회인사청문회_제2차_2026-12-04.txt"
   ],
   "link": "https://drive.google.com/drive/folders/10Pf9m4v1R08Znthq4wrhw5g-yv4szs3S",
-  "run_id": 48113031511,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48113031511",
-  "request_id": "cron-202612081700",
+  "run_id": 48356265189,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48356265189",
+  "request_id": "cron-202612091700",
   "trigger": "schedule",
-  "started_at": "2026-12-09T02:01:29+09:00",
-  "duration_sec": 12013,
+  "started_at": "2026-12-10T02:01:20+09:00",
+  "duration_sec": 11127,
   "tasks": [
     {
       "id": "scan",
       "status": "error",
-      "summary": "의회 4/5곳 확인, 회의록 19145건"
+      "summary": "의회 2/5곳 확인, 회의록 7057건"
     },
     {
       "id": "fetch",
-      "status": "error",
-      "summary": "신규 219건, 교체 0건"
+      "status": "done",
+      "summary": "신규 26건, 교체 0건"
     }
   ],
   "id": "lcouncil",
-  "updated_at": "2026-12-09T05:21:43+09:00"
+  "updated_at": "2026-12-10T05:06:49+09:00"
 }
