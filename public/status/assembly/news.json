@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 10건, 실패 0건, 13초",
+  "summary": "신규 18건, 실패 0건, 11초",
   "counts": {
-    "new": 10,
+    "new": 18,
     "failed": 0,
-    "total": 7756
+    "total": 7774
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 10건, 실패 0건, 13초",
-    "[신규] 이준석, 단식중인 이기인 외면한 與향해 쓴소리 — www.newszoom.kr",
-    "[신규] 한동훈 제명 가처분과 국민의힘의 권력 갈등…반복되는 보수정당의 내홍과 정치의 사법화 — 시사프리즘",
-    "[신규] 한준호 행안장관 후보자, 육아휴직 중 유학·대학원 중복 입학도 논란 — 사이렌스",
-    "[신규] 국힘, 의총서 '曺 탄핵안' 대응방안 논의…개혁신당과 공동성명도 — 연합뉴스"
+    "신규 18건, 실패 0건, 11초",
+    "[신규] 이준석, 조희대 탄핵 추진 민주당 겨냥 \"올챙이 적 잊은 개구리\" — 경북도민일보",
+    "[신규] 이준석 \"굶고 있는 이기인을 與 탄돌이마저 외면…올챙이 시절 잊었나\" — 뉴스1",
+    "[신규] 이준석 “노무현 대통령 탄핵 수혜자들이 조희대 끌어내려 해” — 헤럴드경제, 헤럴드경제 미주판",
+    "[신규] 기후에너지환경부, 담수식물 '대가래'에서 피부 미백 효능 확인 — 시민행정신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 48160297690,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48160297690",
-  "request_id": "cron-202612082100",
+  "run_id": 48192066228,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48192066228",
+  "request_id": "cron-202612090000",
   "trigger": "schedule",
-  "started_at": "2026-12-09T06:01:19+09:00",
-  "duration_sec": 13,
+  "started_at": "2026-12-09T09:01:29+09:00",
+  "duration_sec": 11,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 221건"
+      "summary": "검색어 5개에서 232건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 41건 (신규 10건) · 시민행정신문 6건, 사이렌스 5건, 뉴스핌 2건"
+      "summary": "오늘 59건 (신규 18건) · 시민행정신문 7건, 사이렌스 6건, 재경일보 5건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-09T06:01:33+09:00"
+  "updated_at": "2026-12-09T09:01:41+09:00"
 }
