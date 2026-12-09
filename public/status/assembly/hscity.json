@@ -3,35 +3,37 @@
   "dept": "review",
   "ok": true,
   "running": false,
-  "summary": "신규 0건, 전송 0건, 실패 0건, 39초",
+  "summary": "신규 2건, 전송 1건, 실패 0건, 1.0분",
   "counts": {
-    "new": 0,
-    "sent": 0,
+    "new": 2,
+    "sent": 1,
     "failed": 0
   },
   "next_run": "매일 09:00",
   "log": [
-    "신규 0건, 전송 0건, 실패 0건, 39초"
+    "신규 2건, 전송 1건, 실패 0건, 1.0분",
+    "[신규]⭐ [일반공고] 주민등록 무단전출자 직권조치 결과 공고(이○미)",
+    "[신규] [타기관공고고시] [모집] 화성시 마을공동체지원센터 마을상상 워크숍 '첫걸음' 참여자 모집"
   ],
   "link": "",
-  "run_id": 47949790794,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/47949790794",
-  "request_id": "cron-202612080000",
+  "run_id": 48192074102,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48192074102",
+  "request_id": "cron-202612090000",
   "trigger": "schedule",
-  "started_at": "2026-12-08T09:01:31+09:00",
-  "duration_sec": 39,
+  "started_at": "2026-12-09T09:01:26+09:00",
+  "duration_sec": 60,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "신규 0건"
+      "summary": "신규 2건, 첨부 3건"
     },
     {
       "id": "notify",
       "status": "done",
-      "summary": "0건 발송"
+      "summary": "1건 발송, 무음 1건"
     }
   ],
   "id": "hscity",
-  "updated_at": "2026-12-08T09:02:10+09:00"
+  "updated_at": "2026-12-09T09:02:27+09:00"
 }
