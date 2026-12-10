@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 49건, 실패 0건, 14초",
+  "summary": "신규 14건, 실패 0건, 16초",
   "counts": {
-    "new": 49,
+    "new": 14,
     "failed": 0,
-    "total": 8178
+    "total": 8192
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 49건, 실패 0건, 14초",
-    "[신규] 트럼프 \"이란 완전히 혼란에 빠져…향후 대응 결정할 것\" — 뉴스핌",
-    "[신규] 조희대 대법원장 탄핵소추의결서 제출 — 뉴스핌",
-    "[신규] [속보] 北, 한미 핵협의그룹 '비핵화'에 반발...\"핵 보유국 지위 불변\" — 뉴스핌",
-    "[신규] 포항시, 소나무재선충병 방제 '3대 핵심 전략' 제시…\"선택과 집중으로 총력 대응\" — 뉴스핌"
+    "신규 14건, 실패 0건, 16초",
+    "[신규] 조희대 탄핵 촉구 구호 외치는 더불어민주당 — 뉴스핌",
+    "[신규] 곽준수 동해시의원 \"전시성 용역·중복 투자 걷어내고 시민 안전에 예산 써야\" — 뉴스핌",
+    "[신규] 한갑용·박종철 부산시의원, 시의회 교섭단체 구성·운영 조례안 공동 발의 — 뉴스핌",
+    "[신규] 견미령 부산시의원 \"영세 사업장 노동자 위한 휴게시설 조성 필요\" — 뉴스핌"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 48611066912,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48611066912",
-  "request_id": "cron-202612101800",
+  "run_id": 48646472713,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48646472713",
+  "request_id": "cron-202612102100",
   "trigger": "schedule",
-  "started_at": "2026-12-11T03:01:25+09:00",
-  "duration_sec": 14,
+  "started_at": "2026-12-11T06:01:30+09:00",
+  "duration_sec": 16,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 160건"
+      "summary": "검색어 5개에서 127건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 77건 (신규 49건) · 뉴스핌 36건, 시민행정신문 14건, 독립신문 2건"
+      "summary": "오늘 91건 (신규 14건) · 뉴스핌 45건, 시민행정신문 14건, 독립신문 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-11T03:01:40+09:00"
+  "updated_at": "2026-12-11T06:01:47+09:00"
 }
