@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 4건, 실패 0건, 13초",
+  "summary": "신규 6건, 실패 0건, 18초",
   "counts": {
-    "new": 4,
+    "new": 6,
     "failed": 0,
-    "total": 7988
+    "total": 7994
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 4건, 실패 0건, 13초",
-    "[신규] 이재명 대통령, 영등포 쪽방촌 공공정비 현장 방문…\"최저주거기준 상향 필요\" — 시민행정신문",
-    "[신규] '조희대 탄핵소추안' 본회의 보고에 연대한 野... \"이 대통령 입장 밝혀라\" — 한국일보",
-    "[신규] 국민의힘·개혁신당 “조희대 탄핵 시도 철회” 성명…이 대통령 회담 촉구 — 채널A",
-    "[신규] 양천구의회, 예산결산특별위원회 개회 — 코리아 이슈저널"
+    "신규 6건, 실패 0건, 18초",
+    "[신규] 개혁신당 이기인, '탄핵 반대' 단식 열흘 만에 종료 — YTN",
+    "[신규] [속보] 개혁신당 이기인, '조희대 탄핵 저지' 단식 농성 열흘째에 중단 — 뉴스1",
+    "[신규] 장동혁의 \"뺄셈 정치\" 어쩌나…개혁신당은 '단식장만' 한동훈은 '차단'등 [12/10(목) 데일리안 출근길 뉴스] — 데일리안",
+    "[신규] 관세청, 마약범죄 전면전 첫 성과…부산항 입항 코카인 294kg 적발 — 한국세정신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 48404204747,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48404204747",
-  "request_id": "cron-202612092100",
+  "run_id": 48435815119,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48435815119",
+  "request_id": "cron-202612100000",
   "trigger": "schedule",
-  "started_at": "2026-12-10T06:01:30+09:00",
-  "duration_sec": 13,
+  "started_at": "2026-12-10T09:01:28+09:00",
+  "duration_sec": 18,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 218건"
+      "summary": "검색어 5개에서 206건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 36건 (신규 4건) · 시민행정신문 3건, 전북도민일보 2건, 한라일보 2건"
+      "summary": "오늘 42건 (신규 6건) · 시민행정신문 3건, 뉴스1 2건, 데일리안 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-10T06:01:44+09:00"
+  "updated_at": "2026-12-10T09:01:47+09:00"
 }
