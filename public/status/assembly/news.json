@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 53건, 실패 0건, 15초",
+  "summary": "신규 27건, 실패 0건, 22초",
   "counts": {
-    "new": 53,
+    "new": 27,
     "failed": 0,
-    "total": 8047
+    "total": 8074
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 53건, 실패 0건, 15초",
-    "[신규] 김남희 의원, 2년 연속 초선 입법성과 1위… 올해만 15건 통과 — 시민행정신문",
-    "[신규] [수협은행장 레이스] 길어진 회의 간격…경영진 재편도 차질 : 네이버 블로그 — Naver Blog",
-    "[신규] 한준호가 지난해 이준석이 거짓말했다면서 한 말... 지금 보니 정말 황당 — 위키트리",
-    "[신규] 국힘·개혁신당 \"대법원장 탄핵 철회\" 공동성명…여야정 회담 촉구 > 뉴스포커스 — SeattleN"
+    "신규 27건, 실패 0건, 22초",
+    "[신규] 이재명 46.0% vs 김문수 41.6%, 이준석 8.5% 순 — 매일타임즈",
+    "[신규] 안도걸 의원, 외국인 신원확인 통합시스템 예산 19억 7,100만 원 반영..외국인의 통신·금융·결제 편의 개선 기대 — 시민행정신문, 뉴스다",
+    "[신규] 박용갑 의원, 김용석 대도시권광역교통위원회 위원장 면담 … 서대전역 복합환승센터 공공기관 입주 방안 협의 — 시민행정신문",
+    "[신규] [시사천국] \"권력 멀어진 징후\"…정치권은 언제 선거제 개혁을 말하는가 — cpbc News"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 48461052798,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48461052798",
-  "request_id": "cron-202612100300",
+  "run_id": 48483927438,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48483927438",
+  "request_id": "cron-202612100600",
   "trigger": "schedule",
-  "started_at": "2026-12-10T12:01:26+09:00",
-  "duration_sec": 15,
+  "started_at": "2026-12-10T15:01:23+09:00",
+  "duration_sec": 22,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 204건"
+      "summary": "검색어 5개에서 177건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 95건 (신규 53건) · 뉴시스 5건, 뉴스1 4건, 시민행정신문 4건"
+      "summary": "오늘 122건 (신규 27건) · 뉴스1 6건, 뉴시스 6건, 시민행정신문 6건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-10T12:01:41+09:00"
+  "updated_at": "2026-12-10T15:01:46+09:00"
 }
