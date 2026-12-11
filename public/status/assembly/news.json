@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": true,
+  "ok": false,
   "running": false,
-  "summary": "신규 9건, 실패 0건, 10초",
+  "summary": "신규 22건, 실패 1건, 17초",
   "counts": {
-    "new": 9,
-    "failed": 0,
-    "total": 8201
+    "new": 22,
+    "failed": 1,
+    "total": 8223
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 9건, 실패 0건, 10초",
-    "[신규] 화성동탄署, 26년 녹색어머니연합회 활동보고회 개최 — 화성저널",
-    "[신규] 설승표 김해시의원 \"'함께 잘사는 김해 추진위 조례없이 예산 편성\" — 뉴스핌",
-    "[신규] 울진군의회 김복남 의원 \"생활임금 조례제정 10년, 시행은 아직…조속한 시행 촉구\" — 뉴스핌",
-    "[신규] 이용운 부산시의원 \"부산시 건설본부, 관급공사 전반 특정감사해야\" — 뉴스핌"
+    "신규 22건, 실패 1건, 17초",
+    "[신규] 중소벤처기업부, 디지털온누리상품권 10% 특별할인, 최대 17만 원 할인 혜택! — 시민행정신문",
+    "[신규] 해전쏠라, 2026 기술사업화 유공 ‘산업통상부 장관상’ 수상 — 투데이안",
+    "[신규] 민주 “조희대 탄핵안 역사적 사명으로 의결”…역풍 우려 기류도 — 한겨레",
+    "[신규] [전격시사] 임이자 국민의힘 정책위의장 - “헌재 인용 안 될 것 100% 확신” “현장 의원 총회…개혁신당과 연대” 헌정 첫 ‘대법원장 탄핵 가결’ 대응은? — KBS 뉴스"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 48677688941,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48677688941",
-  "request_id": "cron-202612110000",
+  "run_id": 48702572313,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48702572313",
+  "request_id": "cron-202612110300",
   "trigger": "schedule",
-  "started_at": "2026-12-11T09:01:30+09:00",
-  "duration_sec": 10,
+  "started_at": "2026-12-11T12:01:27+09:00",
+  "duration_sec": 17,
   "tasks": [
     {
       "id": "collect",
-      "status": "done",
-      "summary": "검색어 5개에서 127건"
+      "status": "error",
+      "summary": "검색어 5개에서 110건, 실패 1개"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 100건 (신규 9건) · 뉴스핌 48건, 시민행정신문 14건, 독립신문 2건"
+      "summary": "오늘 122건 (신규 22건) · 뉴스핌 49건, 시민행정신문 15건, 데일리안 3건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-11T09:01:41+09:00"
+  "updated_at": "2026-12-11T12:01:45+09:00"
 }
