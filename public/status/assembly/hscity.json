@@ -3,36 +3,35 @@
   "dept": "review",
   "ok": true,
   "running": false,
-  "summary": "신규 1건, 전송 1건, 실패 0건, 56초",
+  "summary": "신규 0건, 전송 0건, 실패 0건, 23초",
   "counts": {
-    "new": 1,
-    "sent": 1,
+    "new": 0,
+    "sent": 0,
     "failed": 0
   },
   "next_run": "매일 09:00",
   "log": [
-    "신규 1건, 전송 1건, 실패 0건, 56초",
-    "[신규]⭐ [고시] 도시계획시설(공원) 실시계획 작성 고시[동탄일반산업단지 방아다리공원 주차"
+    "신규 0건, 전송 0건, 실패 0건, 23초"
   ],
   "link": "",
-  "run_id": 48435822550,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48435822550",
-  "request_id": "cron-202612100000",
+  "run_id": 48677695524,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48677695524",
+  "request_id": "cron-202612110000",
   "trigger": "schedule",
-  "started_at": "2026-12-10T09:01:32+09:00",
-  "duration_sec": 56,
+  "started_at": "2026-12-11T09:01:28+09:00",
+  "duration_sec": 23,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "신규 1건, 첨부 3건"
+      "summary": "신규 0건"
     },
     {
       "id": "notify",
       "status": "done",
-      "summary": "1건 발송, 무음 0건"
+      "summary": "0건 발송"
     }
   ],
   "id": "hscity",
-  "updated_at": "2026-12-10T09:02:29+09:00"
+  "updated_at": "2026-12-11T09:01:52+09:00"
 }
