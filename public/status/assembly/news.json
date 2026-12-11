@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": false,
+  "ok": true,
   "running": false,
-  "summary": "신규 22건, 실패 1건, 17초",
+  "summary": "신규 20건, 실패 0건, 13초",
   "counts": {
-    "new": 22,
-    "failed": 1,
-    "total": 8223
+    "new": 20,
+    "failed": 0,
+    "total": 8243
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 22건, 실패 1건, 17초",
-    "[신규] 중소벤처기업부, 디지털온누리상품권 10% 특별할인, 최대 17만 원 할인 혜택! — 시민행정신문",
-    "[신규] 해전쏠라, 2026 기술사업화 유공 ‘산업통상부 장관상’ 수상 — 투데이안",
-    "[신규] 민주 “조희대 탄핵안 역사적 사명으로 의결”…역풍 우려 기류도 — 한겨레",
-    "[신규] [전격시사] 임이자 국민의힘 정책위의장 - “헌재 인용 안 될 것 100% 확신” “현장 의원 총회…개혁신당과 연대” 헌정 첫 ‘대법원장 탄핵 가결’ 대응은? — KBS 뉴스"
+    "신규 20건, 실패 0건, 13초",
+    "[신규] 야구심판 양성과정(심판학교) 보수교육 과정 모집 안내 — 시민행정신문",
+    "[신규] 화성동탄경찰서, ‘2026년 녹색어머니연합회 활동보고회’ 개최 — 경인미래신문",
+    "[신규] 전진숙 의원, 부모의 혼인 여부로 아동의 권리 차별받지 않도록 ‘복지 3법’ 발의 — 시민행정신문",
+    "[신규] 인사청문회 출석한 강금실 국정원장 후보자 — 데일리안"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 48702572313,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48702572313",
-  "request_id": "cron-202612110300",
+  "run_id": 48724968143,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48724968143",
+  "request_id": "cron-202612110600",
   "trigger": "schedule",
-  "started_at": "2026-12-11T12:01:27+09:00",
-  "duration_sec": 17,
+  "started_at": "2026-12-11T15:01:27+09:00",
+  "duration_sec": 13,
   "tasks": [
     {
       "id": "collect",
-      "status": "error",
-      "summary": "검색어 5개에서 110건, 실패 1개"
+      "status": "done",
+      "summary": "검색어 5개에서 114건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 122건 (신규 22건) · 뉴스핌 49건, 시민행정신문 15건, 데일리안 3건"
+      "summary": "오늘 142건 (신규 20건) · 뉴스핌 50건, 시민행정신문 18건, 데일리안 4건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-11T12:01:45+09:00"
+  "updated_at": "2026-12-11T15:01:41+09:00"
 }
