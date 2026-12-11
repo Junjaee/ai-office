@@ -3,39 +3,38 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 4건, 실패 0건, 13초",
+  "summary": "신규 3건, 실패 0건, 10초",
   "counts": {
-    "new": 4,
+    "new": 3,
     "failed": 0,
-    "total": 8197
+    "total": 8200
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 4건, 실패 0건, 13초",
-    "[신규] [데일리안 주간 포토] 국회, 조희대 대법원장 탄핵소추안 가결! 출발한 대법원장 탄핵 열차의 종착역은? — 데일리안",
-    "[신규] [예산심사] 전북도의회 예결위, 2027년도 도·교육청 예산안 565억여 원 삭감 의결 — 아시아뉴스전북",
-    "[신규] 2027년도 대구시, 대구시교육청 예산안 대구시의회 예산결산특별위원회 ‘수정 가결’ — 꽁지환경늬우스",
-    "[신규] 대구시의회 예결위, 2027년 시·교육청 예산안 수정 가결 — 양파티브이뉴스"
+    "신규 3건, 실패 0건, 10초",
+    "[신규] [뉴스 즉설]쫓기는 이 대통령과 민주당, 탄핵 부메랑 태풍일까 미풍일까? — 대전일보",
+    "[신규] 조희대 탄핵소추안 가결 직무 정지 헌재 심판 — 기독일보",
+    "[신규] 전북특별자치도의회 예결위, 2027년도 도 및 교육청 예산안 심사 의결 — 웹이코노미"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 48842582309,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48842582309",
-  "request_id": "cron-202612111800",
+  "run_id": 48874755283,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48874755283",
+  "request_id": "cron-202612112100",
   "trigger": "schedule",
-  "started_at": "2026-12-12T03:01:23+09:00",
-  "duration_sec": 13,
+  "started_at": "2026-12-12T06:01:27+09:00",
+  "duration_sec": 10,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 115건"
+      "summary": "검색어 5개에서 116건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 17건 (신규 4건) · 공뉴스 1건, 글로벌뉴스통신GNA 1건, 기독일보 1건"
+      "summary": "오늘 20건 (신규 3건) · 기독일보 2건, 웹이코노미 2건, 공뉴스 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-12T03:01:36+09:00"
+  "updated_at": "2026-12-12T06:01:37+09:00"
 }
