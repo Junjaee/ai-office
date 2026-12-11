@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 20건, 실패 0건, 13초",
+  "summary": "신규 24건, 실패 0건, 18초",
   "counts": {
-    "new": 20,
+    "new": 24,
     "failed": 0,
-    "total": 8243
+    "total": 8267
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 20건, 실패 0건, 13초",
-    "[신규] 야구심판 양성과정(심판학교) 보수교육 과정 모집 안내 — 시민행정신문",
-    "[신규] 화성동탄경찰서, ‘2026년 녹색어머니연합회 활동보고회’ 개최 — 경인미래신문",
-    "[신규] 전진숙 의원, 부모의 혼인 여부로 아동의 권리 차별받지 않도록 ‘복지 3법’ 발의 — 시민행정신문",
-    "[신규] 인사청문회 출석한 강금실 국정원장 후보자 — 데일리안"
+    "신규 24건, 실패 0건, 18초",
+    "[신규] KBO 허구연 총재, 故 장훈 추도식 참석 및 NPB 사카키바라 커미셔너와 회동 — 시민행정신문",
+    "[신규] 野대권은 오세훈·한동훈…당권은 장동혁·이진숙 '접전' [리서치웰] — 한국경제",
+    "[신규] 개혁신당 '조희대 탄핵' 여론조사…61.9% \"잘못한 결정\" — 뉴시스",
+    "[신규] 김용태 \"'조희대 탄핵' 개혁신당 등 범보수연대 가능, 張지도부 거절할 명분 없어\" — YTN"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 48724968143,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48724968143",
-  "request_id": "cron-202612110600",
+  "run_id": 48750046335,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48750046335",
+  "request_id": "cron-202612110900",
   "trigger": "schedule",
-  "started_at": "2026-12-11T15:01:27+09:00",
-  "duration_sec": 13,
+  "started_at": "2026-12-11T18:01:27+09:00",
+  "duration_sec": 18,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 114건"
+      "summary": "검색어 5개에서 109건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 142건 (신규 20건) · 뉴스핌 50건, 시민행정신문 18건, 데일리안 4건"
+      "summary": "오늘 166건 (신규 24건) · 뉴스핌 50건, 시민행정신문 19건, 뉴시스 6건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-11T15:01:41+09:00"
+  "updated_at": "2026-12-11T18:01:46+09:00"
 }
