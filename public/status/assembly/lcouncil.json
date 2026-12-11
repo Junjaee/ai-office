@@ -3,40 +3,40 @@
   "dept": "research",
   "ok": false,
   "running": false,
-  "summary": "신규 14건, 교체 0건, 실패 3건, 184.4분",
+  "summary": "신규 152건, 교체 0건, 실패 6건, 189.8분",
   "counts": {
-    "new": 14,
+    "new": 152,
     "replaced": 0,
-    "failed": 3,
-    "total": 7104
+    "failed": 6,
+    "total": 14631
   },
   "next_run": "매일 02:00",
   "log": [
-    "신규 14건, 교체 0건, 실패 3건, 184.4분",
-    "[실패] 서울특별시의회: 국회 사이트에 연결할 수 없어요 (요청 실패(3회): https://ms.smc.seoul.kr/record/orderList.do — HTTPSConnectionPool(host='ms.smc.seoul.kr',)",
-    "[실패] 경상남도의회: 실행 중 문제가 생겼어요 ([SSL: UNEXPECTED_EOF_WHILE_READING] unexpected eof while reading (_ssl.c:2663))",
-    "[실패] 인천광역시의회: 국회 사이트에 연결할 수 없어요 (요청 실패(3회): https://record.icouncil.go.kr/assem/search/simple/session.do — HTTPSConnectionPool(host=')",
-    "[신규] 전남광주통합특별시의회 제1대/제2026회/AI반도체환경위원회인사청문회_제2차_2026-12-01.txt"
+    "신규 152건, 교체 0건, 실패 6건, 189.8분",
+    "[신규] 서울특별시의회 제12대/제340회/도시안전건설위원회_제1차_2026-11-23.txt",
+    "[신규] 서울특별시의회 제12대/제340회/문화체육관광위원회행정사무감사_2026-11-06.txt",
+    "[신규] 서울특별시의회 제12대/제340회/교육위원회행정사무감사_2026-11-06.txt",
+    "[실패] 서울특별시의회 제261회 문화체육관광위원회 제1차[폐회중](2015.07.20 월요일): 요청 실패(3회): https://ms.smc.seoul.kr/record/recordView.do?key=d788de9c44653e32512d"
   ],
   "link": "https://drive.google.com/drive/folders/10Pf9m4v1R08Znthq4wrhw5g-yv4szs3S",
-  "run_id": 48599904958,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48599904958",
-  "request_id": "cron-202612101700",
+  "run_id": 48831428417,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48831428417",
+  "request_id": "cron-202612111700",
   "trigger": "schedule",
-  "started_at": "2026-12-11T02:01:28+09:00",
-  "duration_sec": 11062,
+  "started_at": "2026-12-12T02:01:24+09:00",
+  "duration_sec": 11390,
   "tasks": [
     {
       "id": "scan",
       "status": "error",
-      "summary": "의회 2/5곳 확인, 회의록 7065건"
+      "summary": "의회 3/5곳 확인, 회의록 14498건"
     },
     {
       "id": "fetch",
-      "status": "done",
-      "summary": "신규 14건, 교체 0건"
+      "status": "error",
+      "summary": "신규 152건, 교체 0건"
     }
   ],
   "id": "lcouncil",
-  "updated_at": "2026-12-11T05:05:51+09:00"
+  "updated_at": "2026-12-12T05:11:15+09:00"
 }
