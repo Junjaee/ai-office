@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 24건, 실패 0건, 18초",
+  "summary": "신규 38건, 실패 0건, 11초",
   "counts": {
-    "new": 24,
+    "new": 38,
     "failed": 0,
-    "total": 8267
+    "total": 8305
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 24건, 실패 0건, 18초",
-    "[신규] KBO 허구연 총재, 故 장훈 추도식 참석 및 NPB 사카키바라 커미셔너와 회동 — 시민행정신문",
-    "[신규] 野대권은 오세훈·한동훈…당권은 장동혁·이진숙 '접전' [리서치웰] — 한국경제",
-    "[신규] 개혁신당 '조희대 탄핵' 여론조사…61.9% \"잘못한 결정\" — 뉴시스",
-    "[신규] 김용태 \"'조희대 탄핵' 개혁신당 등 범보수연대 가능, 張지도부 거절할 명분 없어\" — YTN"
+    "신규 38건, 실패 0건, 11초",
+    "[신규] 임오경 국회의원, 경기도 국회의원 간담회 참석... 지방재정 확충 논의 — 시민행정신문",
+    "[신규] 제주시, 겨울철 어선사고 예방 합동 안전점검 추진 — 외교저널",
+    "[신규] 임미애 의원, 2026년 하반기 행안부 특교 62억원 확보 — 시민행정신문",
+    "[신규] 서귀포시, 동절기 주민참여 제설 활성화를 위한 제설제 지원 — 외교저널"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 48750046335,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48750046335",
-  "request_id": "cron-202612110900",
+  "run_id": 48778370148,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48778370148",
+  "request_id": "cron-202612111200",
   "trigger": "schedule",
-  "started_at": "2026-12-11T18:01:27+09:00",
-  "duration_sec": 18,
+  "started_at": "2026-12-11T21:01:29+09:00",
+  "duration_sec": 11,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 109건"
+      "summary": "검색어 5개에서 120건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 166건 (신규 24건) · 뉴스핌 50건, 시민행정신문 19건, 뉴시스 6건"
+      "summary": "오늘 204건 (신규 38건) · 뉴스핌 50건, 시민행정신문 31건, 뉴시스 8건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-11T18:01:46+09:00"
+  "updated_at": "2026-12-11T21:01:41+09:00"
 }
