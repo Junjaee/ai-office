@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 38건, 실패 0건, 11초",
+  "summary": "신규 13건, 실패 0건, 11초",
   "counts": {
-    "new": 38,
+    "new": 13,
     "failed": 0,
-    "total": 8305
+    "total": 8193
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 38건, 실패 0건, 11초",
-    "[신규] 임오경 국회의원, 경기도 국회의원 간담회 참석... 지방재정 확충 논의 — 시민행정신문",
-    "[신규] 제주시, 겨울철 어선사고 예방 합동 안전점검 추진 — 외교저널",
-    "[신규] 임미애 의원, 2026년 하반기 행안부 특교 62억원 확보 — 시민행정신문",
-    "[신규] 서귀포시, 동절기 주민참여 제설 활성화를 위한 제설제 지원 — 외교저널"
+    "신규 13건, 실패 0건, 11초",
+    "[신규] 제주특별자치도, 어린이들이 안전한 등하굣길을 함께 만들겠습니다 — 외교저널",
+    "[신규] 李대통령 지지율, 5%p 하락해 35%로 최저치…與도 34%로 최저[갤럽] — 연합뉴스",
+    "[신규] 국민의힘 \"사법부 독립과 삼권분립을 훼손하는 행위\" 조희대 탄핵 강력 반발 — 정경시사 FOCUS",
+    "[신규] 곽상언 \"대법원장 탄핵은 '목을 따는 행위'…정치적 책임 져야\" — 이데일리"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 48778370148,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48778370148",
-  "request_id": "cron-202612111200",
+  "run_id": 48808653696,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48808653696",
+  "request_id": "cron-202612111500",
   "trigger": "schedule",
-  "started_at": "2026-12-11T21:01:29+09:00",
+  "started_at": "2026-12-12T00:01:31+09:00",
   "duration_sec": 11,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 120건"
+      "summary": "검색어 5개에서 114건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 204건 (신규 38건) · 뉴스핌 50건, 시민행정신문 31건, 뉴시스 8건"
+      "summary": "오늘 13건 (신규 13건) · 공뉴스 1건, 글로벌뉴스통신GNA 1건, 기독일보 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-11T21:01:41+09:00"
+  "updated_at": "2026-12-12T00:01:43+09:00"
 }
