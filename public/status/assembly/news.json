@@ -3,38 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 3건, 실패 0건, 16초",
+  "summary": "신규 14건, 실패 0건, 10초",
   "counts": {
-    "new": 3,
+    "new": 14,
     "failed": 0,
-    "total": 8203
+    "total": 8217
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 3건, 실패 0건, 16초",
-    "[신규] 이주영 국회의원, ‘경기미래비전 리더십 대상’ 수상… 필수의료 혁신·미래세대 건강권 보장 위한 정책 리더십 인정받아 — www.kkmnews.com",
-    "[신규] [뉴스분석] 민주당, 사법개혁·민생 투트랙으로 '포스트 탄핵' 정국 주도 모색 — 뉴스핌",
-    "[신규] 국힘, 울산서 '조희대 탄핵' 규탄대회…\"범죄자들이 죄 없는 판사 탄핵\" — 뉴시스"
+    "신규 14건, 실패 0건, 10초",
+    "[신규] 해전쏠라, 기술사업화 유공 ‘산업통상부 장관상’ 수상 — 발전산업신문",
+    "[신규] 박정현 의원, ‘기후위기를 대덕의 성장 기회로’사회연대경제ㆍ기후테크 현장 워크샵 성황리 개최 — 시민행정신문",
+    "[신규] 김기현 화성시의원, 복지예산 심사·공공기관 검증 공로로 우수의정대상 수상 — 시사일보",
+    "[신규] 오세훈 \"어떤 싸움도 불사\" 한동훈 \"민주공화정 지켜야\" 대법원장 탄핵에 범보수 결집 — 조선일보"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 48902493064,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48902493064",
-  "request_id": "cron-202612120000",
+  "run_id": 48922588125,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48922588125",
+  "request_id": "cron-202612120300",
   "trigger": "schedule",
-  "started_at": "2026-12-12T09:01:31+09:00",
-  "duration_sec": 16,
+  "started_at": "2026-12-12T12:01:31+09:00",
+  "duration_sec": 10,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 104건"
+      "summary": "검색어 5개에서 97건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 23건 (신규 3건) · 기독일보 2건, 웹이코노미 2건, www.kkmnews.com 1건"
+      "summary": "오늘 37건 (신규 14건) · 뉴시스 3건, 웹이코노미 3건, 기독일보 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-12T09:01:49+09:00"
+  "updated_at": "2026-12-12T12:01:41+09:00"
 }
