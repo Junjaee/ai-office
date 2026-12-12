@@ -3,40 +3,40 @@
   "dept": "research",
   "ok": false,
   "running": false,
-  "summary": "신규 152건, 교체 0건, 실패 6건, 189.8분",
+  "summary": "신규 146건, 교체 0건, 실패 6건, 190.4분",
   "counts": {
-    "new": 152,
+    "new": 146,
     "replaced": 0,
     "failed": 6,
-    "total": 14631
+    "total": 14777
   },
   "next_run": "매일 02:00",
   "log": [
-    "신규 152건, 교체 0건, 실패 6건, 189.8분",
-    "[신규] 서울특별시의회 제12대/제340회/도시안전건설위원회_제1차_2026-11-23.txt",
-    "[신규] 서울특별시의회 제12대/제340회/문화체육관광위원회행정사무감사_2026-11-06.txt",
-    "[신규] 서울특별시의회 제12대/제340회/교육위원회행정사무감사_2026-11-06.txt",
-    "[실패] 서울특별시의회 제261회 문화체육관광위원회 제1차[폐회중](2015.07.20 월요일): 요청 실패(3회): https://ms.smc.seoul.kr/record/recordView.do?key=d788de9c44653e32512d"
+    "신규 146건, 교체 0건, 실패 6건, 190.4분",
+    "[신규] 서울특별시의회 제12대/제340회/주택공간위원회행정사무감사_2026-11-06.txt",
+    "[실패] 서울특별시의회 제261회 문화체육관광위원회 제1차[폐회중](2015.07.20 월요일): 요청 실패(3회): https://ms.smc.seoul.kr/record/recordView.do?key=d788de9c44653e32512d",
+    "[실패] 서울특별시의회 제207회 교통위원회 제2차(2008.06.27 금요일): 요청 실패(3회): https://ms.smc.seoul.kr/record/recordView.do?key=1542fa203969881a4c10",
+    "[신규] 서울특별시의회 제7대/제197회/노인복지지원특별위원회_제1차_2007-04-06.txt"
   ],
   "link": "https://drive.google.com/drive/folders/10Pf9m4v1R08Znthq4wrhw5g-yv4szs3S",
-  "run_id": 48831428417,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48831428417",
-  "request_id": "cron-202612111700",
+  "run_id": 49001064539,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49001064539",
+  "request_id": "cron-202612121700",
   "trigger": "schedule",
-  "started_at": "2026-12-12T02:01:24+09:00",
-  "duration_sec": 11390,
+  "started_at": "2026-12-13T02:01:30+09:00",
+  "duration_sec": 11422,
   "tasks": [
     {
       "id": "scan",
       "status": "error",
-      "summary": "의회 3/5곳 확인, 회의록 14498건"
+      "summary": "의회 3/5곳 확인, 회의록 14644건"
     },
     {
       "id": "fetch",
       "status": "error",
-      "summary": "신규 152건, 교체 0건"
+      "summary": "신규 146건, 교체 0건"
     }
   ],
   "id": "lcouncil",
-  "updated_at": "2026-12-12T05:11:15+09:00"
+  "updated_at": "2026-12-13T05:11:53+09:00"
 }
