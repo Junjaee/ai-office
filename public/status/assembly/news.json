@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 5건, 실패 0건, 13초",
+  "summary": "신규 4건, 실패 0건, 12초",
   "counts": {
-    "new": 5,
+    "new": 4,
     "failed": 0,
-    "total": 8223
+    "total": 8227
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 5건, 실패 0건, 13초",
-    "[신규] 산업부, AI 해킹부터 AI 안경까지... 기술유출 신종 위협에 민·관 공동 대응 — 시민행정신문",
-    "[신규] 신정훈 의원, ‘햇빛소득마을’ 추진 걸림돌 해소 본격화…정부·공공기관 나주 총집결 — 시민행정신문",
-    "[신규] '진영 결집' 절실한 민주, 강경 노선 외 대안 부재 … 李 지지율 20%대 가면 정권 '휘청' — 뉴데일리",
-    "[신규] 서산시의회 예결위, 주요 사업장 점검 — 뉴스밴드"
+    "신규 4건, 실패 0건, 12초",
+    "[신규] 결국 탄핵소추된 조희대, 증거 많아 헌재도 기각하기 어려울 듯 — 국민뉴스",
+    "[신규] 범야권, 힘합쳐 '조희대 탄핵 규탄' 여론전 가세 — 펜앤마이크",
+    "[신규] 서산시의회 예결위, 주요 사업장 점검 나서 — 서산태안신문",
+    "[신규] 돌봄부터 육교 안전·공영주차장까지… 서산시의회 예결위, 5곳 현장 누벼 — 한국NGO신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 48955331476,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48955331476",
-  "request_id": "cron-202612120900",
+  "run_id": 48971696916,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48971696916",
+  "request_id": "cron-202612121200",
   "trigger": "schedule",
-  "started_at": "2026-12-12T18:01:28+09:00",
-  "duration_sec": 13,
+  "started_at": "2026-12-12T21:01:26+09:00",
+  "duration_sec": 12,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 55건"
+      "summary": "검색어 5개에서 25건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 43건 (신규 5건) · 뉴시스 3건, 시민행정신문 3건, 웹이코노미 3건"
+      "summary": "오늘 47건 (신규 4건) · 뉴시스 3건, 시민행정신문 3건, 웹이코노미 3건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-12T18:01:42+09:00"
+  "updated_at": "2026-12-12T21:01:39+09:00"
 }
