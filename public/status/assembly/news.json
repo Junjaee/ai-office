@@ -1,41 +1,39 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": true,
+  "ok": false,
   "running": false,
-  "summary": "신규 14건, 실패 0건, 10초",
+  "summary": "신규 1건, 실패 1건, 17초",
   "counts": {
-    "new": 14,
-    "failed": 0,
-    "total": 8217
+    "new": 1,
+    "failed": 1,
+    "total": 8218
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 14건, 실패 0건, 10초",
-    "[신규] 해전쏠라, 기술사업화 유공 ‘산업통상부 장관상’ 수상 — 발전산업신문",
-    "[신규] 박정현 의원, ‘기후위기를 대덕의 성장 기회로’사회연대경제ㆍ기후테크 현장 워크샵 성황리 개최 — 시민행정신문",
-    "[신규] 김기현 화성시의원, 복지예산 심사·공공기관 검증 공로로 우수의정대상 수상 — 시사일보",
-    "[신규] 오세훈 \"어떤 싸움도 불사\" 한동훈 \"민주공화정 지켜야\" 대법원장 탄핵에 범보수 결집 — 조선일보"
+    "신규 1건, 실패 1건, 17초",
+    "[신규] 완주군의회 예결위, 내년도 본예산·올해 4회 추경안 본격 칼질…7일간 ‘현미경 검증’ 돌입 — 전북도민일보",
+    "[실패] 재경위: 뉴스 요청 실패: '재경위' 기사 목록을 받지 못했습니다 (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%9E%AC%EA%B2%BD%EC%9C%84%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko)"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 48922588125,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48922588125",
-  "request_id": "cron-202612120300",
+  "run_id": 48939255707,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48939255707",
+  "request_id": "cron-202612120600",
   "trigger": "schedule",
-  "started_at": "2026-12-12T12:01:31+09:00",
-  "duration_sec": 10,
+  "started_at": "2026-12-12T15:01:20+09:00",
+  "duration_sec": 17,
   "tasks": [
     {
       "id": "collect",
-      "status": "done",
-      "summary": "검색어 5개에서 97건"
+      "status": "error",
+      "summary": "검색어 5개에서 75건, 실패 1개"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 37건 (신규 14건) · 뉴시스 3건, 웹이코노미 3건, 기독일보 2건"
+      "summary": "오늘 38건 (신규 1건) · 뉴시스 3건, 웹이코노미 3건, 기독일보 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-12T12:01:41+09:00"
+  "updated_at": "2026-12-12T15:01:38+09:00"
 }
