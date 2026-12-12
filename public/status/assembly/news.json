@@ -1,39 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": false,
+  "ok": true,
   "running": false,
-  "summary": "신규 1건, 실패 1건, 17초",
+  "summary": "신규 5건, 실패 0건, 13초",
   "counts": {
-    "new": 1,
-    "failed": 1,
-    "total": 8218
+    "new": 5,
+    "failed": 0,
+    "total": 8223
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 1건, 실패 1건, 17초",
-    "[신규] 완주군의회 예결위, 내년도 본예산·올해 4회 추경안 본격 칼질…7일간 ‘현미경 검증’ 돌입 — 전북도민일보",
-    "[실패] 재경위: 뉴스 요청 실패: '재경위' 기사 목록을 받지 못했습니다 (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%9E%AC%EA%B2%BD%EC%9C%84%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko)"
+    "신규 5건, 실패 0건, 13초",
+    "[신규] 산업부, AI 해킹부터 AI 안경까지... 기술유출 신종 위협에 민·관 공동 대응 — 시민행정신문",
+    "[신규] 신정훈 의원, ‘햇빛소득마을’ 추진 걸림돌 해소 본격화…정부·공공기관 나주 총집결 — 시민행정신문",
+    "[신규] '진영 결집' 절실한 민주, 강경 노선 외 대안 부재 … 李 지지율 20%대 가면 정권 '휘청' — 뉴데일리",
+    "[신규] 서산시의회 예결위, 주요 사업장 점검 — 뉴스밴드"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 48939255707,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48939255707",
-  "request_id": "cron-202612120600",
+  "run_id": 48955331476,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48955331476",
+  "request_id": "cron-202612120900",
   "trigger": "schedule",
-  "started_at": "2026-12-12T15:01:20+09:00",
-  "duration_sec": 17,
+  "started_at": "2026-12-12T18:01:28+09:00",
+  "duration_sec": 13,
   "tasks": [
     {
       "id": "collect",
-      "status": "error",
-      "summary": "검색어 5개에서 75건, 실패 1개"
+      "status": "done",
+      "summary": "검색어 5개에서 55건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 38건 (신규 1건) · 뉴시스 3건, 웹이코노미 3건, 기독일보 2건"
+      "summary": "오늘 43건 (신규 5건) · 뉴시스 3건, 시민행정신문 3건, 웹이코노미 3건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-12T15:01:38+09:00"
+  "updated_at": "2026-12-12T18:01:42+09:00"
 }
