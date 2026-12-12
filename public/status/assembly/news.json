@@ -3,37 +3,38 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 1건, 실패 0건, 13초",
+  "summary": "신규 3건, 실패 0건, 17초",
   "counts": {
-    "new": 1,
+    "new": 3,
     "failed": 0,
-    "total": 8138
+    "total": 8141
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 1건, 실패 0건, 13초",
-    "[신규] \"육사 후배\" 한마디에 팔 '덥석'…김병주도 속은 '한준호 비유' — 한국경제",
-    "[정리] 오래된 기록 90건 삭제"
+    "신규 3건, 실패 0건, 17초",
+    "[신규] 투쟁 효과도, 정치적 승부수도 미미…군소야당의 돌파구 없는 '딜레마' — 더팩트",
+    "[신규] 與의원들의 민낯… 딱 1명만 '사법 독립' 편에 섰다 — 맑은뉴스",
+    "[신규] 인천시의회 예결위, 2027년 본예산 15조9007억 원 조정…천원주택 감액·교통망 확충·생활안전 예산 증액 — 자치의정브리핑"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 48988790746,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48988790746",
-  "request_id": "cron-202612121500",
+  "run_id": 49007264961,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49007264961",
+  "request_id": "cron-202612121800",
   "trigger": "schedule",
-  "started_at": "2026-12-13T00:01:28+09:00",
-  "duration_sec": 13,
+  "started_at": "2026-12-13T03:01:13+09:00",
+  "duration_sec": 17,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 22건"
+      "summary": "검색어 5개에서 24건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 1건 (신규 1건) · 한국경제 1건"
+      "summary": "오늘 4건 (신규 3건) · 더팩트 1건, 맑은뉴스 1건, 자치의정브리핑 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-13T00:01:42+09:00"
+  "updated_at": "2026-12-13T03:01:30+09:00"
 }
