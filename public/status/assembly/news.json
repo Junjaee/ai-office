@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": true,
+  "ok": false,
   "running": false,
-  "summary": "신규 13건, 실패 0건, 16초",
+  "summary": "신규 2건, 실패 1건, 17초",
   "counts": {
-    "new": 13,
-    "failed": 0,
-    "total": 8211
+    "new": 2,
+    "failed": 1,
+    "total": 8120
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 13건, 실패 0건, 16초",
-    "[신규] 임오경 국회의원, 노온다목적운동장 개보수 공모사업 선정 밝혀… 국비 6억 3천만 원 지원 — 시민행정신문",
-    "[신규] 제주도, 해양보호생물 구조 대응체계 확대…긴급상황 적극 대응 — 외교저널",
-    "[신규] 안태준 의원, 광주시 생활안전·재해예방 특별교부세 21억 원 확보 — 시민행정신문",
-    "[신규] 제주도, 공직자·도민 인공지능 역량 함께 키웠다 — 외교저널"
+    "신규 2건, 실패 1건, 17초",
+    "[신규] 김민석 “당론은 당론” 경고, 파시즘의 어원을 살피게 한다 [논설실 Pick] — 매일경제 마켓",
+    "[신규] [정치현안] 개혁신당 인천시당 새 출발 … 국민의힘 주요 인사 대거 참석 — 인천뉴스",
+    "[실패] 예결위: 뉴스 요청 실패: '예결위' 기사 목록을 받지 못했습니다 (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%98%88%EA%B2%B0%EC%9C%84%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko)",
+    "[정리] 오래된 기록 93건 삭제"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 49106925306,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49106925306",
-  "request_id": "cron-202612131200",
+  "run_id": 49124964493,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49124964493",
+  "request_id": "cron-202612131500",
   "trigger": "schedule",
-  "started_at": "2026-12-13T21:01:29+09:00",
-  "duration_sec": 16,
+  "started_at": "2026-12-14T00:01:27+09:00",
+  "duration_sec": 17,
   "tasks": [
     {
       "id": "collect",
-      "status": "done",
-      "summary": "검색어 5개에서 73건"
+      "status": "error",
+      "summary": "검색어 5개에서 32건, 실패 1개"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 74건 (신규 13건) · 시민행정신문 7건, 뉴시스 3건, 외교저널 3건"
+      "summary": "오늘 2건 (신규 2건) · 매일경제 마켓 1건, 인천뉴스 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-13T21:01:46+09:00"
+  "updated_at": "2026-12-14T00:01:45+09:00"
 }
