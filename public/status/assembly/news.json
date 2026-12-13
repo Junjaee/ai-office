@@ -1,40 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": true,
+  "ok": false,
   "running": false,
-  "summary": "신규 3건, 실패 0건, 14초",
+  "summary": "신규 13건, 실패 1건, 19초",
   "counts": {
-    "new": 3,
-    "failed": 0,
-    "total": 8145
+    "new": 13,
+    "failed": 1,
+    "total": 8158
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 3건, 실패 0건, 14초",
-    "[신규] 국힘대권→오세훈29.2% 한동훈26.3%, 장동혁 23% — www.newszoom.kr",
-    "[신규] 野, 초유의 대법원장 탄핵에 '반탄연대' 성사되나…국힘·개혁신당 연대 주목 — 뉴시스, 부산파이낸셜뉴스",
-    "[신규] 15년 표류 서비스산업법…연내 처리 사실상 무산 수순 — 머니S"
+    "신규 13건, 실패 1건, 19초",
+    "[신규] 예결위, 도·교육청 본예산 566억 깎았다…스마트도시 70억 전액 삭감 — 전라일보",
+    "[신규] 서산시의회 예결위, 내년 예산 심사 앞두고 현장 5곳 점검…‘초록광장’도 들러 — 뉴스홈(newshome)",
+    "[신규] 충북도 8조 1814억 예산 심사… 충북도의회 예결위, 16억 3791만원 삭감 — 더퍼블릭",
+    "[신규] 광주특별시 본예산 예결위 계수조정 결렬…14일 재개 — 광주데일리뉴스"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 49043275479,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49043275479",
-  "request_id": "cron-202612130000",
+  "run_id": 49059296955,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49059296955",
+  "request_id": "cron-202612130300",
   "trigger": "schedule",
-  "started_at": "2026-12-13T09:01:17+09:00",
-  "duration_sec": 14,
+  "started_at": "2026-12-13T12:01:30+09:00",
+  "duration_sec": 19,
   "tasks": [
     {
       "id": "collect",
-      "status": "done",
-      "summary": "검색어 5개에서 24건"
+      "status": "error",
+      "summary": "검색어 5개에서 25건, 실패 1개"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 8건 (신규 3건) · www.newszoom.kr 1건, 뉴시스 1건, 더팩트 1건"
+      "summary": "오늘 21건 (신규 13건) · 뉴시스 3건, 서산태안신문 2건, 자치의정브리핑 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-13T09:01:32+09:00"
+  "updated_at": "2026-12-13T12:01:50+09:00"
 }
