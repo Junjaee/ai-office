@@ -3,24 +3,26 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 1건, 실패 0건, 12초",
+  "summary": "신규 3건, 실패 0건, 14초",
   "counts": {
-    "new": 1,
+    "new": 3,
     "failed": 0,
-    "total": 8142
+    "total": 8145
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 1건, 실패 0건, 12초",
-    "[신규] 조희대 대법원장 탄핵 후폭풍…대학가 반대 목소리 확산 — 이슈밸리"
+    "신규 3건, 실패 0건, 14초",
+    "[신규] 국힘대권→오세훈29.2% 한동훈26.3%, 장동혁 23% — www.newszoom.kr",
+    "[신규] 野, 초유의 대법원장 탄핵에 '반탄연대' 성사되나…국힘·개혁신당 연대 주목 — 뉴시스, 부산파이낸셜뉴스",
+    "[신규] 15년 표류 서비스산업법…연내 처리 사실상 무산 수순 — 머니S"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 49025704616,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49025704616",
-  "request_id": "cron-202612122100",
+  "run_id": 49043275479,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49043275479",
+  "request_id": "cron-202612130000",
   "trigger": "schedule",
-  "started_at": "2026-12-13T06:01:22+09:00",
-  "duration_sec": 12,
+  "started_at": "2026-12-13T09:01:17+09:00",
+  "duration_sec": 14,
   "tasks": [
     {
       "id": "collect",
@@ -30,9 +32,9 @@
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 5건 (신규 1건) · 더팩트 1건, 맑은뉴스 1건, 이슈밸리 1건"
+      "summary": "오늘 8건 (신규 3건) · www.newszoom.kr 1건, 뉴시스 1건, 더팩트 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-13T06:01:35+09:00"
+  "updated_at": "2026-12-13T09:01:32+09:00"
 }
