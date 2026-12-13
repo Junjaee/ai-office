@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": false,
+  "ok": true,
   "running": false,
-  "summary": "신규 13건, 실패 1건, 19초",
+  "summary": "신규 16건, 실패 0건, 18초",
   "counts": {
-    "new": 13,
-    "failed": 1,
-    "total": 8158
+    "new": 16,
+    "failed": 0,
+    "total": 8174
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 13건, 실패 1건, 19초",
-    "[신규] 예결위, 도·교육청 본예산 566억 깎았다…스마트도시 70억 전액 삭감 — 전라일보",
-    "[신규] 서산시의회 예결위, 내년 예산 심사 앞두고 현장 5곳 점검…‘초록광장’도 들러 — 뉴스홈(newshome)",
-    "[신규] 충북도 8조 1814억 예산 심사… 충북도의회 예결위, 16억 3791만원 삭감 — 더퍼블릭",
-    "[신규] 광주특별시 본예산 예결위 계수조정 결렬…14일 재개 — 광주데일리뉴스"
+    "신규 16건, 실패 0건, 18초",
+    "[신규] 글로벌 금융 정보 서비스, 운영 투명성 및 공식 인증 확인 중요성 커져 — 외교저널",
+    "[신규] \"진실은 다수결로 바뀌지 않는다\"… 사법부 독립·법치 수호 목소리 종교계·청년층까지 확산 — 더퍼블릭",
+    "[신규] 개혁신당 “민주당, 민주주의 파괴 세력으로 전락…당 간판에서 ‘민주’ 떼라” — KBS 뉴스",
+    "[신규] 국민의힘·개혁신당, 조희대 탄핵 반대 공조 모색 — 스페셜경제"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 49059296955,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49059296955",
-  "request_id": "cron-202612130300",
+  "run_id": 49074465539,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49074465539",
+  "request_id": "cron-202612130600",
   "trigger": "schedule",
-  "started_at": "2026-12-13T12:01:30+09:00",
-  "duration_sec": 19,
+  "started_at": "2026-12-13T15:01:19+09:00",
+  "duration_sec": 18,
   "tasks": [
     {
       "id": "collect",
-      "status": "error",
-      "summary": "검색어 5개에서 25건, 실패 1개"
+      "status": "done",
+      "summary": "검색어 5개에서 39건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 21건 (신규 13건) · 뉴시스 3건, 서산태안신문 2건, 자치의정브리핑 2건"
+      "summary": "오늘 37건 (신규 16건) · 뉴시스 3건, 더퍼블릭 2건, 서산태안신문 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-13T12:01:50+09:00"
+  "updated_at": "2026-12-13T15:01:37+09:00"
 }
