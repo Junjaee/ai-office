@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 5건, 실패 0건, 11초",
+  "summary": "신규 32건, 실패 0건, 16초",
   "counts": {
-    "new": 5,
+    "new": 32,
     "failed": 0,
-    "total": 8133
+    "total": 8165
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 5건, 실패 0건, 11초",
-    "[신규] 이 대통령 지지율 33.2%로 최저…일간집계 20%대 첫 기록도[리얼미터] — 부산일보",
-    "[신규] 서산시의회 예결위, 2027년도 예산안 심의 위해 주요 사업장 5개소 현장방문 실시 — 대전일보",
-    "[신규] 필수경비 1조 2,505억 빠진 22조 예산안... '전남광주시·의회 증액' 충돌 — 뉴스워커",
-    "[신규] 성남시 ‘솔로몬의 선택’ 내년도 사업예산 확보 불투명 — 디스커버리뉴스(DISCOVERYNEWS)"
+    "신규 32건, 실패 0건, 16초",
+    "[신규] 이재강 국회의원, 2026년도 하반기 행안부 특별교부세 23억 원 확보 — 시민행정신문",
+    "[신규] 얼굴과 목소리로 새로운 디지털 소득 모델 제시 주식회사 알통 12월 16~18일 주식공모 — 외교저널",
+    "[신규] 김승원 의원, 수출 중소기업 관세 환급 지원 해법 모색…16일 국회토론회 — 시민행정신문",
+    "[신규] 이정문 의원, 천안(병) 지역 현안·재난 대응 위한 행안부 특별교부세 21억원 확보 — 시민행정신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 49182187399,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49182187399",
-  "request_id": "cron-202612140000",
+  "run_id": 49202325506,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49202325506",
+  "request_id": "cron-202612140300",
   "trigger": "schedule",
-  "started_at": "2026-12-14T09:01:25+09:00",
-  "duration_sec": 11,
+  "started_at": "2026-12-14T12:01:29+09:00",
+  "duration_sec": 16,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 77건"
+      "summary": "검색어 5개에서 93건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 15건 (신규 5건) · 뉴스핌 2건, www.didimkorea.net 1건, 경남신문 1건"
+      "summary": "오늘 47건 (신규 32건) · 시민행정신문 4건, 뉴스핌 2건, KBS 뉴스 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-14T09:01:37+09:00"
+  "updated_at": "2026-12-14T12:01:45+09:00"
 }
