@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 32건, 실패 0건, 16초",
+  "summary": "신규 19건, 실패 0건, 9초",
   "counts": {
-    "new": 32,
+    "new": 19,
     "failed": 0,
-    "total": 8165
+    "total": 8184
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 32건, 실패 0건, 16초",
-    "[신규] 이재강 국회의원, 2026년도 하반기 행안부 특별교부세 23억 원 확보 — 시민행정신문",
-    "[신규] 얼굴과 목소리로 새로운 디지털 소득 모델 제시 주식회사 알통 12월 16~18일 주식공모 — 외교저널",
-    "[신규] 김승원 의원, 수출 중소기업 관세 환급 지원 해법 모색…16일 국회토론회 — 시민행정신문",
-    "[신규] 이정문 의원, 천안(병) 지역 현안·재난 대응 위한 행안부 특별교부세 21억원 확보 — 시민행정신문"
+    "신규 19건, 실패 0건, 9초",
+    "[신규] 해전쏠라, 2026 기술사업화 유공 포상서 ‘산업통상부 장관상’ 수상 — 솔라투데이",
+    "[신규] 김주영 의원, 김포 생활·안전 개선 위한 행안부 특별교부세 22억 확보! — 시민행정신문",
+    "[신규] 산림청, 꿀벌 먹이식물 활용 폭 넓힌다…밀원나무 15종 추가 지정 — 시민행정신문",
+    "[신규] 김문수 의원, 순천갑 하반기 특별교부세 28억원 확보 — 시민행정신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 49202325506,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49202325506",
-  "request_id": "cron-202612140300",
+  "run_id": 49223711870,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49223711870",
+  "request_id": "cron-202612140600",
   "trigger": "schedule",
-  "started_at": "2026-12-14T12:01:29+09:00",
-  "duration_sec": 16,
+  "started_at": "2026-12-14T15:01:14+09:00",
+  "duration_sec": 9,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 93건"
+      "summary": "검색어 5개에서 97건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 47건 (신규 32건) · 시민행정신문 4건, 뉴스핌 2건, KBS 뉴스 1건"
+      "summary": "오늘 66건 (신규 19건) · 시민행정신문 8건, 뉴스핌 2건, 연합뉴스 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-14T12:01:45+09:00"
+  "updated_at": "2026-12-14T15:01:24+09:00"
 }
