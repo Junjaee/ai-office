@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 37건, 실패 0건, 13초",
+  "summary": "신규 20건, 실패 0건, 11초",
   "counts": {
-    "new": 37,
+    "new": 20,
     "failed": 0,
-    "total": 8221
+    "total": 8241
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 37건, 실패 0건, 13초",
-    "[신규] 이준석 “민주주의는 침묵 속에서도 죽어”…탄핵 반대 서명 동참 촉구 — 경기일보",
-    "[신규] 이준석 \"대법원장 무너지면 판사는 권력의 표정 먼저 읽을 것\" — 뉴데일리",
-    "[신규] “오늘 대법원장 무너지면, 그날 당신의 아이가 법정에 홀로 선다” 이준석, 서명 동참 독려 — 문화일보",
-    "[신규] 교육부, 수능·대학별고사 부정행위 더욱 엄격하게 대응합니다! — 시민행정신문"
+    "신규 20건, 실패 0건, 11초",
+    "[신규] 법무부, 청소년을 대상으로 한 온라인 성범죄 예방 영상 제작 — 외교저널",
+    "[신규] 행정수도특별법 제정, 소수정당에 요청… 세종시장 — 세종의소리",
+    "[신규] KBC 뉴스와이드 전체보기 2026-12-14 (월) — KBC광주방송",
+    "[신규] 조상호 세종시장, 국회서 5개 정당 지도부 연쇄 면담… 행정수도특별법 제정 초당적 협력 호소 — 뉴스워커"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 49249727205,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49249727205",
-  "request_id": "cron-202612140900",
+  "run_id": 49281334356,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49281334356",
+  "request_id": "cron-202612141200",
   "trigger": "schedule",
-  "started_at": "2026-12-14T18:01:19+09:00",
-  "duration_sec": 13,
+  "started_at": "2026-12-14T21:01:24+09:00",
+  "duration_sec": 11,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 105건"
+      "summary": "검색어 5개에서 110건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 103건 (신규 37건) · 시민행정신문 17건, 뉴스핌 4건, 연합뉴스 3건"
+      "summary": "오늘 123건 (신규 20건) · 시민행정신문 17건, 자치의정브리핑 6건, 뉴스핌 4건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-14T18:01:32+09:00"
+  "updated_at": "2026-12-14T21:01:36+09:00"
 }
