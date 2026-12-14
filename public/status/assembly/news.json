@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 19건, 실패 0건, 9초",
+  "summary": "신규 37건, 실패 0건, 13초",
   "counts": {
-    "new": 19,
+    "new": 37,
     "failed": 0,
-    "total": 8184
+    "total": 8221
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 19건, 실패 0건, 9초",
-    "[신규] 해전쏠라, 2026 기술사업화 유공 포상서 ‘산업통상부 장관상’ 수상 — 솔라투데이",
-    "[신규] 김주영 의원, 김포 생활·안전 개선 위한 행안부 특별교부세 22억 확보! — 시민행정신문",
-    "[신규] 산림청, 꿀벌 먹이식물 활용 폭 넓힌다…밀원나무 15종 추가 지정 — 시민행정신문",
-    "[신규] 김문수 의원, 순천갑 하반기 특별교부세 28억원 확보 — 시민행정신문"
+    "신규 37건, 실패 0건, 13초",
+    "[신규] 이준석 “민주주의는 침묵 속에서도 죽어”…탄핵 반대 서명 동참 촉구 — 경기일보",
+    "[신규] 이준석 \"대법원장 무너지면 판사는 권력의 표정 먼저 읽을 것\" — 뉴데일리",
+    "[신규] “오늘 대법원장 무너지면, 그날 당신의 아이가 법정에 홀로 선다” 이준석, 서명 동참 독려 — 문화일보",
+    "[신규] 교육부, 수능·대학별고사 부정행위 더욱 엄격하게 대응합니다! — 시민행정신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 49223711870,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49223711870",
-  "request_id": "cron-202612140600",
+  "run_id": 49249727205,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49249727205",
+  "request_id": "cron-202612140900",
   "trigger": "schedule",
-  "started_at": "2026-12-14T15:01:14+09:00",
-  "duration_sec": 9,
+  "started_at": "2026-12-14T18:01:19+09:00",
+  "duration_sec": 13,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 97건"
+      "summary": "검색어 5개에서 105건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 66건 (신규 19건) · 시민행정신문 8건, 뉴스핌 2건, 연합뉴스 2건"
+      "summary": "오늘 103건 (신규 37건) · 시민행정신문 17건, 뉴스핌 4건, 연합뉴스 3건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-14T15:01:24+09:00"
+  "updated_at": "2026-12-14T18:01:32+09:00"
 }
