@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": true,
+  "ok": false,
   "running": false,
-  "summary": "신규 5건, 실패 0건, 15초",
+  "summary": "신규 22건, 실패 1건, 19초",
   "counts": {
-    "new": 5,
-    "failed": 0,
-    "total": 8156
+    "new": 22,
+    "failed": 1,
+    "total": 8178
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 5건, 실패 0건, 15초",
-    "[신규] 녹조 예방의 첫 단추는 농경지 관리부터[기고/이준석] — 동아일보",
-    "[신규] 제주도-제주경찰청, 도민·관광객 체감 안전 높인다 — 외교저널",
-    "[신규] 부산시의회 예결위, 해운대 주요 현안사업 예산 전액 확보 — 웹이코노미",
-    "[신규] 김태흥 의왕시의원, 예결특위서 보행자 안전 예산 집중 점검 — 뉴스줌"
+    "신규 22건, 실패 1건, 19초",
+    "[신규] 이 대통령, 미 동남부 동포간담회…\"대한민국이 든든한 뒷배 되겠다\" — 시민행정신문",
+    "[신규] 산림청, 재선충병 확산 차단 및 중요 소나무 숲 보호 기반 마련을 위한 회의 개최 — 시민행정신문",
+    "[신규] 국토부, 한국형 통합교통시스템(K-MaaS) 민간 여행 플랫폼 연계 '원스톱 여행 시대 연다' — 시민행정신문",
+    "[신규] 이 대통령, G20 열리는 마이애미 도착…성장·에너지·혁신 논의 — 시민행정신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 49391675216,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49391675216",
-  "request_id": "cron-202612142100",
+  "run_id": 49424984344,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49424984344",
+  "request_id": "cron-202612150000",
   "trigger": "schedule",
-  "started_at": "2026-12-15T06:01:30+09:00",
-  "duration_sec": 15,
+  "started_at": "2026-12-15T09:01:27+09:00",
+  "duration_sec": 19,
   "tasks": [
     {
       "id": "collect",
-      "status": "done",
-      "summary": "검색어 5개에서 118건"
+      "status": "error",
+      "summary": "검색어 5개에서 137건, 실패 1개"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 26건 (신규 5건) · 시민행정신문 3건, 검경일보 2건, 뉴스줌 2건"
+      "summary": "오늘 48건 (신규 22건) · 시민행정신문 14건, 매일신문 3건, 검경일보 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-15T06:01:46+09:00"
+  "updated_at": "2026-12-15T09:01:47+09:00"
 }
