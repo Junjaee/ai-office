@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": true,
+  "ok": false,
   "running": false,
-  "summary": "신규 33건, 실패 0건, 13초",
+  "summary": "신규 25건, 실패 1건, 16초",
   "counts": {
-    "new": 33,
-    "failed": 0,
-    "total": 8328
+    "new": 25,
+    "failed": 1,
+    "total": 8231
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 33건, 실패 0건, 13초",
-    "[신규] 박용갑 의원, 국민 먹거리 안전 위한 ‘푸드QR’ 활성화 '식품안전기본법' 대표발의 — 시민행정신문",
-    "[신규] 신세계百, 한국유통대상 산업부 장관 표창 수상 — 주간한국",
-    "[신규] KBO, 2026년 구단별 연봉 상위 40명 합계 금액 발표 — 시민행정신문",
-    "[신규] 한성숙 국무총리, \"'모두의 AI' 서비스 품질과 신뢰도 제고에 힘써달라\" — 시민행정신문"
+    "신규 25건, 실패 1건, 16초",
+    "[신규] 지식재산처, 정보원·진흥원 통합 논의 본격화! 특허 인공지능·자료 역량↑ — 시민행정신문",
+    "[신규] 이준석, 李대통령 향해 \"대한민국 사랑하는 사람은 망가뜨리지 않아\" — 노컷뉴스",
+    "[신규] 지식재산처, 등록된 특허, 더욱 안정적으로 보호받을 수 있을까 — 시민행정신문",
+    "[신규] 지식재산처, 인공지능이 훔쳐간 얼굴·목소리, 신속차단·처벌강화 추진 — 시민행정신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 49535116564,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49535116564",
-  "request_id": "cron-202612151200",
+  "run_id": 49570171379,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49570171379",
+  "request_id": "cron-202612151500",
   "trigger": "schedule",
-  "started_at": "2026-12-15T21:01:27+09:00",
-  "duration_sec": 13,
+  "started_at": "2026-12-16T00:01:28+09:00",
+  "duration_sec": 16,
   "tasks": [
     {
       "id": "collect",
-      "status": "done",
-      "summary": "검색어 5개에서 152건"
+      "status": "error",
+      "summary": "검색어 5개에서 143건, 실패 1개"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 198건 (신규 33건) · 시민행정신문 50건, 외교저널 8건, 매일신문 4건"
+      "summary": "오늘 25건 (신규 25건) · 시민행정신문 5건, 노컷뉴스 3건, 뉴시스 3건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-15T21:01:41+09:00"
+  "updated_at": "2026-12-16T00:01:44+09:00"
 }
