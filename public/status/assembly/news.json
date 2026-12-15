@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 33건, 실패 0건, 15초",
+  "summary": "신규 42건, 실패 0건, 15초",
   "counts": {
-    "new": 33,
+    "new": 42,
     "failed": 0,
-    "total": 8253
+    "total": 8295
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 33건, 실패 0건, 15초",
-    "[신규] 식약처, 소비자단체와 식품 표시 정책 소통 간담회 개최 — 시민행정신문",
-    "[신규] 신세계백화점, 제31회 한국유통대상 안전 유공 부문 산업부 장관 표창 수상 — 뉴스후플러스",
-    "[신규] 소병훈 의원, 반복 아동학대 끊어낼 '아동학대처벌법 개정안' 대표발의 — 시민행정신문",
-    "[신규] 농림축산식품부, 국가식품클러스터 우수 제품, 이제 고속도로 휴게소에서 만난다 — 시민행정신문"
+    "신규 42건, 실패 0건, 15초",
+    "[신규] 이준석, '모두의 AI' 첫날 답변 거절 논란에 \"정치·사회 질문은 열어둬야\" — 조세일보",
+    "[신규] 이준석 \"모두의 AI에 입틀막?…정치·사회 질문 막지 말아야\" — 뉴스1",
+    "[신규] 신세계백화점, 한국유통대상 ‘대규모점포 안전 유공’ 첫 수상 — BBS",
+    "[신규] 신세계百, 대규모점포 안전관리 공로 인정...산업부 장관 표창 — 오피니언뉴스"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 49475648006,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49475648006",
-  "request_id": "cron-202612150600",
+  "run_id": 49503127043,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49503127043",
+  "request_id": "cron-202612150900",
   "trigger": "schedule",
-  "started_at": "2026-12-15T15:01:24+09:00",
+  "started_at": "2026-12-15T18:01:34+09:00",
   "duration_sec": 15,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 160건"
+      "summary": "검색어 5개에서 151건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 123건 (신규 33건) · 시민행정신문 35건, 외교저널 6건, 매일신문 3건"
+      "summary": "오늘 165건 (신규 42건) · 시민행정신문 38건, 외교저널 6건, 매일신문 4건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-15T15:01:40+09:00"
+  "updated_at": "2026-12-15T18:01:50+09:00"
 }
