@@ -3,35 +3,39 @@
   "dept": "review",
   "ok": true,
   "running": false,
-  "summary": "신규 0건, 전송 0건, 실패 0건, 15초",
+  "summary": "신규 7건, 전송 7건, 실패 0건, 2.4분",
   "counts": {
-    "new": 0,
-    "sent": 0,
+    "new": 7,
+    "sent": 7,
     "failed": 0
   },
   "next_run": "매일 09:00",
   "log": [
-    "신규 0건, 전송 0건, 실패 0건, 15초"
+    "신규 7건, 전송 7건, 실패 0건, 2.4분",
+    "[신규] [입찰공고] [긴급]용역 입찰 공고[2027년 다올공원 청소관리 용역]",
+    "[신규] [입찰공고] [긴급]용역 입찰 공고[ 2027년 동탄2 남부권역 질서유지용역]",
+    "[신규] [입찰공고] 공사(소액수의) 견적제출 안내[롤러스포츠 경기장 건립공사(전기)]",
+    "[신규] [입찰공고] (긴급)시설공사 전자입찰 공고(송동 호수마을 노상주차장 설치공사)"
   ],
   "link": "",
-  "run_id": 49182192016,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49182192016",
-  "request_id": "cron-202612140000",
+  "run_id": 49424990386,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49424990386",
+  "request_id": "cron-202612150000",
   "trigger": "schedule",
-  "started_at": "2026-12-14T09:01:28+09:00",
-  "duration_sec": 15,
+  "started_at": "2026-12-15T09:01:34+09:00",
+  "duration_sec": 142,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "신규 0건"
+      "summary": "신규 7건, 첨부 9건"
     },
     {
       "id": "notify",
       "status": "done",
-      "summary": "0건 발송"
+      "summary": "7건 발송, 무음 0건"
     }
   ],
   "id": "hscity",
-  "updated_at": "2026-12-14T09:01:44+09:00"
+  "updated_at": "2026-12-15T09:03:57+09:00"
 }
