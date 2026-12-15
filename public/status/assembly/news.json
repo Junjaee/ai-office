@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": false,
+  "ok": true,
   "running": false,
-  "summary": "신규 25건, 실패 1건, 16초",
+  "summary": "신규 13건, 실패 0건, 18초",
   "counts": {
-    "new": 25,
-    "failed": 1,
-    "total": 8231
+    "new": 13,
+    "failed": 0,
+    "total": 8244
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 25건, 실패 1건, 16초",
-    "[신규] 지식재산처, 정보원·진흥원 통합 논의 본격화! 특허 인공지능·자료 역량↑ — 시민행정신문",
-    "[신규] 이준석, 李대통령 향해 \"대한민국 사랑하는 사람은 망가뜨리지 않아\" — 노컷뉴스",
-    "[신규] 지식재산처, 등록된 특허, 더욱 안정적으로 보호받을 수 있을까 — 시민행정신문",
-    "[신규] 지식재산처, 인공지능이 훔쳐간 얼굴·목소리, 신속차단·처벌강화 추진 — 시민행정신문"
+    "신규 13건, 실패 0건, 18초",
+    "[신규] 한준호 신임 행정안전부 장관, 취임 첫날 겨울철 재난안전 현장 점검 — 외교저널",
+    "[신규] 화성동탄경찰서, 어린이 교통안전 지킨 녹색어머니 헌신에 감사 — 화성신문",
+    "[신규] 曺 탄핵 반대 온라인 서명 65만건 육박…주진우 47만·한동훈 15만·개혁신당 2만명 — 매일신문",
+    "[신규] 무기력한 보수… 빅텐트 대신 각개전투 — 조선일보"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 49570171379,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49570171379",
-  "request_id": "cron-202612151500",
+  "run_id": 49609558723,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49609558723",
+  "request_id": "cron-202612151800",
   "trigger": "schedule",
-  "started_at": "2026-12-16T00:01:28+09:00",
-  "duration_sec": 16,
+  "started_at": "2026-12-16T03:01:23+09:00",
+  "duration_sec": 18,
   "tasks": [
     {
       "id": "collect",
-      "status": "error",
-      "summary": "검색어 5개에서 143건, 실패 1개"
+      "status": "done",
+      "summary": "검색어 5개에서 183건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 25건 (신규 25건) · 시민행정신문 5건, 노컷뉴스 3건, 뉴시스 3건"
+      "summary": "오늘 38건 (신규 13건) · 시민행정신문 5건, 노컷뉴스 3건, 뉴시스 3건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-16T00:01:44+09:00"
+  "updated_at": "2026-12-16T03:01:41+09:00"
 }
