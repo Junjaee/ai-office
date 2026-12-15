@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": false,
+  "ok": true,
   "running": false,
-  "summary": "신규 22건, 실패 1건, 19초",
+  "summary": "신규 42건, 실패 0건, 15초",
   "counts": {
-    "new": 22,
-    "failed": 1,
-    "total": 8178
+    "new": 42,
+    "failed": 0,
+    "total": 8220
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 22건, 실패 1건, 19초",
-    "[신규] 이 대통령, 미 동남부 동포간담회…\"대한민국이 든든한 뒷배 되겠다\" — 시민행정신문",
-    "[신규] 산림청, 재선충병 확산 차단 및 중요 소나무 숲 보호 기반 마련을 위한 회의 개최 — 시민행정신문",
-    "[신규] 국토부, 한국형 통합교통시스템(K-MaaS) 민간 여행 플랫폼 연계 '원스톱 여행 시대 연다' — 시민행정신문",
-    "[신규] 이 대통령, G20 열리는 마이애미 도착…성장·에너지·혁신 논의 — 시민행정신문"
+    "신규 42건, 실패 0건, 15초",
+    "[신규] 복기왕, ‘전남광주통합특별시 출범’ 뒷받침 국토부 소관 97개 법률 일괄개정안 대표발의 — 시민행정신문",
+    "[신규] 알통 AI 인증권 상품화 나선다 인물 기반 디지털 자산관리 등 11개 특허출원 12월 주식공모 예정 — 외교저널",
+    "[신규] 주철현 의원, 예선 관련 분쟁 예방 위한 “'선박입출항법' 개정안 대표발의!” — 시민행정신문",
+    "[신규] 신정훈 의원, 나주·화순 행안부 특별교부세 47억 확보…주민 안전·생활환경 개선 — 시민행정신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 49424984344,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49424984344",
-  "request_id": "cron-202612150000",
+  "run_id": 49451510550,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49451510550",
+  "request_id": "cron-202612150300",
   "trigger": "schedule",
-  "started_at": "2026-12-15T09:01:27+09:00",
-  "duration_sec": 19,
+  "started_at": "2026-12-15T12:01:29+09:00",
+  "duration_sec": 15,
   "tasks": [
     {
       "id": "collect",
-      "status": "error",
-      "summary": "검색어 5개에서 137건, 실패 1개"
+      "status": "done",
+      "summary": "검색어 5개에서 149건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 48건 (신규 22건) · 시민행정신문 14건, 매일신문 3건, 검경일보 2건"
+      "summary": "오늘 90건 (신규 42건) · 시민행정신문 28건, 외교저널 5건, 매일신문 3건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-15T09:01:47+09:00"
+  "updated_at": "2026-12-15T12:01:44+09:00"
 }
