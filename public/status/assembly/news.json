@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 21건, 실패 0건, 13초",
+  "summary": "신규 39건, 실패 0건, 14초",
   "counts": {
-    "new": 21,
+    "new": 39,
     "failed": 0,
-    "total": 8302
+    "total": 8341
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 21건, 실패 0건, 13초",
-    "[신규] [폴리Shorts] 경북 중심으로는 우리동네 이준석을 택하자 할 것 #정국인터뷰 #김형동 — 폴리뉴스 Polinews",
-    "[신규] [폴리Shorts] 한동훈, 이준석도 모아서 소연대를 만들어야 된다 #정국인터뷰 #김형동 — 폴리뉴스 Polinews",
-    "[신규] 김종민 의원, 세종시 1인·중장년 관련 창업센터 2개 유치 환영 — 시민행정신문",
-    "[신규] 과학기술정보통신부, 모두의 AI, 이제 시작합니다. — 시민행정신문"
+    "신규 39건, 실패 0건, 14초",
+    "[신규] 100개 장면서 의미를 발견하다…신간 '멈춰 읽는 오뒷세이아' — 연합뉴스",
+    "[신규] 고전학자 이준석 해설서 출간…100개 장면 짚어 — 재경일보",
+    "[신규] 개인정보보호위원회, '내 개인정보, 내가 확인하고 관리한다!' 개인정보위, '마이데이터 CHECK DAY' 추진 — 시민행정신문",
+    "[신규] 방위사업청, 국내 최초 '10km급 무선 양자암호통신' 야외 실증 성공 — 시민행정신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 49731119359,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49731119359",
-  "request_id": "cron-202612160600",
+  "run_id": 49759134551,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49759134551",
+  "request_id": "cron-202612160900",
   "trigger": "schedule",
-  "started_at": "2026-12-16T15:01:31+09:00",
-  "duration_sec": 13,
+  "started_at": "2026-12-16T18:01:24+09:00",
+  "duration_sec": 14,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 123건"
+      "summary": "검색어 5개에서 130건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 96건 (신규 21건) · 시민행정신문 15건, 뉴시스 5건, 폴리뉴스 Polinews 4건"
+      "summary": "오늘 135건 (신규 39건) · 시민행정신문 28건, 뉴시스 7건, 폴리뉴스 Polinews 6건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-16T15:01:45+09:00"
+  "updated_at": "2026-12-16T18:01:39+09:00"
 }
