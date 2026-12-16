@@ -3,38 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 3건, 실패 0건, 13초",
+  "summary": "신규 7건, 실패 0건, 17초",
   "counts": {
-    "new": 3,
+    "new": 7,
     "failed": 0,
-    "total": 8247
+    "total": 8254
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 3건, 실패 0건, 13초",
-    "[신규] 이준석, 정규직 대신 택한 테크볼… 족구장 옆에서 쓴 금빛 기적 — www.sidae.com",
-    "[신규] 보수야권, 간만에 뭉쳤다 — 머니투데이",
-    "[신규] 한동훈, 2년 만에 두 자릿수 지지율…김·장의 더블스코어 — 뉴스통"
+    "신규 7건, 실패 0건, 17초",
+    "[신규] 겨울 장마에 곶감마다 '곰팡이'‥\"다 버렸어요\" — MBC 뉴스",
+    "[신규] [오늘의 국회일정] 국회의장·상임위·세미나·기자회견·주요 정당 - 12월 16일 — 뉴스핌",
+    "[신규] '曺탄핵 반대전'서 흩어진 張·吳·韓…각개전투하며 주도권 경쟁 나서 — 경북신문",
+    "[신규] 한준호 행정안전부 장관, 공식 업무 개시···국민의힘 \"한준호 씨\" 맹비판 — 한국NGO신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 49646282821,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49646282821",
-  "request_id": "cron-202612152100",
+  "run_id": 49679309602,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49679309602",
+  "request_id": "cron-202612160000",
   "trigger": "schedule",
-  "started_at": "2026-12-16T06:01:29+09:00",
-  "duration_sec": 13,
+  "started_at": "2026-12-16T09:01:33+09:00",
+  "duration_sec": 17,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 176건"
+      "summary": "검색어 5개에서 167건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 41건 (신규 3건) · 시민행정신문 5건, 노컷뉴스 3건, 뉴시스 3건"
+      "summary": "오늘 48건 (신규 7건) · 시민행정신문 5건, 노컷뉴스 3건, 뉴시스 3건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-16T06:01:42+09:00"
+  "updated_at": "2026-12-16T09:01:51+09:00"
 }
