@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 27건, 실패 0건, 18초",
+  "summary": "신규 21건, 실패 0건, 13초",
   "counts": {
-    "new": 27,
+    "new": 21,
     "failed": 0,
-    "total": 8281
+    "total": 8302
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 27건, 실패 0건, 18초",
-    "[신규] [심층분석] 주호영 전 국회부의장, “장동혁 조기 전당대회, 한동훈 이준석 아우르는 보수 통합” 주장 — 에브리뉴스 EveryNews",
-    "[신규] 조국·이준석·윤미향·박원순·한준호⋯거대양당, 청년층 이탈 자초 — 국민일보",
-    "[신규] 오세훈, 21.0% 차기 독주…서울·충청·TK·PK 1위 [여론 돋보기] — 이데일리",
-    "[신규] 갈등 조장하는 수원 군공항 이전 특별법 대응 본격화 — 시민행정신문"
+    "신규 21건, 실패 0건, 13초",
+    "[신규] [폴리Shorts] 경북 중심으로는 우리동네 이준석을 택하자 할 것 #정국인터뷰 #김형동 — 폴리뉴스 Polinews",
+    "[신규] [폴리Shorts] 한동훈, 이준석도 모아서 소연대를 만들어야 된다 #정국인터뷰 #김형동 — 폴리뉴스 Polinews",
+    "[신규] 김종민 의원, 세종시 1인·중장년 관련 창업센터 2개 유치 환영 — 시민행정신문",
+    "[신규] 과학기술정보통신부, 모두의 AI, 이제 시작합니다. — 시민행정신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 49706351904,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49706351904",
-  "request_id": "cron-202612160300",
+  "run_id": 49731119359,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49731119359",
+  "request_id": "cron-202612160600",
   "trigger": "schedule",
-  "started_at": "2026-12-16T12:01:29+09:00",
-  "duration_sec": 18,
+  "started_at": "2026-12-16T15:01:31+09:00",
+  "duration_sec": 13,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 152건"
+      "summary": "검색어 5개에서 123건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 75건 (신규 27건) · 시민행정신문 9건, 노컷뉴스 3건, 뉴시스 3건"
+      "summary": "오늘 96건 (신규 21건) · 시민행정신문 15건, 뉴시스 5건, 폴리뉴스 Polinews 4건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-16T12:01:47+09:00"
+  "updated_at": "2026-12-16T15:01:45+09:00"
 }
