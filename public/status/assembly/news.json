@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 39건, 실패 0건, 14초",
+  "summary": "신규 26건, 실패 0건, 15초",
   "counts": {
-    "new": 39,
+    "new": 26,
     "failed": 0,
-    "total": 8341
+    "total": 8367
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 39건, 실패 0건, 14초",
-    "[신규] 100개 장면서 의미를 발견하다…신간 '멈춰 읽는 오뒷세이아' — 연합뉴스",
-    "[신규] 고전학자 이준석 해설서 출간…100개 장면 짚어 — 재경일보",
-    "[신규] 개인정보보호위원회, '내 개인정보, 내가 확인하고 관리한다!' 개인정보위, '마이데이터 CHECK DAY' 추진 — 시민행정신문",
-    "[신규] 방위사업청, 국내 최초 '10km급 무선 양자암호통신' 야외 실증 성공 — 시민행정신문"
+    "신규 26건, 실패 0건, 15초",
+    "[신규] 남부지방산림청, 겨울철 한랭질환 예방수칙 공유 및 안전한 산림사업장 조성 — 시민행정신문",
+    "[신규] 방미통위, 연계편성 시청자 피해 예방 및 사업자 자율규제를 강화한다 — 외교저널",
+    "[신규] 시민 불편 키운 ‘마라톤’…내년 코스 변경 검토 — KBS 뉴스",
+    "[신규] 제주도, 제주4·3 80주년 준비 첫발… 핵심 정책과제 발굴 — 외교저널"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 49759134551,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49759134551",
-  "request_id": "cron-202612160900",
+  "run_id": 49791623571,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49791623571",
+  "request_id": "cron-202612161200",
   "trigger": "schedule",
-  "started_at": "2026-12-16T18:01:24+09:00",
-  "duration_sec": 14,
+  "started_at": "2026-12-16T21:01:22+09:00",
+  "duration_sec": 15,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 130건"
+      "summary": "검색어 5개에서 145건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 135건 (신규 39건) · 시민행정신문 28건, 뉴시스 7건, 폴리뉴스 Polinews 6건"
+      "summary": "오늘 161건 (신규 26건) · 시민행정신문 35건, 외교저널 8건, 뉴시스 7건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-16T18:01:39+09:00"
+  "updated_at": "2026-12-16T21:01:38+09:00"
 }
