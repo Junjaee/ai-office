@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 7건, 실패 0건, 17초",
+  "summary": "신규 27건, 실패 0건, 18초",
   "counts": {
-    "new": 7,
+    "new": 27,
     "failed": 0,
-    "total": 8254
+    "total": 8281
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 7건, 실패 0건, 17초",
-    "[신규] 겨울 장마에 곶감마다 '곰팡이'‥\"다 버렸어요\" — MBC 뉴스",
-    "[신규] [오늘의 국회일정] 국회의장·상임위·세미나·기자회견·주요 정당 - 12월 16일 — 뉴스핌",
-    "[신규] '曺탄핵 반대전'서 흩어진 張·吳·韓…각개전투하며 주도권 경쟁 나서 — 경북신문",
-    "[신규] 한준호 행정안전부 장관, 공식 업무 개시···국민의힘 \"한준호 씨\" 맹비판 — 한국NGO신문"
+    "신규 27건, 실패 0건, 18초",
+    "[신규] [심층분석] 주호영 전 국회부의장, “장동혁 조기 전당대회, 한동훈 이준석 아우르는 보수 통합” 주장 — 에브리뉴스 EveryNews",
+    "[신규] 조국·이준석·윤미향·박원순·한준호⋯거대양당, 청년층 이탈 자초 — 국민일보",
+    "[신규] 오세훈, 21.0% 차기 독주…서울·충청·TK·PK 1위 [여론 돋보기] — 이데일리",
+    "[신규] 갈등 조장하는 수원 군공항 이전 특별법 대응 본격화 — 시민행정신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 49679309602,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49679309602",
-  "request_id": "cron-202612160000",
+  "run_id": 49706351904,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49706351904",
+  "request_id": "cron-202612160300",
   "trigger": "schedule",
-  "started_at": "2026-12-16T09:01:33+09:00",
-  "duration_sec": 17,
+  "started_at": "2026-12-16T12:01:29+09:00",
+  "duration_sec": 18,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 167건"
+      "summary": "검색어 5개에서 152건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 48건 (신규 7건) · 시민행정신문 5건, 노컷뉴스 3건, 뉴시스 3건"
+      "summary": "오늘 75건 (신규 27건) · 시민행정신문 9건, 노컷뉴스 3건, 뉴시스 3건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-16T09:01:51+09:00"
+  "updated_at": "2026-12-16T12:01:47+09:00"
 }
