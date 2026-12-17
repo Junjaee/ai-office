@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 26건, 실패 0건, 18초",
+  "summary": "신규 32건, 실패 0건, 15초",
   "counts": {
-    "new": 26,
+    "new": 32,
     "failed": 0,
-    "total": 8418
+    "total": 8450
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 26건, 실패 0건, 18초",
-    "[신규] 오세훈 “권력 굴종 AI 용납 못 해”… 이준석 “대답을 피하는 ‘모두의 AI’, 다시 찾지 않는다” — 천지일보",
-    "[신규] 행정안전부, 아이 맡길 곳이 고민이라면? 온동네돌봄 서비스 — 시민행정신문",
-    "[신규] KBO, 전국 소년원 티볼세트 후원 기증식 진행 — 시민행정신문",
-    "[신규] 김정철 전 최고위원 \"오늘 개혁신당을 떠난다\" — 뉴스1"
+    "신규 32건, 실패 0건, 15초",
+    "[신규] [정국진단] 이준석 \"'모두의 AI'는 남미 좌파식 '수입 대체' 전략…또 다른 갈라파고스 만들 것\" — 뉴스핌",
+    "[신규] 목포 온누리교회, 원산동에 연말 후원금 160만 원 기탁 — 호남타임즈",
+    "[신규] 방송미디어통신위원회, 휴대전화 유통시장 건전하게 경쟁하고 이용자의 권익을 보호한다 — 시민행정신문",
+    "[신규] 한미 국방장관회담 공동발표문 — 외교저널"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 49988305669,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49988305669",
-  "request_id": "cron-202612170600",
+  "run_id": 50015873595,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50015873595",
+  "request_id": "cron-202612170900",
   "trigger": "schedule",
-  "started_at": "2026-12-17T15:01:30+09:00",
-  "duration_sec": 18,
+  "started_at": "2026-12-17T18:01:31+09:00",
+  "duration_sec": 15,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 148건"
+      "summary": "검색어 5개에서 137건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 107건 (신규 26건) · 데일리안 24건, 시민행정신문 13건, 뉴시스 6건"
+      "summary": "오늘 139건 (신규 32건) · 데일리안 25건, 시민행정신문 18건, 뉴시스 7건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-17T15:01:49+09:00"
+  "updated_at": "2026-12-17T18:01:47+09:00"
 }
