@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 32건, 실패 0건, 15초",
+  "summary": "신규 19건, 실패 0건, 21초",
   "counts": {
-    "new": 32,
+    "new": 19,
     "failed": 0,
-    "total": 8450
+    "total": 8469
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 32건, 실패 0건, 15초",
-    "[신규] [정국진단] 이준석 \"'모두의 AI'는 남미 좌파식 '수입 대체' 전략…또 다른 갈라파고스 만들 것\" — 뉴스핌",
-    "[신규] 목포 온누리교회, 원산동에 연말 후원금 160만 원 기탁 — 호남타임즈",
-    "[신규] 방송미디어통신위원회, 휴대전화 유통시장 건전하게 경쟁하고 이용자의 권익을 보호한다 — 시민행정신문",
-    "[신규] 한미 국방장관회담 공동발표문 — 외교저널"
+    "신규 19건, 실패 0건, 21초",
+    "[신규] 이재명, 오늘 제주 방문…‘단일화 변수’ 김문수-이준석, 수도권 공략 — JTBC",
+    "[신규] 국민의힘, 조희대 탄핵 기각 촉구…범보수 연대 놓고 당내 갈등 — www.kyongbuk.co.kr",
+    "[신규] \"내려와\" 야유에…윤상현 \"보수대통합은 시대적 사명\" — 조선일보",
+    "[신규] 밖에선 단식 투쟁, 안에선 탈당 진통… 개혁신당의 힘겨운 홀로서기 — 시사위크"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 50015873595,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50015873595",
-  "request_id": "cron-202612170900",
+  "run_id": 50047882398,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50047882398",
+  "request_id": "cron-202612171200",
   "trigger": "schedule",
-  "started_at": "2026-12-17T18:01:31+09:00",
-  "duration_sec": 15,
+  "started_at": "2026-12-17T21:01:25+09:00",
+  "duration_sec": 21,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 137건"
+      "summary": "검색어 5개에서 151건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 139건 (신규 32건) · 데일리안 25건, 시민행정신문 18건, 뉴시스 7건"
+      "summary": "오늘 158건 (신규 19건) · 데일리안 25건, 시민행정신문 18건, 뉴시스 7건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-17T18:01:47+09:00"
+  "updated_at": "2026-12-17T21:01:47+09:00"
 }
