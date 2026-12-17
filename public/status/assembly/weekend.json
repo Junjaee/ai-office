@@ -3,30 +3,31 @@
   "dept": "partner",
   "ok": true,
   "running": false,
-  "summary": "주말 일정 3건, 전송 1건, 2초",
+  "summary": "주말 일정 5건, 전송 1건, 2초",
   "counts": {
-    "events": 3,
+    "events": 5,
     "sent": 1
   },
   "next_run": "매주 목 17:00",
   "log": [
-    "주말 일정 3건, 전송 1건, 2초",
-    "[12/12] 기타 일정",
-    "[12/12] 회의 일정",
-    "[12/12] 기타 일정"
+    "주말 일정 5건, 전송 1건, 2초",
+    "[12/19] 결혼식 일정",
+    "[12/19] 동탄 입시설명회 @ 경기 화성시 동탄구 동탄대로8길 36, 화성시동탄노인복지관",
+    "[12/19] 기타 일정",
+    "[12/19] 화성동탄모범운전자회 연말 송년회 @ 경기 오산시 독산성로449번길 43, 백년갈비 양평해장국 오산세교점"
   ],
   "link": "",
-  "run_id": 48500644793,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/48500644793",
-  "request_id": "cron-202612100800",
+  "run_id": 50005865029,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50005865029",
+  "request_id": "cron-202612170800",
   "trigger": "schedule",
-  "started_at": "2026-12-10T17:01:22+09:00",
+  "started_at": "2026-12-17T17:01:24+09:00",
   "duration_sec": 2,
   "tasks": [
     {
       "id": "fetch",
       "status": "done",
-      "summary": "토 3건 · 일 0건"
+      "summary": "토 5건 · 일 0건"
     },
     {
       "id": "send",
@@ -35,5 +36,5 @@
     }
   ],
   "id": "weekend",
-  "updated_at": "2026-12-10T17:01:25+09:00"
+  "updated_at": "2026-12-17T17:01:27+09:00"
 }
