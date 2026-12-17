@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 14건, 실패 0건, 18초",
+  "summary": "신규 6건, 실패 0건, 16초",
   "counts": {
-    "new": 14,
+    "new": 6,
     "failed": 0,
-    "total": 8400
+    "total": 8406
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 14건, 실패 0건, 18초",
-    "[신규] 식품의약품안전처, 알레르기 유발물질 미표시 체중조절용 조제식품 회수 조치 — 시민행정신문",
-    "[신규] 김정철, 개혁신당 탈당…“신념 지키기 위한 선택” [정치오늘] — 시사오늘",
-    "[신규] 제주 마을여행 ‘카름스테이’2026년 한국관광의 별 선정 — 외교저널",
-    "[신규] 제주도, 우박 피해 감귤농가에 힘 보탠다 — 외교저널"
+    "신규 6건, 실패 0건, 16초",
+    "[신규] 개혁신당, 이기인 비대위원장 단식 만류… \"더 큰 투쟁 이어가야\" — 한국사회복지저널",
+    "[신규] 국토교통부, 택시 노사와 상생협약 맺고 자율주행차 3천대 달린다 — 시민행정신문",
+    "[신규] 개혁신당 \"헌재 앞 릴레이 1인 시위 전개…조희대 대법원장 탄핵 부당성 알릴 것\" — 한국사회복지저널",
+    "[신규] ‘8일차 단식’ 이기인 \"국힘, 사법부 지키는 ‘빅텐트’ 만들자\"…공동투쟁위 등 제안 — JTBC"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 50082713221,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50082713221",
-  "request_id": "cron-202612171500",
+  "run_id": 50120707175,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50120707175",
+  "request_id": "cron-202612171800",
   "trigger": "schedule",
-  "started_at": "2026-12-18T00:01:29+09:00",
-  "duration_sec": 18,
+  "started_at": "2026-12-18T03:01:16+09:00",
+  "duration_sec": 16,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 159건"
+      "summary": "검색어 5개에서 165건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 14건 (신규 14건) · 시민행정신문 5건, 외교저널 2건, KBS 뉴스 1건"
+      "summary": "오늘 20건 (신규 6건) · 시민행정신문 6건, 외교저널 2건, 조선일보 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-18T00:01:48+09:00"
+  "updated_at": "2026-12-18T03:01:34+09:00"
 }
