@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 42건, 실패 0건, 11초",
+  "summary": "신규 26건, 실패 0건, 18초",
   "counts": {
-    "new": 42,
+    "new": 26,
     "failed": 0,
-    "total": 8392
+    "total": 8418
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 42건, 실패 0건, 11초",
-    "[신규] [돌비뉴스] 이준석 \"권영세, 홍준표 인성 운운…황당하다\" — JTBC",
-    "[신규] 김정철, 개혁신당 탈당 “이제 조금 다른 길 걷는다”…경기남부 전략 '흔들' — 전자신문",
-    "[신규] 주철현 의원, “수산분야 외국인근로자 제도개선” 국회토론회 개최 — 시민행정신문",
-    "[신규] 문금주 의원, 2026년 더불어민주당 국정감사 우수의원 3년 연속 선정… 농산어촌 실질 소득·생존권 보장 주력 — 시민행정신문"
+    "신규 26건, 실패 0건, 18초",
+    "[신규] 오세훈 “권력 굴종 AI 용납 못 해”… 이준석 “대답을 피하는 ‘모두의 AI’, 다시 찾지 않는다” — 천지일보",
+    "[신규] 행정안전부, 아이 맡길 곳이 고민이라면? 온동네돌봄 서비스 — 시민행정신문",
+    "[신규] KBO, 전국 소년원 티볼세트 후원 기증식 진행 — 시민행정신문",
+    "[신규] 김정철 전 최고위원 \"오늘 개혁신당을 떠난다\" — 뉴스1"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 49964014406,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49964014406",
-  "request_id": "cron-202612170300",
+  "run_id": 49988305669,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49988305669",
+  "request_id": "cron-202612170600",
   "trigger": "schedule",
-  "started_at": "2026-12-17T12:01:26+09:00",
-  "duration_sec": 11,
+  "started_at": "2026-12-17T15:01:30+09:00",
+  "duration_sec": 18,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 159건"
+      "summary": "검색어 5개에서 148건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 81건 (신규 42건) · 데일리안 21건, 시민행정신문 11건, 뉴시스 3건"
+      "summary": "오늘 107건 (신규 26건) · 데일리안 24건, 시민행정신문 13건, 뉴시스 6건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-17T12:01:38+09:00"
+  "updated_at": "2026-12-17T15:01:49+09:00"
 }
