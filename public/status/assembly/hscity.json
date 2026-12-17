@@ -3,37 +3,39 @@
   "dept": "review",
   "ok": true,
   "running": false,
-  "summary": "신규 1건, 전송 1건, 실패 0건, 1.7분",
+  "summary": "신규 6건, 전송 4건, 실패 0건, 2.4분",
   "counts": {
-    "new": 1,
-    "sent": 1,
+    "new": 6,
+    "sent": 4,
     "failed": 0
   },
   "next_run": "매일 09:00",
   "log": [
-    "신규 1건, 전송 1건, 실패 0건, 1.7분",
-    "[첨부실패] 고시 제2026_981호 대지조성사업계획변경(3차) 승인 고시문[동탄(2) BD3블록].hwpx: ConnectTimeout",
-    "[신규] [고시] 대지조성사업계획변경(3차)승인 고시[동탄(2) BD3블록]"
+    "신규 6건, 전송 4건, 실패 0건, 2.4분",
+    "[첨부실패] 동탄구 공고 635호 위치도 (영천동 726).hwpx: SSLError",
+    "[신규] [일반공고] 녹지 내 불법경작 및 무단적치에 따른 원상회복 명령 공시(영천동 726)",
+    "[신규] [일반공고] \"주정차위반 과태료 고지서 반송분 공시송달 공고의뢰(2026년 07월 압",
+    "[첨부실패] 붙임3 (정정)사업수행능력 평가기준 및 작성지침.hwpx: SSLError"
   ],
   "link": "",
-  "run_id": 49679317331,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49679317331",
-  "request_id": "cron-202612160000",
+  "run_id": 49937142358,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49937142358",
+  "request_id": "cron-202612170000",
   "trigger": "schedule",
-  "started_at": "2026-12-16T09:01:26+09:00",
-  "duration_sec": 101,
+  "started_at": "2026-12-17T09:01:32+09:00",
+  "duration_sec": 145,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "신규 1건, 첨부 1건"
+      "summary": "신규 6건, 첨부 15건"
     },
     {
       "id": "notify",
       "status": "done",
-      "summary": "1건 발송, 무음 0건"
+      "summary": "4건 발송, 무음 2건"
     }
   ],
   "id": "hscity",
-  "updated_at": "2026-12-16T09:03:08+09:00"
+  "updated_at": "2026-12-17T09:03:58+09:00"
 }
