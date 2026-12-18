@@ -17,11 +17,11 @@
     "[추가] 2026년 12월 1건"
   ],
   "link": "https://docs.google.com/spreadsheets/d/1A36RI04614y4ZPGE01gRVy_aIIoblg1XPVErcfNtzkg/edit",
-  "run_id": 50294104249,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50294104249",
-  "request_id": "cron-202612181220",
+  "run_id": 50295863480,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50295863480",
+  "request_id": "cron-202612181231",
   "trigger": "schedule",
-  "started_at": "2026-12-18T21:21:24+09:00",
+  "started_at": "2026-12-18T21:32:34+09:00",
   "duration_sec": 2,
   "tasks": [
     {
@@ -36,5 +36,5 @@
     }
   ],
   "id": "ledger",
-  "updated_at": "2026-12-18T21:21:27+09:00"
+  "updated_at": "2026-12-18T21:32:37+09:00"
 }
