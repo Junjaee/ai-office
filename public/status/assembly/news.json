@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": false,
+  "ok": true,
   "running": false,
-  "summary": "신규 11건, 실패 1건, 18초",
+  "summary": "신규 12건, 실패 0건, 9초",
   "counts": {
-    "new": 11,
-    "failed": 1,
-    "total": 8463
+    "new": 12,
+    "failed": 0,
+    "total": 8475
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 11건, 실패 1건, 18초",
-    "[신규] 이준석 (전직) 이사 — 스카이데일리",
-    "[신규] 이준석, UN특별보고관에 '曺탄핵 우려' 서한…박상용 면직도 지적 — 노컷뉴스",
-    "[신규] Sh수협은행, 한일병원 주거래은행 업무협약 — 뉴스후플러스",
-    "[신규] 국방부장관, 美 태평양사령부 방문 — 외교저널"
+    "신규 12건, 실패 0건, 9초",
+    "[신규] [단독] \"이준석 성접대는 사실…박근혜 시계 1세트 보관\" — JTBC",
+    "[신규] Sh수협은행, 한일병원과 주거래은행 협약 — 뉴스포스트",
+    "[신규] 김문수 \"GTX 원조는 나\"…‘차별화’ 내세우며 수도권 유세 — JTBC",
+    "[신규] [이슈] 국힘·개혁·한동훈, 탄핵 반대 한목소리에도 각자 행보…야권 공동전선 형성될까 — 폴리뉴스 Polinews"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 50355677473,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50355677473",
-  "request_id": "cron-202612181800",
+  "run_id": 50387424851,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50387424851",
+  "request_id": "cron-202612182100",
   "trigger": "schedule",
-  "started_at": "2026-12-19T03:01:31+09:00",
-  "duration_sec": 18,
+  "started_at": "2026-12-19T06:01:32+09:00",
+  "duration_sec": 9,
   "tasks": [
     {
       "id": "collect",
-      "status": "error",
-      "summary": "검색어 5개에서 119건, 실패 1개"
+      "status": "done",
+      "summary": "검색어 5개에서 161건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 23건 (신규 11건) · 시민행정신문 2건, 자치의정브리핑 2건, JTBC 1건"
+      "summary": "오늘 35건 (신규 12건) · JTBC 3건, 뉴스1 2건, 시민행정신문 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-19T03:01:50+09:00"
+  "updated_at": "2026-12-19T06:01:41+09:00"
 }
