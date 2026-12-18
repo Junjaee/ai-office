@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": true,
+  "ok": false,
   "running": false,
-  "summary": "신규 12건, 실패 0건, 11초",
+  "summary": "신규 11건, 실패 1건, 18초",
   "counts": {
-    "new": 12,
-    "failed": 0,
-    "total": 8452
+    "new": 11,
+    "failed": 1,
+    "total": 8463
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 12건, 실패 0건, 11초",
-    "[신규] 한성숙 국무총리, 동남권 초광역 협력 현장 간담회 개최 — 시민행정신문",
-    "[신규] [금융계 동향] Sh수협은행·BNK경남은행·새마을금고 — 민주신문",
-    "[신규] 박정현 의원, 더불어민주당 국정감사 우수의원 3년 연속 선정 — 시민행정신문",
-    "[신규] 이 대통령 지지율 31%⋯취임 후 ‘최저’ — 일요시사"
+    "신규 11건, 실패 1건, 18초",
+    "[신규] 이준석 (전직) 이사 — 스카이데일리",
+    "[신규] 이준석, UN특별보고관에 '曺탄핵 우려' 서한…박상용 면직도 지적 — 노컷뉴스",
+    "[신규] Sh수협은행, 한일병원 주거래은행 업무협약 — 뉴스후플러스",
+    "[신규] 국방부장관, 美 태평양사령부 방문 — 외교저널"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 50321539193,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50321539193",
-  "request_id": "cron-202612181500",
+  "run_id": 50355677473,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50355677473",
+  "request_id": "cron-202612181800",
   "trigger": "schedule",
-  "started_at": "2026-12-19T00:01:34+09:00",
-  "duration_sec": 11,
+  "started_at": "2026-12-19T03:01:31+09:00",
+  "duration_sec": 18,
   "tasks": [
     {
       "id": "collect",
-      "status": "done",
-      "summary": "검색어 5개에서 156건"
+      "status": "error",
+      "summary": "검색어 5개에서 119건, 실패 1개"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 12건 (신규 12건) · 시민행정신문 2건, 자치의정브리핑 2건, JTBC 1건"
+      "summary": "오늘 23건 (신규 11건) · 시민행정신문 2건, 자치의정브리핑 2건, JTBC 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-19T00:01:46+09:00"
+  "updated_at": "2026-12-19T03:01:50+09:00"
 }
