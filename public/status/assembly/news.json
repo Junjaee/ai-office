@@ -1,41 +1,22 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": true,
+  "ok": false,
   "running": false,
-  "summary": "신규 6건, 실패 0건, 13초",
-  "counts": {
-    "new": 6,
-    "failed": 0,
-    "total": 8415
-  },
+  "summary": "뉴스 목록을 받아오지 못했어요",
+  "counts": {},
   "next_run": "3시간마다",
   "log": [
-    "신규 6건, 실패 0건, 13초",
-    "[신규] 주한외국기업연합회(KOFA), 숙명여대와 산학협력 업무협약 체결 — 외교저널",
-    "[신규] 기후에너지환경부, 건설폐기물 재활용 확대… 건설폐기물법 하위법령 개정안 입법예고 — 시민행정신문",
-    "[신규] 차지호 의원, 국정감사 우수의원 3년 연속 선정 — 시민행정신문",
-    "[신규] 전진숙 의원, 3년 연속 더불어민주당 국정감사 우수의원 선정 — 시민행정신문"
+    "뉴스 목록을 받아오지 못했어요",
+    "RuntimeError: [실패] 이준석: 뉴스 요청 실패: '이준석' 기사 목록을 받지 못했습니다 (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%9D%B4%EC%A4%80%EC%84%9D%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko)"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 50188372399,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50188372399",
-  "request_id": "cron-202612180000",
+  "run_id": 50213818079,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50213818079",
+  "request_id": "cron-202612180300",
   "trigger": "schedule",
-  "started_at": "2026-12-18T09:01:49+09:00",
-  "duration_sec": 13,
-  "tasks": [
-    {
-      "id": "collect",
-      "status": "done",
-      "summary": "검색어 5개에서 149건"
-    },
-    {
-      "id": "digest",
-      "status": "done",
-      "summary": "오늘 29건 (신규 6건) · 시민행정신문 10건, 외교저널 3건, 조선일보 2건"
-    }
-  ],
+  "started_at": "2026-12-18T12:01:53+09:00",
+  "duration_sec": 109,
   "id": "news",
-  "updated_at": "2026-12-18T09:02:03+09:00"
+  "updated_at": "2026-12-18T12:03:42+09:00"
 }
