@@ -3,39 +3,39 @@
   "dept": "review",
   "ok": true,
   "running": false,
-  "summary": "신규 6건, 전송 4건, 실패 0건, 2.4분",
+  "summary": "신규 5건, 전송 4건, 실패 0건, 1.5분",
   "counts": {
-    "new": 6,
+    "new": 5,
     "sent": 4,
     "failed": 0
   },
   "next_run": "매일 09:00",
   "log": [
-    "신규 6건, 전송 4건, 실패 0건, 2.4분",
-    "[첨부실패] 동탄구 공고 635호 위치도 (영천동 726).hwpx: SSLError",
-    "[신규] [일반공고] 녹지 내 불법경작 및 무단적치에 따른 원상회복 명령 공시(영천동 726)",
-    "[신규] [일반공고] \"주정차위반 과태료 고지서 반송분 공시송달 공고의뢰(2026년 07월 압",
-    "[첨부실패] 붙임3 (정정)사업수행능력 평가기준 및 작성지침.hwpx: SSLError"
+    "신규 5건, 전송 4건, 실패 0건, 1.5분",
+    "[신규] [일반공고] 도시계획시설(근린공원)사업 공사완료 공고 - 목동공원",
+    "[신규] [일반공고] 도시계획시설(근린공원)사업 공사완료 공고 - 목동공원",
+    "[신규] [일반공고] 도시계획시설(근린공원)사업 공사완료 공고 - 신리천공원",
+    "[신규] [일반공고] 도시계획시설(근린공원)사업 공사완료 공고 - 신리천공원"
   ],
   "link": "",
-  "run_id": 49937142358,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/49937142358",
-  "request_id": "cron-202612170000",
+  "run_id": 50188379824,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50188379824",
+  "request_id": "cron-202612180000",
   "trigger": "schedule",
-  "started_at": "2026-12-17T09:01:32+09:00",
-  "duration_sec": 145,
+  "started_at": "2026-12-18T09:01:39+09:00",
+  "duration_sec": 88,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "신규 6건, 첨부 15건"
+      "summary": "신규 5건, 첨부 5건"
     },
     {
       "id": "notify",
       "status": "done",
-      "summary": "4건 발송, 무음 2건"
+      "summary": "4건 발송, 무음 1건"
     }
   ],
   "id": "hscity",
-  "updated_at": "2026-12-17T09:03:58+09:00"
+  "updated_at": "2026-12-18T09:03:09+09:00"
 }
