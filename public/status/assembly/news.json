@@ -1,22 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": false,
+  "ok": true,
   "running": false,
-  "summary": "뉴스 목록을 받아오지 못했어요",
-  "counts": {},
+  "summary": "신규 61건, 실패 0건, 19초",
+  "counts": {
+    "new": 61,
+    "failed": 0,
+    "total": 8476
+  },
   "next_run": "3시간마다",
   "log": [
-    "뉴스 목록을 받아오지 못했어요",
-    "RuntimeError: [실패] 이준석: 뉴스 요청 실패: '이준석' 기사 목록을 받지 못했습니다 (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%9D%B4%EC%A4%80%EC%84%9D%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko)"
+    "신규 61건, 실패 0건, 19초",
+    "[신규] 이준석, 유엔 특별보고관에 서한…“대법원장 탄핵 심판 절차 주시해 달라” — KBS 뉴스",
+    "[신규] 이준석, 유엔 특별보고관에 서한…대법원장 탄핵·검찰 징계 “지속 주시” — 경기일보",
+    "[신규] 이준석, 유엔에 ‘曺탄핵 우려’ 서한…“헌재 심판 절차 주시해 달라” — 시사저널",
+    "[신규] [속보] 이준석 “조희대 대법원장 탄핵심판 주시해달라”…유엔 특별보고관에 서한 — 강원일보"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 50213818079,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50213818079",
-  "request_id": "cron-202612180300",
+  "run_id": 50236563914,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50236563914",
+  "request_id": "cron-202612180600",
   "trigger": "schedule",
-  "started_at": "2026-12-18T12:01:53+09:00",
-  "duration_sec": 109,
+  "started_at": "2026-12-18T15:01:31+09:00",
+  "duration_sec": 19,
+  "tasks": [
+    {
+      "id": "collect",
+      "status": "done",
+      "summary": "검색어 5개에서 133건"
+    },
+    {
+      "id": "digest",
+      "status": "done",
+      "summary": "오늘 90건 (신규 61건) · 시민행정신문 11건, 한국사회복지저널 8건, KBS 뉴스 3건"
+    }
+  ],
   "id": "news",
-  "updated_at": "2026-12-18T12:03:42+09:00"
+  "updated_at": "2026-12-18T15:01:51+09:00"
 }
