@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": true,
+  "ok": false,
   "running": false,
-  "summary": "신규 33건, 실패 0건, 11초",
+  "summary": "신규 32건, 실패 1건, 17초",
   "counts": {
-    "new": 33,
-    "failed": 0,
-    "total": 8509
+    "new": 32,
+    "failed": 1,
+    "total": 8541
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 33건, 실패 0건, 11초",
-    "[신규] 이준석, 유엔에 서한…\"대법원장 탄핵·검사 징계 영향 주시해달라\" — 머니투데이",
-    "[신규] [돌비뉴스] \"이준석 단일화할 것\"…28일 주목한 허은아·김용남 — JTBC",
-    "[신규] 이준석, 유엔 특별보고관에 서한…대법원장 탄핵·박상용 면직 우려 전달 — 뉴스핌",
-    "[신규] 이준석, 유엔에 ‘조희대 탄핵 우려’ 서한…“사법부 독립성 주시해달라” — 매일경제"
+    "신규 32건, 실패 1건, 17초",
+    "[신규] 이준석 “조희대 대법원장 탄핵심판 주시해달라”…유엔 특별보고관에 서한 — 강원일보",
+    "[신규] 이준석, UN에 \"조희대 탄핵 심판 주시해 달라\" — OBS경인TV",
+    "[신규] 이준석, 유엔에 서한…“조희대 탄핵 심판, 주시해 달라” — 헤럴드경제",
+    "[신규] 오늘 대선후보 2차 TV토론…‘사회 분야’ 공약 놓고 진검승부 — JTBC"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 50262012204,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50262012204",
-  "request_id": "cron-202612180900",
+  "run_id": 50290896246,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50290896246",
+  "request_id": "cron-202612181200",
   "trigger": "schedule",
-  "started_at": "2026-12-18T18:01:25+09:00",
-  "duration_sec": 11,
+  "started_at": "2026-12-18T21:01:34+09:00",
+  "duration_sec": 17,
   "tasks": [
     {
       "id": "collect",
-      "status": "done",
-      "summary": "검색어 5개에서 145건"
+      "status": "error",
+      "summary": "검색어 5개에서 156건, 실패 1개"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 123건 (신규 33건) · 시민행정신문 11건, 뉴스1 8건, 한국사회복지저널 8건"
+      "summary": "오늘 155건 (신규 32건) · 시민행정신문 12건, 뉴스1 9건, 한국사회복지저널 8건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-18T18:01:37+09:00"
+  "updated_at": "2026-12-18T21:01:52+09:00"
 }
