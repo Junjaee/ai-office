@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 12건, 실패 0건, 9초",
+  "summary": "신규 4건, 실패 0건, 12초",
   "counts": {
-    "new": 12,
+    "new": 4,
     "failed": 0,
-    "total": 8475
+    "total": 8479
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 12건, 실패 0건, 9초",
-    "[신규] [단독] \"이준석 성접대는 사실…박근혜 시계 1세트 보관\" — JTBC",
-    "[신규] Sh수협은행, 한일병원과 주거래은행 협약 — 뉴스포스트",
-    "[신규] 김문수 \"GTX 원조는 나\"…‘차별화’ 내세우며 수도권 유세 — JTBC",
-    "[신규] [이슈] 국힘·개혁·한동훈, 탄핵 반대 한목소리에도 각자 행보…야권 공동전선 형성될까 — 폴리뉴스 Polinews"
+    "신규 4건, 실패 0건, 12초",
+    "[신규] 曺 탄핵 국제 여론전 나선 野…이준석은 유엔, 장동혁은 각국 대사에 서한 — 서울경제",
+    "[신규] 이준석, 유엔에 조희대 탄핵·박상용 면직 우려 전달…“사법·검찰 독립성 살펴달라”:중수청일보 — 중수청일보",
+    "[신규] 100개 장면으로 풀어낸 호메로스의 비밀 — 세계일보",
+    "[신규] 축제경비 줄이고 고용은 안정적으로…양명환 유성구 살림 해법 제시 — 충청일보"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 50387424851,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50387424851",
-  "request_id": "cron-202612182100",
+  "run_id": 50414752032,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50414752032",
+  "request_id": "cron-202612190000",
   "trigger": "schedule",
-  "started_at": "2026-12-19T06:01:32+09:00",
-  "duration_sec": 9,
+  "started_at": "2026-12-19T09:01:26+09:00",
+  "duration_sec": 12,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 161건"
+      "summary": "검색어 5개에서 159건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 35건 (신규 12건) · JTBC 3건, 뉴스1 2건, 시민행정신문 2건"
+      "summary": "오늘 39건 (신규 4건) · JTBC 3건, 뉴스1 2건, 시민행정신문 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-19T06:01:41+09:00"
+  "updated_at": "2026-12-19T09:01:39+09:00"
 }
