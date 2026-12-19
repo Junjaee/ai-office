@@ -3,39 +3,36 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 4건, 실패 0건, 11초",
+  "summary": "신규 1건, 실패 0건, 13초",
   "counts": {
-    "new": 4,
+    "new": 1,
     "failed": 0,
-    "total": 8397
+    "total": 8398
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 4건, 실패 0건, 11초",
-    "[신규] \"단일화 없다, 진짜 정권교체 만들 것\"…이준석, ‘대선 완주’ 피력 — JTBC",
-    "[신규] \"숨지 않고 달린 시간은 남는다\"…'테크볼 金' 이준석이 전한 도전의 메시지 — 뉴시스, 조선일보",
-    "[신규] 민주당도 국민의힘도 싫다…한동훈·이낙연발 중도우파 신당 생기나 — 신문고뉴스",
-    "[신규] 청주시의회 예결특위, 내년 세출예산 222억 여 원 삭감 — KBS 뉴스"
+    "신규 1건, 실패 0건, 13초",
+    "[신규] 한동훈과 이낙연계 시국선언 괴물독재 타도 — 뉴스줌"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 50520732475,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50520732475",
-  "request_id": "cron-202612191800",
+  "run_id": 50539148294,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50539148294",
+  "request_id": "cron-202612192100",
   "trigger": "schedule",
-  "started_at": "2026-12-20T03:01:32+09:00",
-  "duration_sec": 11,
+  "started_at": "2026-12-20T06:01:28+09:00",
+  "duration_sec": 13,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 30건"
+      "summary": "검색어 5개에서 29건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 4건 (신규 4건) · JTBC 1건, KBS 뉴스 1건, 뉴시스 1건"
+      "summary": "오늘 5건 (신규 1건) · JTBC 1건, KBS 뉴스 1건, 뉴스줌 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-20T03:01:43+09:00"
+  "updated_at": "2026-12-20T06:01:42+09:00"
 }
