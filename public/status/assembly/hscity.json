@@ -3,39 +3,35 @@
   "dept": "review",
   "ok": true,
   "running": false,
-  "summary": "신규 5건, 전송 4건, 실패 0건, 1.5분",
+  "summary": "신규 0건, 전송 0건, 실패 0건, 24초",
   "counts": {
-    "new": 5,
-    "sent": 4,
+    "new": 0,
+    "sent": 0,
     "failed": 0
   },
   "next_run": "매일 09:00",
   "log": [
-    "신규 5건, 전송 4건, 실패 0건, 1.5분",
-    "[신규] [일반공고] 도시계획시설(근린공원)사업 공사완료 공고 - 목동공원",
-    "[신규] [일반공고] 도시계획시설(근린공원)사업 공사완료 공고 - 목동공원",
-    "[신규] [일반공고] 도시계획시설(근린공원)사업 공사완료 공고 - 신리천공원",
-    "[신규] [일반공고] 도시계획시설(근린공원)사업 공사완료 공고 - 신리천공원"
+    "신규 0건, 전송 0건, 실패 0건, 24초"
   ],
   "link": "",
-  "run_id": 50188379824,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50188379824",
-  "request_id": "cron-202612180000",
+  "run_id": 50414757344,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50414757344",
+  "request_id": "cron-202612190000",
   "trigger": "schedule",
-  "started_at": "2026-12-18T09:01:39+09:00",
-  "duration_sec": 88,
+  "started_at": "2026-12-19T09:01:42+09:00",
+  "duration_sec": 24,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "신규 5건, 첨부 5건"
+      "summary": "신규 0건"
     },
     {
       "id": "notify",
       "status": "done",
-      "summary": "4건 발송, 무음 1건"
+      "summary": "0건 발송"
     }
   ],
   "id": "hscity",
-  "updated_at": "2026-12-18T09:03:09+09:00"
+  "updated_at": "2026-12-19T09:02:07+09:00"
 }
