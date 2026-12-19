@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 12건, 실패 0건, 21초",
+  "summary": "신규 14건, 실패 0건, 10초",
   "counts": {
-    "new": 12,
+    "new": 14,
     "failed": 0,
-    "total": 8504
+    "total": 8518
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 12건, 실패 0건, 21초",
-    "[신규] 2027 KBO 정규시즌 경기 일정 발표 — 시민행정신문",
-    "[신규] \"새만금 수변도시, 인공지능(AI) 특화 시범도시로 만든다\" — 시민행정신문",
-    "[신규] Sh수협은행, 한일병원 자금 관리 맡는다 — 파이낸셜뉴스",
-    "[신규] 수협은행, 한일병원 주거래은행 맡는다…맞춤형 금융 지원 — 아주경제"
+    "신규 14건, 실패 0건, 10초",
+    "[신규] [돌비뉴스] 대선 패배는 한동훈 탓? ‘일타강사’의 황당 분석 — JTBC",
+    "[신규] 제주도, ‘자살예방 우수 지방정부’국무총리 표창 수상 — 외교저널",
+    "[신규] 과학기술정보통신부「모두의 AI」, 국민적 관심과 참여 속에 첫걸음 — 시민행정신문",
+    "[신규] 한-페루, 10년 협력 로드맵 만든다…방산·AI·에너지 협력 확대 — 시민행정신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 50451898759,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50451898759",
-  "request_id": "cron-202612190600",
+  "run_id": 50468255966,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50468255966",
+  "request_id": "cron-202612190900",
   "trigger": "schedule",
-  "started_at": "2026-12-19T15:01:31+09:00",
-  "duration_sec": 21,
+  "started_at": "2026-12-19T18:01:31+09:00",
+  "duration_sec": 10,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 97건"
+      "summary": "검색어 5개에서 58건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 64건 (신규 12건) · 시민행정신문 4건, JTBC 3건, 한국사회복지저널 3건"
+      "summary": "오늘 78건 (신규 14건) · 시민행정신문 10건, JTBC 4건, 한국사회복지저널 3건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-19T15:01:53+09:00"
+  "updated_at": "2026-12-19T18:01:42+09:00"
 }
