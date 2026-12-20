@@ -22,11 +22,11 @@
     "지면 인터뷰 2건 중 저장 0건, 대기 2건"
   ],
   "link": "https://drive.google.com/drive/folders/1PVgzeaP9jFuxt_4IpcnvOt2gQneLtneF",
-  "run_id": 50564376140,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50564376140",
-  "request_id": "cron-202612200120",
+  "run_id": 50580258120,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50580258120",
+  "request_id": "cron-202612200420",
   "trigger": "schedule",
-  "started_at": "2026-12-20T10:21:44+09:00",
+  "started_at": "2026-12-20T13:21:31+09:00",
   "duration_sec": 5,
   "tasks": [
     {
@@ -56,5 +56,5 @@
     }
   ],
   "id": "broadcast",
-  "updated_at": "2026-12-20T10:21:50+09:00"
+  "updated_at": "2026-12-20T13:21:37+09:00"
 }
