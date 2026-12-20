@@ -1,41 +1,22 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": true,
+  "ok": false,
   "running": false,
-  "summary": "신규 5건, 실패 0건, 12초",
-  "counts": {
-    "new": 5,
-    "failed": 0,
-    "total": 8330
-  },
+  "summary": "뉴스 목록을 받아오지 못했어요",
+  "counts": {},
   "next_run": "3시간마다",
   "log": [
-    "신규 5건, 실패 0건, 12초",
-    "[신규] 3040 전투적 자유우파 국힘 대변인들,《청년 지지 정당》변모의 1등 공신 — 뉴데일리",
-    "[신규] 자연과 사람이 어우러지는 생태여행, 경남 고성과 전북 부안 생태관광지역 신규 지정 — 시민행정신문",
-    "[신규] 한동훈, 이낙연과의 연대설에…‘인물 중심’보다 ‘명분 중심’ 한 발 후퇴 — 신문고뉴스",
-    "[신규] 한동훈과 이낙연을 중심으로 한 정치적 연대로 중도우파당(?) 출범할 듯 — 정경시사 FOCUS"
+    "뉴스 목록을 받아오지 못했어요",
+    "RuntimeError: [실패] 이준석: 뉴스 요청 실패: '이준석' 기사 목록을 받지 못했습니다 (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%9D%B4%EC%A4%80%EC%84%9D%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko)"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 50640910550,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50640910550",
-  "request_id": "cron-202612201500",
+  "run_id": 50660241232,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50660241232",
+  "request_id": "cron-202612201800",
   "trigger": "schedule",
-  "started_at": "2026-12-21T00:01:27+09:00",
-  "duration_sec": 12,
-  "tasks": [
-    {
-      "id": "collect",
-      "status": "done",
-      "summary": "검색어 5개에서 51건"
-    },
-    {
-      "id": "digest",
-      "status": "done",
-      "summary": "오늘 5건 (신규 5건) · 뉴데일리 1건, 시민행정신문 1건, 시사경제신문 1건"
-    }
-  ],
+  "started_at": "2026-12-21T03:01:44+09:00",
+  "duration_sec": 128,
   "id": "news",
-  "updated_at": "2026-12-21T00:01:40+09:00"
+  "updated_at": "2026-12-21T03:03:53+09:00"
 }
