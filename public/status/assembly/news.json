@@ -7,22 +7,22 @@
   "counts": {
     "new": 5,
     "failed": 0,
-    "total": 8437
+    "total": 8330
   },
   "next_run": "3시간마다",
   "log": [
     "신규 5건, 실패 0건, 12초",
-    "[신규] 曺 탄핵소추 속 범보수 연대 요구… 한동훈, 23일 첫 가처분 심문 — Chosunbiz",
-    "[신규] 개혁신당 충청권 시도당 \"대법원장 탄핵, 헌재가 엄정 판단해야\" — 대전MBC",
-    "[신규] 장동혁 \"생수통에 흙탕물 넣나\" 보수통합 거부 — 조선일보",
-    "[신규] 국민의힘 원로들 \"분열로는 정권 폭주 못 막아\"…보수 대통합 주문 — www.hidomin.com"
+    "[신규] 3040 전투적 자유우파 국힘 대변인들,《청년 지지 정당》변모의 1등 공신 — 뉴데일리",
+    "[신규] 자연과 사람이 어우러지는 생태여행, 경남 고성과 전북 부안 생태관광지역 신규 지정 — 시민행정신문",
+    "[신규] 한동훈, 이낙연과의 연대설에…‘인물 중심’보다 ‘명분 중심’ 한 발 후퇴 — 신문고뉴스",
+    "[신규] 한동훈과 이낙연을 중심으로 한 정치적 연대로 중도우파당(?) 출범할 듯 — 정경시사 FOCUS"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 50622320021,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50622320021",
-  "request_id": "cron-202612201200",
+  "run_id": 50640910550,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50640910550",
+  "request_id": "cron-202612201500",
   "trigger": "schedule",
-  "started_at": "2026-12-20T21:01:42+09:00",
+  "started_at": "2026-12-21T00:01:27+09:00",
   "duration_sec": 12,
   "tasks": [
     {
@@ -33,9 +33,9 @@
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 44건 (신규 5건) · 시민행정신문 5건, JTBC 3건, 뉴스1 3건"
+      "summary": "오늘 5건 (신규 5건) · 뉴데일리 1건, 시민행정신문 1건, 시사경제신문 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-20T21:01:55+09:00"
+  "updated_at": "2026-12-21T00:01:40+09:00"
 }
