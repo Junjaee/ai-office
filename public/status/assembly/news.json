@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 4건, 실패 0건, 11초",
+  "summary": "신규 7건, 실패 0건, 14초",
   "counts": {
-    "new": 4,
+    "new": 7,
     "failed": 0,
-    "total": 8402
+    "total": 8409
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 4건, 실패 0건, 11초",
-    "[신규] 나고야 아시안게임, 새로운 종목에서 빛난 한국 선수들 — 한국공공정책신문",
-    "[신규] 만민공동회가 ‘한동훈 신당’ 출정식?…여의도 받글 뜯어보니 — 주간경향",
-    "[신규] 야권, 정부 '수능 AI 커닝 대책' 맹비난 — 데일리굿뉴스",
-    "[신규] 영월군의회 예결위, 내년 예산 203억원 삭감…봉래산·동강보도교 현안 질타 — 신아일보"
+    "신규 7건, 실패 0건, 14초",
+    "[신규] 개혁신당 \"골프 외교 한다며 주한미군 철수 협박만 듣고 왔다\" — m.news.sbs.co.kr",
+    "[신규] ‘연세대 원주캠’ 출신 이기인 “출신 밝혔다면 후배들이 어깨 폈을텐데…” — 문화일보",
+    "[신규] 국힘 재경위 \"與, 예산부수법안도 날치기 예고…한은 이전 논의도 중단해야\" — 이데일리",
+    "[신규] 국힘 재경위 \"민주, 예산부수법안 강행 처리 계획 철회하라\" — 뉴스1"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 50556860624,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50556860624",
-  "request_id": "cron-202612200000",
+  "run_id": 50573290800,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50573290800",
+  "request_id": "cron-202612200300",
   "trigger": "schedule",
-  "started_at": "2026-12-20T09:01:21+09:00",
-  "duration_sec": 11,
+  "started_at": "2026-12-20T12:01:33+09:00",
+  "duration_sec": 14,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 27건"
+      "summary": "검색어 5개에서 30건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 9건 (신규 4건) · JTBC 1건, KBS 뉴스 1건, 뉴스줌 1건"
+      "summary": "오늘 16건 (신규 7건) · JTBC 1건, KBS 뉴스 1건, m.news.sbs.co.kr 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-20T09:01:33+09:00"
+  "updated_at": "2026-12-20T12:01:48+09:00"
 }
