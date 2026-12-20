@@ -1,22 +1,40 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": false,
+  "ok": true,
   "running": false,
-  "summary": "뉴스 목록을 받아오지 못했어요",
-  "counts": {},
+  "summary": "신규 3건, 실패 0건, 14초",
+  "counts": {
+    "new": 3,
+    "failed": 0,
+    "total": 8333
+  },
   "next_run": "3시간마다",
   "log": [
-    "뉴스 목록을 받아오지 못했어요",
-    "RuntimeError: [실패] 이준석: 뉴스 요청 실패: '이준석' 기사 목록을 받지 못했습니다 (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%9D%B4%EC%A4%80%EC%84%9D%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko)"
+    "신규 3건, 실패 0건, 14초",
+    "[신규] 한국보건산업진흥원 2026년 창업도약패키지 선정기업 나노구조 기반 표면기술로 의료와 반도체 분야의 소재를 연결하는 기능성 소재 플랫폼 기업 브이엔 — 한경매거진",
+    "[신규] [오늘의 정치일정] 12월 21일(월) — 뉴스핌",
+    "[신규] 한동훈, 이낙연계와 ‘반민주·비국힘’ 연대설 나오자 “꿈 깨시라” — 중앙일보"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 50660241232,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50660241232",
-  "request_id": "cron-202612201800",
+  "run_id": 50679323649,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50679323649",
+  "request_id": "cron-202612202100",
   "trigger": "schedule",
-  "started_at": "2026-12-21T03:01:44+09:00",
-  "duration_sec": 128,
+  "started_at": "2026-12-21T06:01:34+09:00",
+  "duration_sec": 14,
+  "tasks": [
+    {
+      "id": "collect",
+      "status": "done",
+      "summary": "검색어 5개에서 51건"
+    },
+    {
+      "id": "digest",
+      "status": "done",
+      "summary": "오늘 8건 (신규 3건) · 뉴데일리 1건, 뉴스핌 1건, 시민행정신문 1건"
+    }
+  ],
   "id": "news",
-  "updated_at": "2026-12-21T03:03:53+09:00"
+  "updated_at": "2026-12-21T06:01:49+09:00"
 }
