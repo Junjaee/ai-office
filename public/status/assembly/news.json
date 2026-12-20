@@ -3,36 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 1건, 실패 0건, 13초",
+  "summary": "신규 4건, 실패 0건, 11초",
   "counts": {
-    "new": 1,
+    "new": 4,
     "failed": 0,
-    "total": 8398
+    "total": 8402
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 1건, 실패 0건, 13초",
-    "[신규] 한동훈과 이낙연계 시국선언 괴물독재 타도 — 뉴스줌"
+    "신규 4건, 실패 0건, 11초",
+    "[신규] 나고야 아시안게임, 새로운 종목에서 빛난 한국 선수들 — 한국공공정책신문",
+    "[신규] 만민공동회가 ‘한동훈 신당’ 출정식?…여의도 받글 뜯어보니 — 주간경향",
+    "[신규] 야권, 정부 '수능 AI 커닝 대책' 맹비난 — 데일리굿뉴스",
+    "[신규] 영월군의회 예결위, 내년 예산 203억원 삭감…봉래산·동강보도교 현안 질타 — 신아일보"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 50539148294,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50539148294",
-  "request_id": "cron-202612192100",
+  "run_id": 50556860624,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50556860624",
+  "request_id": "cron-202612200000",
   "trigger": "schedule",
-  "started_at": "2026-12-20T06:01:28+09:00",
-  "duration_sec": 13,
+  "started_at": "2026-12-20T09:01:21+09:00",
+  "duration_sec": 11,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 29건"
+      "summary": "검색어 5개에서 27건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 5건 (신규 1건) · JTBC 1건, KBS 뉴스 1건, 뉴스줌 1건"
+      "summary": "오늘 9건 (신규 4건) · JTBC 1건, KBS 뉴스 1건, 뉴스줌 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-20T06:01:42+09:00"
+  "updated_at": "2026-12-20T09:01:33+09:00"
 }
