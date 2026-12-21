@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": false,
+  "ok": true,
   "running": false,
-  "summary": "신규 38건, 실패 2건, 18초",
+  "summary": "신규 40건, 실패 0건, 17초",
   "counts": {
-    "new": 38,
-    "failed": 2,
-    "total": 8435
+    "new": 40,
+    "failed": 0,
+    "total": 8475
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 38건, 실패 2건, 18초",
-    "[신규] 이준석 \"윤석열 꼴 좋다…대선 출마 진지하게 검토\" — JTBC",
-    "[신규] 이준석 “자주국방이 미군 배웅으로 들려”…한미회담이 남긴 과제 — 인디포커스",
-    "[신규] [기자수첩] 황교안·유승민·이준석 ‘보수대통합’ 참패, 국민의힘은 벌써 잊었나 — 펜앤마이크",
-    "[신규] 국힘·개혁신당 靑앞 '曺탄핵 저지' 공동전선…\"함께 싸우겠다\" — 연합뉴스"
+    "신규 40건, 실패 0건, 17초",
+    "[신규] 장면 100개로 짚었다…'오뒷세이아'의 서사 구조 — 뉴스1",
+    "[신규] 식약처, 중증 의약품 부작용 피해 환자 진료비 지급 확대 — 시민행정신문",
+    "[신규] 장동혁은 '흙탕물' 선 그었지만…정점식, 원내지도부 중심 '연대' 확대 — 폴리뉴스 Polinews",
+    "[신규] 기후위기를 성장의 기회로…독립 싱크탱크 ‘나루정책연구원’ 출범 — www.ppss.kr"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 50739553753,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50739553753",
-  "request_id": "cron-202612210600",
+  "run_id": 50765435981,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50765435981",
+  "request_id": "cron-202612210900",
   "trigger": "schedule",
-  "started_at": "2026-12-21T15:01:29+09:00",
-  "duration_sec": 18,
+  "started_at": "2026-12-21T18:01:26+09:00",
+  "duration_sec": 17,
   "tasks": [
     {
       "id": "collect",
-      "status": "error",
-      "summary": "검색어 5개에서 96건, 실패 2개"
+      "status": "done",
+      "summary": "검색어 5개에서 146건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 110건 (신규 38건) · 뉴시스 8건, 데일리안 8건, 시민행정신문 6건"
+      "summary": "오늘 150건 (신규 40건) · 뉴시스 11건, 시민행정신문 10건, 데일리안 8건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-21T15:01:48+09:00"
+  "updated_at": "2026-12-21T18:01:44+09:00"
 }
