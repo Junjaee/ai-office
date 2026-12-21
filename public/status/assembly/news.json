@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": true,
+  "ok": false,
   "running": false,
-  "summary": "신규 48건, 실패 0건, 20초",
+  "summary": "신규 38건, 실패 2건, 18초",
   "counts": {
-    "new": 48,
-    "failed": 0,
-    "total": 8397
+    "new": 38,
+    "failed": 2,
+    "total": 8435
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 48건, 실패 0건, 20초",
-    "[신규] 이준석, '오뒷세이아' 100개 장면으로 짚은 서사 구조 — 뉴스1",
-    "[신규] 이준석 비판글에 ‘좋아요’…윤석열 측 “실수” — 채널A",
-    "[신규] 안태준 의원 , 국지도 57 호선 용인 ~ 광주 민자도로 민투심 통과 환영 — 시민행정신문",
-    "[신규] 질병관리청, 말라리아 진단받았는데, 신고내역은 어디서 확인하나요? — 시민행정신문"
+    "신규 38건, 실패 2건, 18초",
+    "[신규] 이준석 \"윤석열 꼴 좋다…대선 출마 진지하게 검토\" — JTBC",
+    "[신규] 이준석 “자주국방이 미군 배웅으로 들려”…한미회담이 남긴 과제 — 인디포커스",
+    "[신규] [기자수첩] 황교안·유승민·이준석 ‘보수대통합’ 참패, 국민의힘은 벌써 잊었나 — 펜앤마이크",
+    "[신규] 국힘·개혁신당 靑앞 '曺탄핵 저지' 공동전선…\"함께 싸우겠다\" — 연합뉴스"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 50718138347,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50718138347",
-  "request_id": "cron-202612210300",
+  "run_id": 50739553753,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50739553753",
+  "request_id": "cron-202612210600",
   "trigger": "schedule",
-  "started_at": "2026-12-21T12:01:26+09:00",
-  "duration_sec": 20,
+  "started_at": "2026-12-21T15:01:29+09:00",
+  "duration_sec": 18,
   "tasks": [
     {
       "id": "collect",
-      "status": "done",
-      "summary": "검색어 5개에서 98건"
+      "status": "error",
+      "summary": "검색어 5개에서 96건, 실패 2개"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 72건 (신규 48건) · 데일리안 8건, 시민행정신문 6건, 뉴스핌 4건"
+      "summary": "오늘 110건 (신규 38건) · 뉴시스 8건, 데일리안 8건, 시민행정신문 6건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-21T12:01:47+09:00"
+  "updated_at": "2026-12-21T15:01:48+09:00"
 }
