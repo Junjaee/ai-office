@@ -3,27 +3,27 @@
   "dept": "qa",
   "ok": true,
   "running": false,
-  "summary": "기타 1건, 6초",
+  "summary": "무시 1건, 3초",
   "counts": {
     "sent": 0,
-    "ignored": 0,
-    "etc": 1,
+    "ignored": 1,
+    "etc": 0,
     "unread": 0,
     "waiting": 0,
     "failed": 0
   },
   "next_run": "새 메일이 오면 (1분마다 확인)",
   "log": [
-    "기타 1건, 6초",
-    "새 메일 1통 · 알림 0 · 무시 0 · 기타 1"
+    "무시 1건, 3초",
+    "새 메일 1통 · 알림 0 · 무시 1 · 기타 0"
   ],
   "link": "",
-  "run_id": 50799894083,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50799894083",
-  "request_id": "cron-202612211223",
+  "run_id": 50817234399,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50817234399",
+  "request_id": "cron-202612211401",
   "trigger": "schedule",
-  "started_at": "2026-12-21T21:24:30+09:00",
-  "duration_sec": 6,
+  "started_at": "2026-12-21T23:02:35+09:00",
+  "duration_sec": 3,
   "tasks": [
     {
       "id": "sort",
@@ -38,9 +38,9 @@
     {
       "id": "file",
       "status": "done",
-      "summary": "라벨 1건 · 무시 0건"
+      "summary": "라벨 1건 · 무시 1건"
     }
   ],
   "id": "officemail",
-  "updated_at": "2026-12-21T21:24:37+09:00"
+  "updated_at": "2026-12-21T23:02:38+09:00"
 }
