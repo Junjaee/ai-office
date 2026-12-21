@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 40건, 실패 0건, 17초",
+  "summary": "신규 30건, 실패 0건, 10초",
   "counts": {
-    "new": 40,
+    "new": 30,
     "failed": 0,
-    "total": 8475
+    "total": 8505
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 40건, 실패 0건, 17초",
-    "[신규] 장면 100개로 짚었다…'오뒷세이아'의 서사 구조 — 뉴스1",
-    "[신규] 식약처, 중증 의약품 부작용 피해 환자 진료비 지급 확대 — 시민행정신문",
-    "[신규] 장동혁은 '흙탕물' 선 그었지만…정점식, 원내지도부 중심 '연대' 확대 — 폴리뉴스 Polinews",
-    "[신규] 기후위기를 성장의 기회로…독립 싱크탱크 ‘나루정책연구원’ 출범 — www.ppss.kr"
+    "신규 30건, 실패 0건, 10초",
+    "[신규] 학생총회 앞두고 과제 기한 연장해준 중앙대 교수… \"규칙 작동 직접 보라\" — 조선일보",
+    "[신규] 강북구의회 노윤상 부의장, 송천동 방위협의회 유공자 표창 전수 — 시민행정신문",
+    "[신규] 중부지방산림청, 소나무재선충병 방제 현장점검 — 시민행정신문",
+    "[신규] 기후·에너지 독립 정책연구기관 「나루정책연구원」 출범… “기후·환경 정책을 산업·경제·제도 관점에서 연구” — 국제일보"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 50765435981,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50765435981",
-  "request_id": "cron-202612210900",
+  "run_id": 50795925112,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50795925112",
+  "request_id": "cron-202612211200",
   "trigger": "schedule",
-  "started_at": "2026-12-21T18:01:26+09:00",
-  "duration_sec": 17,
+  "started_at": "2026-12-21T21:01:23+09:00",
+  "duration_sec": 10,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 146건"
+      "summary": "검색어 5개에서 161건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 150건 (신규 40건) · 뉴시스 11건, 시민행정신문 10건, 데일리안 8건"
+      "summary": "오늘 180건 (신규 30건) · 뉴시스 12건, 시민행정신문 12건, 데일리안 8건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-21T18:01:44+09:00"
+  "updated_at": "2026-12-21T21:01:34+09:00"
 }
