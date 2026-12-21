@@ -1,40 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": true,
+  "ok": false,
   "running": false,
-  "summary": "신규 3건, 실패 0건, 14초",
+  "summary": "신규 16건, 실패 1건, 19초",
   "counts": {
-    "new": 3,
-    "failed": 0,
-    "total": 8333
+    "new": 16,
+    "failed": 1,
+    "total": 8349
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 3건, 실패 0건, 14초",
-    "[신규] 한국보건산업진흥원 2026년 창업도약패키지 선정기업 나노구조 기반 표면기술로 의료와 반도체 분야의 소재를 연결하는 기능성 소재 플랫폼 기업 브이엔 — 한경매거진",
-    "[신규] [오늘의 정치일정] 12월 21일(월) — 뉴스핌",
-    "[신규] 한동훈, 이낙연계와 ‘반민주·비국힘’ 연대설 나오자 “꿈 깨시라” — 중앙일보"
+    "신규 16건, 실패 1건, 19초",
+    "[신규] [신년인터뷰] 이준석 개혁신당 의원 — 월간조선",
+    "[신규] 한미 정상, 조선협력 의지 재확인…이 대통령 \"핵잠·원자력 협의 가속\" 당부 — 시민행정신문",
+    "[신규] 이재명 대통령 부부, 페루 리마 현지 시민 소통 — 시민행정신문",
+    "[신규] 한중FTA 후속 협상타결‥양국협력확대/한성진 추경호무죄 — 브런치"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 50679323649,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50679323649",
-  "request_id": "cron-202612202100",
+  "run_id": 50698024234,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50698024234",
+  "request_id": "cron-202612210000",
   "trigger": "schedule",
-  "started_at": "2026-12-21T06:01:34+09:00",
-  "duration_sec": 14,
+  "started_at": "2026-12-21T09:01:44+09:00",
+  "duration_sec": 19,
   "tasks": [
     {
       "id": "collect",
-      "status": "done",
-      "summary": "검색어 5개에서 51건"
+      "status": "error",
+      "summary": "검색어 5개에서 58건, 실패 1개"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 8건 (신규 3건) · 뉴데일리 1건, 뉴스핌 1건, 시민행정신문 1건"
+      "summary": "오늘 24건 (신규 16건) · 시민행정신문 3건, 연합뉴스 3건, 뉴스핌 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-21T06:01:49+09:00"
+  "updated_at": "2026-12-21T09:02:04+09:00"
 }
