@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": false,
+  "ok": true,
   "running": false,
-  "summary": "신규 16건, 실패 1건, 19초",
+  "summary": "신규 48건, 실패 0건, 20초",
   "counts": {
-    "new": 16,
-    "failed": 1,
-    "total": 8349
+    "new": 48,
+    "failed": 0,
+    "total": 8397
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 16건, 실패 1건, 19초",
-    "[신규] [신년인터뷰] 이준석 개혁신당 의원 — 월간조선",
-    "[신규] 한미 정상, 조선협력 의지 재확인…이 대통령 \"핵잠·원자력 협의 가속\" 당부 — 시민행정신문",
-    "[신규] 이재명 대통령 부부, 페루 리마 현지 시민 소통 — 시민행정신문",
-    "[신규] 한중FTA 후속 협상타결‥양국협력확대/한성진 추경호무죄 — 브런치"
+    "신규 48건, 실패 0건, 20초",
+    "[신규] 이준석, '오뒷세이아' 100개 장면으로 짚은 서사 구조 — 뉴스1",
+    "[신규] 이준석 비판글에 ‘좋아요’…윤석열 측 “실수” — 채널A",
+    "[신규] 안태준 의원 , 국지도 57 호선 용인 ~ 광주 민자도로 민투심 통과 환영 — 시민행정신문",
+    "[신규] 질병관리청, 말라리아 진단받았는데, 신고내역은 어디서 확인하나요? — 시민행정신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 50698024234,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50698024234",
-  "request_id": "cron-202612210000",
+  "run_id": 50718138347,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50718138347",
+  "request_id": "cron-202612210300",
   "trigger": "schedule",
-  "started_at": "2026-12-21T09:01:44+09:00",
-  "duration_sec": 19,
+  "started_at": "2026-12-21T12:01:26+09:00",
+  "duration_sec": 20,
   "tasks": [
     {
       "id": "collect",
-      "status": "error",
-      "summary": "검색어 5개에서 58건, 실패 1개"
+      "status": "done",
+      "summary": "검색어 5개에서 98건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 24건 (신규 16건) · 시민행정신문 3건, 연합뉴스 3건, 뉴스핌 2건"
+      "summary": "오늘 72건 (신규 48건) · 데일리안 8건, 시민행정신문 6건, 뉴스핌 4건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-21T09:02:04+09:00"
+  "updated_at": "2026-12-21T12:01:47+09:00"
 }
