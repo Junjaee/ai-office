@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": false,
+  "ok": true,
   "running": false,
-  "summary": "신규 6건, 실패 1건, 16초",
+  "summary": "신규 15건, 실패 0건, 12초",
   "counts": {
-    "new": 6,
-    "failed": 1,
-    "total": 8398
+    "new": 15,
+    "failed": 0,
+    "total": 8413
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 6건, 실패 1건, 16초",
-    "[신규] 이준석, 한미회담 해명에 꼬리 무는 의문… 뜬금없는 한은 이전 추진 비판 — 천지일보",
-    "[신규] 기후·에너지 정책을 경제 관점으로 연구…나루정책연구원 출범 — SBS 뉴스",
-    "[신규] [기자의눈] 최양희 의원도 자리를 떴더라면 — 새거제신문",
-    "[신규] 안양시, 내년 지방채 늘려 채무 부담…왜 — 서울경제TV"
+    "신규 15건, 실패 0건, 12초",
+    "[신규] “뭉치면 이긴다? 소수는 뒤집어야…총선 물론 대선서도 내 길 간다” — 월간중앙",
+    "[신규] 동작구의회, 제354회 정례회 제3차 본회의 개회...1조 710억 규모 내년도 예산안 확정 — 시민행정신문",
+    "[신규] 서울특별시의회 이민옥 행정자치위원장, ‘서울미래인재 청년페스타’참석, 청소년·청년 도전 응원 — 시민행정신문",
+    "[신규] 화학물질안전원, 유해화학물질 온라인 불법유통, 민관이 함께 막는다 — 시민행정신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 50828656434,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50828656434",
-  "request_id": "cron-202612211500",
+  "run_id": 50864241239,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50864241239",
+  "request_id": "cron-202612211800",
   "trigger": "schedule",
-  "started_at": "2026-12-22T00:01:36+09:00",
-  "duration_sec": 16,
+  "started_at": "2026-12-22T03:01:31+09:00",
+  "duration_sec": 12,
   "tasks": [
     {
       "id": "collect",
-      "status": "error",
-      "summary": "검색어 5개에서 59건, 실패 1개"
+      "status": "done",
+      "summary": "검색어 5개에서 167건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 6건 (신규 6건) · SBS 뉴스 1건, 메가경제 1건, 새거제신문 1건"
+      "summary": "오늘 21건 (신규 15건) · 시민행정신문 3건, JTBC 1건, SBS 뉴스 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-22T00:01:52+09:00"
+  "updated_at": "2026-12-22T03:01:44+09:00"
 }
