@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 13건, 실패 0건, 17초",
+  "summary": "신규 10건, 실패 0건, 18초",
   "counts": {
-    "new": 13,
+    "new": 10,
     "failed": 0,
-    "total": 8461
+    "total": 8471
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 13건, 실패 0건, 17초",
-    "[신규] 이준석 “외교 엉망이니 한국은행 도발해서 덮으려하는 듯” 비판 — 문화일보",
-    "[신규] [윤석열-안철수 단일화 기자회견] 3월 3일 (목) JTBC 뉴스특보 — JTBC",
-    "[신규] \"제발 좀 통합\" 원로 호소…장동혁 \"도대체 어디까지\" — JTBC",
-    "[신규] [단독]이언주 \"조희대 탄핵소추 철회\"...민주당 의총서 첫 주장 — JTBC"
+    "신규 10건, 실패 0건, 18초",
+    "[신규] \"조희대 탄핵, 바로잡자\" 민주당 의총서 첫 ‘철회’ 주장 — JTBC",
+    "[신규] \"초등학교 반장 회의만도 못한 정치\"…박수갈채 쏟아진 연대 26학번 '이준석' 발언 풀영상 — 뉴스1",
+    "[신규] 농림축산식품부, 우리 전통식품의 맥을 잇는다! 농식품부, 대한민국식품명인 4명 신규 지정 — 시민행정신문",
+    "[신규] “김민석, 대학생에 고통 주는 ‘탄정너식’ 대화” … 개혁신당 이기인의 말 — 문화일보"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 51089661229,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51089661229",
-  "request_id": "cron-202612221500",
+  "run_id": 51130269774,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51130269774",
+  "request_id": "cron-202612221800",
   "trigger": "schedule",
-  "started_at": "2026-12-23T00:01:31+09:00",
-  "duration_sec": 17,
+  "started_at": "2026-12-23T03:01:34+09:00",
+  "duration_sec": 18,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 180건"
+      "summary": "검색어 5개에서 172건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 13건 (신규 13건) · JTBC 4건, KBS 뉴스 1건, 뉴스워커 1건"
+      "summary": "오늘 23건 (신규 10건) · JTBC 5건, 문화일보 2건, KBS 뉴스 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-23T00:01:50+09:00"
+  "updated_at": "2026-12-23T03:01:53+09:00"
 }
