@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 10건, 실패 0건, 18초",
+  "summary": "신규 4건, 실패 0건, 11초",
   "counts": {
-    "new": 10,
+    "new": 4,
     "failed": 0,
-    "total": 8471
+    "total": 8475
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 10건, 실패 0건, 18초",
-    "[신규] \"조희대 탄핵, 바로잡자\" 민주당 의총서 첫 ‘철회’ 주장 — JTBC",
-    "[신규] \"초등학교 반장 회의만도 못한 정치\"…박수갈채 쏟아진 연대 26학번 '이준석' 발언 풀영상 — 뉴스1",
-    "[신규] 농림축산식품부, 우리 전통식품의 맥을 잇는다! 농식품부, 대한민국식품명인 4명 신규 지정 — 시민행정신문",
-    "[신규] “김민석, 대학생에 고통 주는 ‘탄정너식’ 대화” … 개혁신당 이기인의 말 — 문화일보"
+    "신규 4건, 실패 0건, 11초",
+    "[신규] [격변 2026] 지선 참패에도 최장수 당대표 탄생…장동혁, 살아남은 비결은 — 데일리안",
+    "[신규] 이기인 “오늘의 대학생들에게 민주주의 다시 배울 때”…與 운동권 정치 직격 — www.dt.co.kr",
+    "[신규] 김천시의회 예결위, 1조5210억원 규모 정리추경 원안가결 — 데일리한국",
+    "[신규] 박수현 충남도지사, 국비 13조 5722억 ‘역대 최대’…국회의원에 감사패 — 뉴스채널1"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 51130269774,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51130269774",
-  "request_id": "cron-202612221800",
+  "run_id": 51168673265,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51168673265",
+  "request_id": "cron-202612222100",
   "trigger": "schedule",
-  "started_at": "2026-12-23T03:01:34+09:00",
-  "duration_sec": 18,
+  "started_at": "2026-12-23T06:01:34+09:00",
+  "duration_sec": 11,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 172건"
+      "summary": "검색어 5개에서 167건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 23건 (신규 10건) · JTBC 5건, 문화일보 2건, KBS 뉴스 1건"
+      "summary": "오늘 27건 (신규 4건) · JTBC 5건, 문화일보 2건, KBS 뉴스 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-23T03:01:53+09:00"
+  "updated_at": "2026-12-23T06:01:46+09:00"
 }
