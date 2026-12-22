@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 26건, 실패 0건, 16초",
+  "summary": "신규 49건, 실패 0건, 12초",
   "counts": {
-    "new": 26,
+    "new": 49,
     "failed": 0,
-    "total": 8482
+    "total": 8531
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 26건, 실패 0건, 16초",
-    "[신규] 이준석도 언급한 ‘연세대 이준석’…“잘하고 있어, 걱정할 건 李대통령 뿐” — 경기일보",
-    "[신규] '하버드 출신' 이준석이 본 연세대 이준석…\"저와 이름 같아, 너무 잘하더라\" — 이데일리",
-    "[신규] 문화체육관광부, 첫 관객을 모집합니다! — 시민행정신문",
-    "[신규] 막판 승부수는 결국 ‘후보 단일화’?…양자대결 예상치는 — JTBC"
+    "신규 49건, 실패 0건, 12초",
+    "[신규] 이준석이 주목한 ‘연세대 이준석’…학생들 집회·연설에 호평 — JTBC",
+    "[신규] [고수다] 장동혁·오세훈·한동훈·이준석 안 보이나, 못 모이나? — MBC 뉴스",
+    "[신규] 이준석 \"연세대 이준석도 있더라…정치인 안 껴도 학생들 잘해\" — 뉴시스",
+    "[신규] 장동혁파, '한동훈 창당설'에도 느긋⋯'이준석 학습효과'?[여의뷰] — 아이뉴스24"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 50986158246,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50986158246",
-  "request_id": "cron-202612220600",
+  "run_id": 51016946094,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51016946094",
+  "request_id": "cron-202612220900",
   "trigger": "schedule",
-  "started_at": "2026-12-22T15:01:32+09:00",
-  "duration_sec": 16,
+  "started_at": "2026-12-22T18:01:21+09:00",
+  "duration_sec": 12,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 161건"
+      "summary": "검색어 5개에서 179건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 90건 (신규 26건) · 시민행정신문 22건, 문화일보 3건, JTBC 2건"
+      "summary": "오늘 139건 (신규 49건) · 시민행정신문 30건, JTBC 9건, 연합뉴스 5건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-22T15:01:49+09:00"
+  "updated_at": "2026-12-22T18:01:34+09:00"
 }
