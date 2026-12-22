@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 49건, 실패 0건, 12초",
+  "summary": "신규 37건, 실패 0건, 13초",
   "counts": {
-    "new": 49,
+    "new": 37,
     "failed": 0,
-    "total": 8531
+    "total": 8568
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 49건, 실패 0건, 12초",
-    "[신규] 이준석이 주목한 ‘연세대 이준석’…학생들 집회·연설에 호평 — JTBC",
-    "[신규] [고수다] 장동혁·오세훈·한동훈·이준석 안 보이나, 못 모이나? — MBC 뉴스",
-    "[신규] 이준석 \"연세대 이준석도 있더라…정치인 안 껴도 학생들 잘해\" — 뉴시스",
-    "[신규] 장동혁파, '한동훈 창당설'에도 느긋⋯'이준석 학습효과'?[여의뷰] — 아이뉴스24"
+    "신규 37건, 실패 0건, 13초",
+    "[신규] 조희대 탄핵 정국에 등장한 세 명의 ‘이준석’ — 세계일보",
+    "[신규] 데상트스포츠재단 MOVE DREAM, 테크볼 이준석 후원…신생 종목 유망주 지원 — 테넌트뉴스",
+    "[신규] 5시간 넘게 난상토론...대학이 불 지핀 '광장 민주주의' — YTN",
+    "[신규] 지역·성별·세대별로 ‘지지’ 갈렸다…21대 대선 득표율 분석 — JTBC"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 51016946094,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51016946094",
-  "request_id": "cron-202612220900",
+  "run_id": 51052065426,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51052065426",
+  "request_id": "cron-202612221200",
   "trigger": "schedule",
-  "started_at": "2026-12-22T18:01:21+09:00",
-  "duration_sec": 12,
+  "started_at": "2026-12-22T21:01:29+09:00",
+  "duration_sec": 13,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 179건"
+      "summary": "검색어 5개에서 170건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 139건 (신규 49건) · 시민행정신문 30건, JTBC 9건, 연합뉴스 5건"
+      "summary": "오늘 176건 (신규 37건) · 시민행정신문 32건, JTBC 12건, 연합뉴스 6건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-22T18:01:34+09:00"
+  "updated_at": "2026-12-22T21:01:43+09:00"
 }
