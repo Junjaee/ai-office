@@ -3,31 +3,31 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "방송 3건 중 저장 1건, 대기 1건, 이미 저장 1건, 목록에 없는 방송 일정 2건, 지면 인터뷰 2건 중 저장 0건, 대기 1건, 56초",
+  "summary": "방송 3건 중 저장 0건, 대기 1건, 이미 저장 2건, 목록에 없는 방송 일정 2건, 지면 인터뷰 3건 중 저장 0건, 대기 2건, 4초",
   "counts": {
     "airings": 3,
-    "saved": 1,
+    "saved": 0,
     "waiting": 1,
     "failed": 0,
     "unknown": 2,
-    "press": 2,
+    "press": 3,
     "press_saved": 0,
-    "press_waiting": 1
+    "press_waiting": 2
   },
   "next_run": "하루 4번 (10·13·18·22시)",
   "log": [
-    "방송 3건 중 저장 1건, 대기 1건, 이미 저장 1건, 목록에 없는 방송 일정 2건, 지면 인터뷰 2건 중 저장 0건, 대기 1건, 56초",
-    "방송 3건 중 저장 1건, 대기 1건, 이미 저장 1건",
+    "방송 3건 중 저장 0건, 대기 1건, 이미 저장 2건, 목록에 없는 방송 일정 2건, 지면 인터뷰 3건 중 저장 0건, 대기 2건, 4초",
+    "방송 3건 중 저장 0건, 대기 1건, 이미 저장 2건",
     "목록에 없는 방송 일정 2건",
-    "지면 인터뷰 2건 중 저장 0건, 대기 1건"
+    "지면 인터뷰 3건 중 저장 0건, 대기 2건"
   ],
   "link": "https://drive.google.com/drive/folders/1PVgzeaP9jFuxt_4IpcnvOt2gQneLtneF",
-  "run_id": 50971175759,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/50971175759",
-  "request_id": "cron-202612220420",
+  "run_id": 51020870079,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51020870079",
+  "request_id": "cron-202612220920",
   "trigger": "schedule",
-  "started_at": "2026-12-22T13:21:27+09:00",
-  "duration_sec": 56,
+  "started_at": "2026-12-22T18:21:41+09:00",
+  "duration_sec": 4,
   "tasks": [
     {
       "id": "find",
@@ -37,24 +37,24 @@
     {
       "id": "caption",
       "status": "done",
-      "summary": "자막 1건 받음, 1건 대기 (영상 못 찾음 1건)"
+      "summary": "자막 0건 받음, 1건 대기 (영상 못 찾음 1건)"
     },
     {
       "id": "polish",
       "status": "done",
-      "summary": "1건 다듬음"
+      "summary": "0건 다듬음"
     },
     {
       "id": "file",
       "status": "done",
-      "summary": "1건 저장"
+      "summary": "0건 저장"
     },
     {
       "id": "article",
       "status": "done",
-      "summary": "기사 0건 저장, 1건 대기"
+      "summary": "기사 0건 저장, 2건 대기"
     }
   ],
   "id": "broadcast",
-  "updated_at": "2026-12-22T13:22:24+09:00"
+  "updated_at": "2026-12-22T18:21:46+09:00"
 }
