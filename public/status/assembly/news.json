@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": true,
+  "ok": false,
   "running": false,
-  "summary": "신규 31건, 실패 0건, 14초",
+  "summary": "신규 8건, 실패 1건, 19초",
   "counts": {
-    "new": 31,
-    "failed": 0,
-    "total": 8564
+    "new": 8,
+    "failed": 1,
+    "total": 8520
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 31건, 실패 0건, 14초",
-    "[신규] 이준석 “국회 문 활짝 열어달라···계엄 선포한 사람은 국민 두려워 국회 문 막았다” — 주간경향",
-    "[신규] 이재명 대통령, 12월 5일(토)~6일(일) 호우·우박·강풍 피해에 따른 특별재난지역 선포 — 시민행정신문",
-    "[신규] 외교부'2026 한·중·일 3국 협력 초·중·고 포스터 공모전 시상식' 개최 — 시민행정신문",
-    "[신규] 서울특별시의회 문화체육관광위원회 최원선 부위원장, ‘AI 저작권 교육’ 서울시 조례에 담았다 — 시민행정신문"
+    "신규 8건, 실패 1건, 19초",
+    "[신규] 제주시, 친환경농업인과 ‘민생이음 시민간담회’개최 — 외교저널",
+    "[신규] 문성요 청장, 지역간연결도로사업 '스마트 건설기술 시연회'참석 — 외교저널",
+    "[신규] 방송미디어통신위원회, 크리에이터미디어산업 육성 성과를 한자리에 — 시민행정신문",
+    "[신규] 한성숙 국무총리 주재 규제합리화위원회 제3차 전체회의 겸 민관합동 전략회의 — 시민행정신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 51327001389,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51327001389",
-  "request_id": "cron-202612231200",
+  "run_id": 51363002560,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51363002560",
+  "request_id": "cron-202612231500",
   "trigger": "schedule",
-  "started_at": "2026-12-23T21:01:33+09:00",
-  "duration_sec": 14,
+  "started_at": "2026-12-24T00:01:22+09:00",
+  "duration_sec": 19,
   "tasks": [
     {
       "id": "collect",
-      "status": "done",
-      "summary": "검색어 5개에서 137건"
+      "status": "error",
+      "summary": "검색어 5개에서 139건, 실패 1개"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 116건 (신규 31건) · 시민행정신문 29건, JTBC 5건, 데일리안 4건"
+      "summary": "오늘 8건 (신규 8건) · 시민행정신문 2건, 외교저널 2건, 뉴스홈(newshome) 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-23T21:01:48+09:00"
+  "updated_at": "2026-12-24T00:01:42+09:00"
 }
