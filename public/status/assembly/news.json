@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": true,
+  "ok": false,
   "running": false,
-  "summary": "신규 4건, 실패 0건, 11초",
+  "summary": "신규 3건, 실패 1건, 17초",
   "counts": {
-    "new": 4,
-    "failed": 0,
-    "total": 8475
+    "new": 3,
+    "failed": 1,
+    "total": 8478
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 4건, 실패 0건, 11초",
-    "[신규] [격변 2026] 지선 참패에도 최장수 당대표 탄생…장동혁, 살아남은 비결은 — 데일리안",
-    "[신규] 이기인 “오늘의 대학생들에게 민주주의 다시 배울 때”…與 운동권 정치 직격 — www.dt.co.kr",
-    "[신규] 김천시의회 예결위, 1조5210억원 규모 정리추경 원안가결 — 데일리한국",
-    "[신규] 박수현 충남도지사, 국비 13조 5722억 ‘역대 최대’…국회의원에 감사패 — 뉴스채널1"
+    "신규 3건, 실패 1건, 17초",
+    "[신규] 이준석이 주목한 ‘연세대 이준석’…“너무 잘해, 걱정할 건 李뿐” — 중앙일보",
+    "[신규] `하버드` 이준석도 반한 `연세대` 이준석…조희대 탄핵에 무슨 말 했길래? — 매일신문",
+    "[신규] [2027전망] 2028 총선 앞두고 여야·진영내 전방위 주도권 경쟁 — 연합뉴스",
+    "[실패] 개혁신당: 뉴스 요청 실패: '개혁신당' 기사 목록을 받지 못했습니다 (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EA%B0%9C%ED%98%81%EC%8B%A0%EB%8B%B9%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko)"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 51168673265,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51168673265",
-  "request_id": "cron-202612222100",
+  "run_id": 51203562165,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51203562165",
+  "request_id": "cron-202612230000",
   "trigger": "schedule",
-  "started_at": "2026-12-23T06:01:34+09:00",
-  "duration_sec": 11,
+  "started_at": "2026-12-23T09:01:36+09:00",
+  "duration_sec": 17,
   "tasks": [
     {
       "id": "collect",
-      "status": "done",
-      "summary": "검색어 5개에서 167건"
+      "status": "error",
+      "summary": "검색어 5개에서 114건, 실패 1개"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 27건 (신규 4건) · JTBC 5건, 문화일보 2건, KBS 뉴스 1건"
+      "summary": "오늘 30건 (신규 3건) · JTBC 5건, 문화일보 2건, KBS 뉴스 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-23T06:01:46+09:00"
+  "updated_at": "2026-12-23T09:01:54+09:00"
 }
