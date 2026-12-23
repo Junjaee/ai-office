@@ -3,7 +3,7 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "방송 3건 중 저장 0건, 대기 1건, 이미 저장 2건, 목록에 없는 방송 일정 2건, 지면 인터뷰 3건 중 저장 0건, 대기 2건, 4초",
+  "summary": "방송 3건 중 저장 0건, 대기 1건, 이미 저장 2건, 목록에 없는 방송 일정 2건, 지면 인터뷰 3건 중 저장 0건, 대기 2건, 6초",
   "counts": {
     "airings": 3,
     "saved": 0,
@@ -16,18 +16,18 @@
   },
   "next_run": "하루 4번 (10·13·18·22시)",
   "log": [
-    "방송 3건 중 저장 0건, 대기 1건, 이미 저장 2건, 목록에 없는 방송 일정 2건, 지면 인터뷰 3건 중 저장 0건, 대기 2건, 4초",
+    "방송 3건 중 저장 0건, 대기 1건, 이미 저장 2건, 목록에 없는 방송 일정 2건, 지면 인터뷰 3건 중 저장 0건, 대기 2건, 6초",
     "방송 3건 중 저장 0건, 대기 1건, 이미 저장 2건",
     "목록에 없는 방송 일정 2건",
     "지면 인터뷰 3건 중 저장 0건, 대기 2건"
   ],
   "link": "https://drive.google.com/drive/folders/1PVgzeaP9jFuxt_4IpcnvOt2gQneLtneF",
-  "run_id": 51067971448,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51067971448",
-  "request_id": "cron-202612221320",
+  "run_id": 51217437258,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51217437258",
+  "request_id": "cron-202612230120",
   "trigger": "schedule",
-  "started_at": "2026-12-22T22:21:32+09:00",
-  "duration_sec": 4,
+  "started_at": "2026-12-23T10:21:34+09:00",
+  "duration_sec": 6,
   "tasks": [
     {
       "id": "find",
@@ -56,5 +56,5 @@
     }
   ],
   "id": "broadcast",
-  "updated_at": "2026-12-22T22:21:37+09:00"
+  "updated_at": "2026-12-23T10:21:41+09:00"
 }
