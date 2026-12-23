@@ -1,41 +1,40 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": false,
+  "ok": true,
   "running": false,
-  "summary": "신규 8건, 실패 1건, 19초",
+  "summary": "신규 3건, 실패 0건, 15초",
   "counts": {
-    "new": 8,
-    "failed": 1,
-    "total": 8520
+    "new": 3,
+    "failed": 0,
+    "total": 8523
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 8건, 실패 1건, 19초",
-    "[신규] 제주시, 친환경농업인과 ‘민생이음 시민간담회’개최 — 외교저널",
-    "[신규] 문성요 청장, 지역간연결도로사업 '스마트 건설기술 시연회'참석 — 외교저널",
-    "[신규] 방송미디어통신위원회, 크리에이터미디어산업 육성 성과를 한자리에 — 시민행정신문",
-    "[신규] 한성숙 국무총리 주재 규제합리화위원회 제3차 전체회의 겸 민관합동 전략회의 — 시민행정신문"
+    "신규 3건, 실패 0건, 15초",
+    "[신규] 이기인 \"국힘과 합당? 고려 안 해... 조희대 정국, 이준석-한동훈 손 잡을 수도\" — YTN",
+    "[신규] 정의경 국토교통부 제2차관, \"안전한 자율주행 실증으로 상용화 기반 다질 것\" — 시민행정신문",
+    "[신규] [시사천국] 공공기관 이전 발표…\"도시 설계 먼저, 지지율 높을 때 추진했어야\" — cpbc News"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 51363002560,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51363002560",
-  "request_id": "cron-202612231500",
+  "run_id": 51401238235,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51401238235",
+  "request_id": "cron-202612231800",
   "trigger": "schedule",
-  "started_at": "2026-12-24T00:01:22+09:00",
-  "duration_sec": 19,
+  "started_at": "2026-12-24T03:01:34+09:00",
+  "duration_sec": 15,
   "tasks": [
     {
       "id": "collect",
-      "status": "error",
-      "summary": "검색어 5개에서 139건, 실패 1개"
+      "status": "done",
+      "summary": "검색어 5개에서 132건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 8건 (신규 8건) · 시민행정신문 2건, 외교저널 2건, 뉴스홈(newshome) 1건"
+      "summary": "오늘 11건 (신규 3건) · 시민행정신문 3건, 외교저널 2건, YTN 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-24T00:01:42+09:00"
+  "updated_at": "2026-12-24T03:01:50+09:00"
 }
