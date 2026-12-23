@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": false,
+  "ok": true,
   "running": false,
-  "summary": "신규 3건, 실패 1건, 17초",
+  "summary": "신규 19건, 실패 0건, 9초",
   "counts": {
-    "new": 3,
-    "failed": 1,
-    "total": 8478
+    "new": 19,
+    "failed": 0,
+    "total": 8497
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 3건, 실패 1건, 17초",
-    "[신규] 이준석이 주목한 ‘연세대 이준석’…“너무 잘해, 걱정할 건 李뿐” — 중앙일보",
-    "[신규] `하버드` 이준석도 반한 `연세대` 이준석…조희대 탄핵에 무슨 말 했길래? — 매일신문",
-    "[신규] [2027전망] 2028 총선 앞두고 여야·진영내 전방위 주도권 경쟁 — 연합뉴스",
-    "[실패] 개혁신당: 뉴스 요청 실패: '개혁신당' 기사 목록을 받지 못했습니다 (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EA%B0%9C%ED%98%81%EC%8B%A0%EB%8B%B9%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko)"
+    "신규 19건, 실패 0건, 9초",
+    "[신규] ’연대생 이준석’·’중대 교수 이준석’…’여의도 이준석’도 감탄 — 연합뉴스TV",
+    "[신규] '하버드 이준석'이 주목한 '연세대 이준석' … “정치인 없이도 잘해, 대학생들한테 져 줬으면\" — 뉴데일리",
+    "[신규] `연세대 이준석` 칭찬한 이준석 의원…`말 너무 잘해, 걱정할 건 대통령뿐` — 부산일보",
+    "[신규] '하버드 출신' 이준석 \"연세대 이준석, 너무 잘하더라…걱정할 건 李대통령뿐\" — 파이낸셜뉴스"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 51203562165,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51203562165",
-  "request_id": "cron-202612230000",
+  "run_id": 51233513410,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51233513410",
+  "request_id": "cron-202612230300",
   "trigger": "schedule",
-  "started_at": "2026-12-23T09:01:36+09:00",
-  "duration_sec": 17,
+  "started_at": "2026-12-23T12:01:36+09:00",
+  "duration_sec": 9,
   "tasks": [
     {
       "id": "collect",
-      "status": "error",
-      "summary": "검색어 5개에서 114건, 실패 1개"
+      "status": "done",
+      "summary": "검색어 5개에서 136건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 30건 (신규 3건) · JTBC 5건, 문화일보 2건, KBS 뉴스 1건"
+      "summary": "오늘 49건 (신규 19건) · JTBC 5건, 시민행정신문 3건, 뉴스1 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-23T09:01:54+09:00"
+  "updated_at": "2026-12-23T12:01:46+09:00"
 }
