@@ -3,47 +3,47 @@
   "dept": "finance",
   "ok": true,
   "running": false,
-  "summary": "미국 · 점검 498건, 관심 3건, 실패 5건, 관심 실패 0건, 후보 201건, 16.3분",
+  "summary": "국내 · 점검 349건, 관심 0건, 실패 0건, 관심 실패 0건, 후보 141건, 9.8분",
   "counts": {
-    "checked": 498,
-    "watch": 3,
-    "failed": 5,
+    "checked": 349,
+    "watch": 0,
+    "failed": 0,
     "failed_watch": 0,
-    "candidates": 201,
-    "news": 3
+    "candidates": 141,
+    "news": 0
   },
   "next_run": "미국 화~토 07:00 · 국내 월~금 16:30",
   "log": [
-    "미국 · 점검 498건, 관심 3건, 실패 5건, 관심 실패 0건, 후보 201건, 16.3분",
-    "기준일 2026-12-22",
-    "경고가 하나라도 있는 종목 282개",
-    "관점에 걸린 종목 201개",
-    "관심 종목 기사 제목 3종목"
+    "국내 · 점검 349건, 관심 0건, 실패 0건, 관심 실패 0건, 후보 141건, 9.8분",
+    "기준일 2026-12-23",
+    "경고가 하나라도 있는 종목 316개",
+    "관점에 걸린 종목 141개",
+    "관심 종목 기사 제목 0종목"
   ],
   "link": "",
-  "run_id": 51181000633,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51181000633",
-  "request_id": "cron-202612222200",
+  "run_id": 51276643478,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51276643478",
+  "request_id": "cron-202612230730",
   "trigger": "schedule",
-  "started_at": "2026-12-23T07:01:25+09:00",
-  "duration_sec": 975,
+  "started_at": "2026-12-23T16:31:32+09:00",
+  "duration_sec": 586,
   "tasks": [
     {
       "id": "check",
       "status": "done",
-      "summary": "점검표 498종목, 관심 3종목"
+      "summary": "점검표 349종목, 관심 0종목"
     },
     {
       "id": "collect",
       "status": "done",
-      "summary": "498종목 수집, 실패 5건"
+      "summary": "349종목 수집, 실패 0건"
     },
     {
       "id": "discover",
       "status": "done",
-      "summary": "후보 201종목 · 싸고 탄탄 107 실적 개선 120 사건 0 돈 몰림 29"
+      "summary": "후보 141종목 · 싸고 탄탄 61 실적 개선 66 사건 5 돈 몰림 28"
     }
   ],
   "id": "analyst",
-  "updated_at": "2026-12-23T07:17:41+09:00"
+  "updated_at": "2026-12-23T16:41:20+09:00"
 }
