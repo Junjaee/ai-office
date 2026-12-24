@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 5건, 실패 0건, 15초",
+  "summary": "신규 36건, 실패 0건, 11초",
   "counts": {
-    "new": 5,
+    "new": 36,
     "failed": 0,
-    "total": 8530
+    "total": 8566
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 5건, 실패 0건, 15초",
-    "[신규] 소방청, 성탄절·연말연시 특별경계근무 돌입…국민안전 확보에 온 힘 — 시민행정신문",
-    "[신규] 【예산결산②】 화성시의회, 6조 1,625억원 심사 0.065% 삭감, 초선에게 맡긴 예결위 초라한 성적표 — 화성 투데이",
-    "[신규] 고창군 내년 본예산 1조27억원 확정 — 주간해피데이",
-    "[신규] 충남도, \"국비 13.5조 돌파\" 국회의원에 감사패 전달 — 충청일보"
+    "신규 36건, 실패 0건, 11초",
+    "[신규] 교육부, 대입 정시 원서접수, 이렇게 달라집니다! — 시민행정신문",
+    "[신규] 국가유산청, 4개 부처와 협력해 국가유산수리 내 현대기술 도입 나선다 — 시민행정신문",
+    "[신규] 성일종 의원, 국정감사NGO모니터단 선정 ‘국리민복상’ 11년 연속 수상! — 시민행정신문",
+    "[신규] 국기원, 심사 콘텐츠 ‘나의 승단일지’ 영상 공개 — 시민행정신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 51468861336,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51468861336",
-  "request_id": "cron-202612240000",
+  "run_id": 51496518123,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51496518123",
+  "request_id": "cron-202612240300",
   "trigger": "schedule",
-  "started_at": "2026-12-24T09:01:26+09:00",
-  "duration_sec": 15,
+  "started_at": "2026-12-24T12:01:33+09:00",
+  "duration_sec": 11,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 136건"
+      "summary": "검색어 5개에서 145건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 18건 (신규 5건) · 시민행정신문 4건, 외교저널 2건, 주간해피데이 2건"
+      "summary": "오늘 54건 (신규 36건) · 시민행정신문 15건, 뉴시스 5건, 데일리안 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-24T09:01:42+09:00"
+  "updated_at": "2026-12-24T12:01:44+09:00"
 }
