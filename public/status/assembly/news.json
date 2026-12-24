@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 9건, 실패 0건, 16초",
+  "summary": "신규 6건, 실패 0건, 14초",
   "counts": {
-    "new": 9,
+    "new": 6,
     "failed": 0,
-    "total": 8522
+    "total": 8528
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 9건, 실패 0건, 16초",
-    "[신규] ‘떠나거나 혹은 내쳐지거나’…전직 당대표 모임엔 3명뿐 — 경향신문",
-    "[신규] 외교부, 한미 외교장관 통화 — 시민행정신문",
-    "[신규] 이준석 \"윤석열 페북 내용으로 여론 형성…좋은 변화\" — JTBC",
-    "[신규] [여의도 앨리스] ‘5명만 남았다’ 그 많은 국민의힘 당대표들은 다 어디로 갔을까? — 경향신문"
+    "신규 6건, 실패 0건, 14초",
+    "[신규] 박승진 서울시의회 주택공간위원장, ‘2026 서울시건축사회 송년의 밤’ 참석··· “우리 건축사가 세계도시 서울의 주역 되도록 아낌없이 지원할 것” — 시민행정신문",
+    "[신규] 서울시의회, 공익 목적 국유지 사용료 면제 제도개선 촉구 건의안 본회의 통과 — 시민행정신문",
+    "[신규] 방송미디어통신위원회, 중국·베트남, 해외 OTT 시장 진출 전략은? — 시민행정신문",
+    "[신규] 전 개혁신당 김성열 최고위, 李에 직격탄 \"李, 이 꽉 깨물고 대학생 못 본척...그런다고 없어지나?\" : 양영태박사 TV — 인터넷타임즈"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 51610165851,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51610165851",
-  "request_id": "cron-202612241500",
+  "run_id": 51639593255,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51639593255",
+  "request_id": "cron-202612241800",
   "trigger": "schedule",
-  "started_at": "2026-12-25T00:01:27+09:00",
-  "duration_sec": 16,
+  "started_at": "2026-12-25T03:01:30+09:00",
+  "duration_sec": 14,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 123건"
+      "summary": "검색어 5개에서 127건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 9건 (신규 9건) · 경향신문 2건, JTBC 1건, 경기경제신문 1건"
+      "summary": "오늘 15건 (신규 6건) · 시민행정신문 4건, 경향신문 2건, JTBC 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-25T00:01:43+09:00"
+  "updated_at": "2026-12-25T03:01:46+09:00"
 }
