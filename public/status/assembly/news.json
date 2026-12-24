@@ -1,41 +1,22 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": true,
+  "ok": false,
   "running": false,
-  "summary": "신규 23건, 실패 0건, 12초",
-  "counts": {
-    "new": 23,
-    "failed": 0,
-    "total": 8589
-  },
+  "summary": "뉴스 목록을 받아오지 못했어요",
+  "counts": {},
   "next_run": "3시간마다",
   "log": [
-    "신규 23건, 실패 0건, 12초",
-    "[신규] 소방청, 우리 가족의 안전 119안심콜에 미리 등록하세요 — 시민행정신문",
-    "[신규] [새책] 멈춰 읽는 오뒷세이아 — 파이낸셜뉴스",
-    "[신규] 중소벤처기업부, 소상공인 경영회복에 5천억 원 특례보증 — 시민행정신문",
-    "[신규] KBO 허구연 총재, 위성곤 제주도지사와 제주 야구 발전 방안 논의 — 시민행정신문"
+    "뉴스 목록을 받아오지 못했어요",
+    "RuntimeError: [실패] 이준석: 뉴스 요청 실패: '이준석' 기사 목록을 받지 못했습니다 (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%9D%B4%EC%A4%80%EC%84%9D%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko)"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 51522651490,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51522651490",
-  "request_id": "cron-202612240600",
+  "run_id": 51550981568,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51550981568",
+  "request_id": "cron-202612240900",
   "trigger": "schedule",
-  "started_at": "2026-12-24T15:01:36+09:00",
-  "duration_sec": 12,
-  "tasks": [
-    {
-      "id": "collect",
-      "status": "done",
-      "summary": "검색어 5개에서 133건"
-    },
-    {
-      "id": "digest",
-      "status": "done",
-      "summary": "오늘 77건 (신규 23건) · 시민행정신문 24건, 뉴시스 5건, 데일리안 3건"
-    }
-  ],
+  "started_at": "2026-12-24T18:01:37+09:00",
+  "duration_sec": 105,
   "id": "news",
-  "updated_at": "2026-12-24T15:01:50+09:00"
+  "updated_at": "2026-12-24T18:03:23+09:00"
 }
