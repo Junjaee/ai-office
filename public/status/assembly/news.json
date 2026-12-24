@@ -1,22 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": false,
+  "ok": true,
   "running": false,
-  "summary": "뉴스 목록을 받아오지 못했어요",
-  "counts": {},
+  "summary": "신규 28건, 실패 0건, 12초",
+  "counts": {
+    "new": 28,
+    "failed": 0,
+    "total": 8617
+  },
   "next_run": "3시간마다",
   "log": [
-    "뉴스 목록을 받아오지 못했어요",
-    "RuntimeError: [실패] 이준석: 뉴스 요청 실패: '이준석' 기사 목록을 받지 못했습니다 (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%9D%B4%EC%A4%80%EC%84%9D%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko)"
+    "신규 28건, 실패 0건, 12초",
+    "[신규] 정부·제주특별자치도, 제주 발전을 위한 관계부처 TF 출범 — 시민행정신문",
+    "[신규] 박정현 의원, 대덕구 법동시장 ‘전통시장 육성사업’ 선정 환영 — 시민행정신문",
+    "[신규] 지식재산처, 특허 300만 호 시대, 지식재산(IP) 선도국가 도약 — 시민행정신문",
+    "[신규] 해양수산부, 저수온 재난 예·경보 '주의' 단계 발령 — 시민행정신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 51550981568,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51550981568",
-  "request_id": "cron-202612240900",
+  "run_id": 51580580861,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51580580861",
+  "request_id": "cron-202612241200",
   "trigger": "schedule",
-  "started_at": "2026-12-24T18:01:37+09:00",
-  "duration_sec": 105,
+  "started_at": "2026-12-24T21:01:27+09:00",
+  "duration_sec": 12,
+  "tasks": [
+    {
+      "id": "collect",
+      "status": "done",
+      "summary": "검색어 5개에서 121건"
+    },
+    {
+      "id": "digest",
+      "status": "done",
+      "summary": "오늘 105건 (신규 28건) · 시민행정신문 34건, 데일리안 7건, 뉴시스 5건"
+    }
+  ],
   "id": "news",
-  "updated_at": "2026-12-24T18:03:23+09:00"
+  "updated_at": "2026-12-24T21:01:40+09:00"
 }
