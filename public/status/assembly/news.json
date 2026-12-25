@@ -3,38 +3,38 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 3건, 실패 0건, 13초",
+  "summary": "신규 3건, 실패 0건, 14초",
   "counts": {
     "new": 3,
     "failed": 0,
-    "total": 8540
+    "total": 8543
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 3건, 실패 0건, 13초",
-    "[신규] 개혁신당 첫 당론 ‘曺파면저지’…“전남대, 마지막 기회준것” — 문화일보",
-    "[신규] 김철근 개혁신당 용인병 당협위원장, 대법원장 탄핵 반대 1인 시위 12회째 — 용인일보",
-    "[신규] 「 희귀난치성질환 환우와 동행하는 의원모임 」 공식 출범 — nbn 시사경제"
+    "신규 3건, 실패 0건, 14초",
+    "[신규] [수협은행장 레이스] 행장 선임 파행 속 부행장 6인 전원 연임행 : 네이버 블로그 — Naver Blog",
+    "[신규] \"탄핵 철회\" 野 총력 공세…다시 나온 장동혁 사퇴론 — 연합뉴스",
+    "[신규] 당진시 경제회복지원금 17만원..본예산 역대 최대 240억 삭감 — 당진신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 51736092562,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51736092562",
-  "request_id": "cron-202612250600",
+  "run_id": 51759464877,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51759464877",
+  "request_id": "cron-202612250900",
   "trigger": "schedule",
-  "started_at": "2026-12-25T15:01:29+09:00",
-  "duration_sec": 13,
+  "started_at": "2026-12-25T18:01:31+09:00",
+  "duration_sec": 14,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 49건"
+      "summary": "검색어 5개에서 28건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 27건 (신규 3건) · 시민행정신문 4건, 경향신문 2건, 문화일보 2건"
+      "summary": "오늘 30건 (신규 3건) · 시민행정신문 4건, 경향신문 2건, 문화일보 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-25T15:01:44+09:00"
+  "updated_at": "2026-12-25T18:01:46+09:00"
 }
