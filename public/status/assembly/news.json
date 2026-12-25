@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": false,
+  "ok": true,
   "running": false,
-  "summary": "신규 3건, 실패 1건, 13초",
+  "summary": "신규 5건, 실패 0건, 18초",
   "counts": {
-    "new": 3,
-    "failed": 1,
-    "total": 8374
+    "new": 5,
+    "failed": 0,
+    "total": 8379
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 3건, 실패 1건, 13초",
-    "[신규] [단독]AI가 찾은 법의 허점 602개…오탈자 수두룩, ‘제재 사각지대’도 — 동아일보",
-    "[신규] 여, 조희대 대법원장 탄핵 반대 대학생 비판에...야 \"오만한 선민의식\" 일제 반격 — 서울뉴스통신",
-    "[신규] 컴백 앞둔 아이유, ‘간식’ 선결제 요구에 SNS 댓글창 닫았다…에일리·최시훈, 결혼 1년8개월 만에 파경 [주간사건일지] — 서울신문",
-    "[실패] 이준석: 뉴스 요청 실패: '이준석' 기사 목록을 받지 못했습니다 (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%9D%B4%EC%A4%80%EC%84%9D%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko)"
+    "신규 5건, 실패 0건, 18초",
+    "[신규] 개혁신당, 대학생 집회 비판한 여권에 “민주화 경력으로 정당화 안 돼” — 재경일보",
+    "[신규] 도의회 의장 출신 박상수 삼척시장 재선, '다시 삼척의 시대' 선언…3603억 원 중입자 의료클러스터로 석탄산업 전환 승부 — CEO저널",
+    "[신규] 깃발은 간데없고 권력의지만 나부낀다 — 한국NGO신문",
+    "[신규] 모교 후배들이 대신 사과하는데...李, 성탄메시지에서도 대학가 규탄 '외면' — 펜앤마이크"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 51825873654,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51825873654",
-  "request_id": "cron-202612251800",
+  "run_id": 51847342097,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51847342097",
+  "request_id": "cron-202612252100",
   "trigger": "schedule",
-  "started_at": "2026-12-26T03:01:38+09:00",
-  "duration_sec": 13,
+  "started_at": "2026-12-26T06:01:37+09:00",
+  "duration_sec": 18,
   "tasks": [
     {
       "id": "collect",
-      "status": "error",
-      "summary": "검색어 5개에서 15건, 실패 1개"
+      "status": "done",
+      "summary": "검색어 5개에서 26건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 7건 (신규 3건) · KBS 뉴스 1건, 뉴시스 1건, 동아일보 1건"
+      "summary": "오늘 12건 (신규 5건) · CEO저널 1건, KBS 뉴스 1건, 뉴시스 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-26T03:01:51+09:00"
+  "updated_at": "2026-12-26T06:01:55+09:00"
 }
