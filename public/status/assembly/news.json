@@ -1,40 +1,40 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": false,
+  "ok": true,
   "running": false,
-  "summary": "신규 2건, 실패 1건, 19초",
+  "summary": "신규 3건, 실패 0건, 10초",
   "counts": {
-    "new": 2,
-    "failed": 1,
-    "total": 8534
+    "new": 3,
+    "failed": 0,
+    "total": 8537
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 2건, 실패 1건, 19초",
-    "[신규] 창당 2년여 만에 벼랑 끝 개혁신당…총선 앞 독자 생존 시험대 — 뉴스1",
-    "[신규] 개혁신당, 첫 당론으로 '조희대 대법원장 파면 저지' 채택 — 스페셜타임스",
-    "[실패] 이준석: 뉴스 요청 실패: '이준석' 기사 목록을 받지 못했습니다 (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%9D%B4%EC%A4%80%EC%84%9D%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko)"
+    "신규 3건, 실패 0건, 10초",
+    "[신규] [르포] '먼가 작고 귀여운' 게 뭐길래?…새벽잠 깨운 2030의 덕심 — 노컷뉴스",
+    "[신규] 개혁신당, '조희대 파면 저지' 1호 당론…\"전남대, 마지막 기회준 것\" — m.news.sbs.co.kr",
+    "[신규] 대학생들 거리로 나오는데...\"이 대통령, 이 꽉 깨물고 못 본 척\" 직격 — 인사이트"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 51690500034,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51690500034",
-  "request_id": "cron-202612250000",
+  "run_id": 51713603074,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51713603074",
+  "request_id": "cron-202612250300",
   "trigger": "schedule",
-  "started_at": "2026-12-25T09:01:33+09:00",
-  "duration_sec": 19,
+  "started_at": "2026-12-25T12:01:27+09:00",
+  "duration_sec": 10,
   "tasks": [
     {
       "id": "collect",
-      "status": "error",
-      "summary": "검색어 5개에서 75건, 실패 1개"
+      "status": "done",
+      "summary": "검색어 5개에서 67건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 21건 (신규 2건) · 시민행정신문 4건, 경향신문 2건, 인터넷타임즈 2건"
+      "summary": "오늘 24건 (신규 3건) · 시민행정신문 4건, 경향신문 2건, 인터넷타임즈 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-25T09:01:53+09:00"
+  "updated_at": "2026-12-25T12:01:38+09:00"
 }
