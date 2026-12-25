@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": true,
+  "ok": false,
   "running": false,
-  "summary": "신규 4건, 실패 0건, 10초",
+  "summary": "신규 3건, 실패 1건, 13초",
   "counts": {
-    "new": 4,
-    "failed": 0,
-    "total": 8371
+    "new": 3,
+    "failed": 1,
+    "total": 8374
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 4건, 실패 0건, 10초",
-    "[신규] \"박상용에 사형 선고한 격\"..대장동 수사검사 개탄! : 양영태박사 TV — 인터넷타임즈",
-    "[신규] [뉴스레터K] 조희대 탄핵 후폭풍…보수연대 가능성은? — KBS 뉴스",
-    "[신규] 野, 曺 탄핵 규탄 대학생 비판한 여권에 \"기득권 권력의 민낯…오만한 선민의식\" — 뉴시스",
-    "[신규] [팝업뉴스] [심층인터뷰] 구재이 한국세무사회장 “세금제도의 주인은 국민이다” — 팝업뉴스"
+    "신규 3건, 실패 1건, 13초",
+    "[신규] [단독]AI가 찾은 법의 허점 602개…오탈자 수두룩, ‘제재 사각지대’도 — 동아일보",
+    "[신규] 여, 조희대 대법원장 탄핵 반대 대학생 비판에...야 \"오만한 선민의식\" 일제 반격 — 서울뉴스통신",
+    "[신규] 컴백 앞둔 아이유, ‘간식’ 선결제 요구에 SNS 댓글창 닫았다…에일리·최시훈, 결혼 1년8개월 만에 파경 [주간사건일지] — 서울신문",
+    "[실패] 이준석: 뉴스 요청 실패: '이준석' 기사 목록을 받지 못했습니다 (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%9D%B4%EC%A4%80%EC%84%9D%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko)"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 51803685147,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51803685147",
-  "request_id": "cron-202612251500",
+  "run_id": 51825873654,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51825873654",
+  "request_id": "cron-202612251800",
   "trigger": "schedule",
-  "started_at": "2026-12-26T00:01:32+09:00",
-  "duration_sec": 10,
+  "started_at": "2026-12-26T03:01:38+09:00",
+  "duration_sec": 13,
   "tasks": [
     {
       "id": "collect",
-      "status": "done",
-      "summary": "검색어 5개에서 21건"
+      "status": "error",
+      "summary": "검색어 5개에서 15건, 실패 1개"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 4건 (신규 4건) · KBS 뉴스 1건, 뉴시스 1건, 인터넷타임즈 1건"
+      "summary": "오늘 7건 (신규 3건) · KBS 뉴스 1건, 뉴시스 1건, 동아일보 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-26T00:01:43+09:00"
+  "updated_at": "2026-12-26T03:01:51+09:00"
 }
