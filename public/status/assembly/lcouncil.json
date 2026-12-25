@@ -3,28 +3,28 @@
   "dept": "research",
   "ok": false,
   "running": false,
-  "summary": "신규 28건, 교체 0건, 실패 5건, 188.0분",
+  "summary": "신규 0건, 교체 0건, 실패 5건, 184.8분",
   "counts": {
-    "new": 28,
+    "new": 0,
     "replaced": 0,
     "failed": 5,
     "total": 8438
   },
   "next_run": "매일 02:00",
   "log": [
-    "신규 28건, 교체 0건, 실패 5건, 188.0분",
+    "신규 0건, 교체 0건, 실패 5건, 184.8분",
     "[실패] 서울특별시의회: 국회 사이트에 연결할 수 없어요 (요청 실패(3회): https://ms.smc.seoul.kr/record/orderList.do — HTTPSConnectionPool(host='ms.smc.seoul.kr',)",
     "[실패] 경상남도의회 제2000회 교육사회위원회행정사무감사 (2000.06.26 월요일): 요청 실패(3회): https://council.gyeongnam.go.kr/record/recordView.do?key=e168560fbd28",
     "[실패] 경상남도의회 제2000회 농해양수산위원회행정사무감사 (2000.06.30 금요일): 요청 실패(3회): https://council.gyeongnam.go.kr/record/recordView.do?key=02f21774b394",
     "[실패] 경상남도의회 제1998회 교육사회위원회행정사무감사 (1998.11.27 금요일): 요청 실패(3회): https://council.gyeongnam.go.kr/record/recordView.do?key=97698f0ed090"
   ],
   "link": "https://drive.google.com/drive/folders/10Pf9m4v1R08Znthq4wrhw5g-yv4szs3S",
-  "run_id": 51630106873,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51630106873",
-  "request_id": "cron-202612241700",
+  "run_id": 51818539205,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51818539205",
+  "request_id": "cron-202612251700",
   "trigger": "schedule",
-  "started_at": "2026-12-25T02:01:44+09:00",
-  "duration_sec": 11278,
+  "started_at": "2026-12-26T02:01:32+09:00",
+  "duration_sec": 11088,
   "tasks": [
     {
       "id": "scan",
@@ -34,9 +34,9 @@
     {
       "id": "fetch",
       "status": "error",
-      "summary": "신규 28건, 교체 0건"
+      "summary": "신규 0건, 교체 0건"
     }
   ],
   "id": "lcouncil",
-  "updated_at": "2026-12-25T05:09:43+09:00"
+  "updated_at": "2026-12-26T05:06:21+09:00"
 }
