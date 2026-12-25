@@ -1,40 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": true,
+  "ok": false,
   "running": false,
-  "summary": "신규 3건, 실패 0건, 14초",
+  "summary": "신규 3건, 실패 2건, 24초",
   "counts": {
     "new": 3,
-    "failed": 0,
-    "total": 8543
+    "failed": 2,
+    "total": 8546
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 3건, 실패 0건, 14초",
-    "[신규] [수협은행장 레이스] 행장 선임 파행 속 부행장 6인 전원 연임행 : 네이버 블로그 — Naver Blog",
-    "[신규] \"탄핵 철회\" 野 총력 공세…다시 나온 장동혁 사퇴론 — 연합뉴스",
-    "[신규] 당진시 경제회복지원금 17만원..본예산 역대 최대 240억 삭감 — 당진신문"
+    "신규 3건, 실패 2건, 24초",
+    "[신규] 연수구 예결위, 누리집 개편비 4억9491만원 삭감…선학동 도로엔 1억원 증액 [자치의정브리핑 쇼츠] — 자치의정브리핑",
+    "[신규] 인천시 예결위, 천원주택 지원 14억원 삭감…대상포진 접종 지원은 6.75배로 [자치의정브리핑 쇼츠] — 자치의정브리핑",
+    "[신규] 백승기 예결위원장 “도민 삶 지키는 예산 집중” — 동방일보",
+    "[실패] 이준석: 뉴스 요청 실패: '이준석' 기사 목록을 받지 못했습니다 (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%9D%B4%EC%A4%80%EC%84%9D%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko)"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 51759464877,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51759464877",
-  "request_id": "cron-202612250900",
+  "run_id": 51781724497,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51781724497",
+  "request_id": "cron-202612251200",
   "trigger": "schedule",
-  "started_at": "2026-12-25T18:01:31+09:00",
-  "duration_sec": 14,
+  "started_at": "2026-12-25T21:01:34+09:00",
+  "duration_sec": 24,
   "tasks": [
     {
       "id": "collect",
-      "status": "done",
-      "summary": "검색어 5개에서 28건"
+      "status": "error",
+      "summary": "검색어 5개에서 8건, 실패 2개"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 30건 (신규 3건) · 시민행정신문 4건, 경향신문 2건, 문화일보 2건"
+      "summary": "오늘 33건 (신규 3건) · 시민행정신문 4건, 경향신문 2건, 문화일보 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-25T18:01:46+09:00"
+  "updated_at": "2026-12-25T21:01:59+09:00"
 }
