@@ -1,41 +1,40 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": true,
+  "ok": false,
   "running": false,
-  "summary": "신규 4건, 실패 0건, 12초",
+  "summary": "신규 2건, 실패 1건, 19초",
   "counts": {
-    "new": 4,
-    "failed": 0,
-    "total": 8532
+    "new": 2,
+    "failed": 1,
+    "total": 8534
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 4건, 실패 0건, 12초",
-    "[신규] 총학 공동행동의 다음 단계는 바로 이 것! : 양영태박사 TV — 인터넷타임즈",
-    "[신규] 제주도, 제19회 대한민국 지방재정대상 ‘장관상’ 수상 — 외교저널",
-    "[신규] “李, 이 꽉 깨물고 대학생들 못 본 척…‘나는 안보여, 나는 안보여’”[법정모독 업앤다운] — 동아일보",
-    "[신규] 추미애호 민선 9기 경기도 첫 해, 재정의 틀 바꾸고 미래산업·민생·균형발전 새 길 열다 — 뉴스피크"
+    "신규 2건, 실패 1건, 19초",
+    "[신규] 창당 2년여 만에 벼랑 끝 개혁신당…총선 앞 독자 생존 시험대 — 뉴스1",
+    "[신규] 개혁신당, 첫 당론으로 '조희대 대법원장 파면 저지' 채택 — 스페셜타임스",
+    "[실패] 이준석: 뉴스 요청 실패: '이준석' 기사 목록을 받지 못했습니다 (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%9D%B4%EC%A4%80%EC%84%9D%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko)"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 51666197740,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51666197740",
-  "request_id": "cron-202612242100",
+  "run_id": 51690500034,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51690500034",
+  "request_id": "cron-202612250000",
   "trigger": "schedule",
-  "started_at": "2026-12-25T06:01:28+09:00",
-  "duration_sec": 12,
+  "started_at": "2026-12-25T09:01:33+09:00",
+  "duration_sec": 19,
   "tasks": [
     {
       "id": "collect",
-      "status": "done",
-      "summary": "검색어 5개에서 128건"
+      "status": "error",
+      "summary": "검색어 5개에서 75건, 실패 1개"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 19건 (신규 4건) · 시민행정신문 4건, 경향신문 2건, 인터넷타임즈 2건"
+      "summary": "오늘 21건 (신규 2건) · 시민행정신문 4건, 경향신문 2건, 인터넷타임즈 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-25T06:01:41+09:00"
+  "updated_at": "2026-12-25T09:01:53+09:00"
 }
