@@ -3,38 +3,36 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 2건, 실패 0건, 12초",
+  "summary": "신규 1건, 실패 0건, 13초",
   "counts": {
-    "new": 2,
+    "new": 1,
     "failed": 0,
-    "total": 8263
+    "total": 8264
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 2건, 실패 0건, 12초",
-    "[신규] 홍준표, 李에 엄중 경고! \"대통령이 침묵할수록....\" : 양영태박사 TV — 인터넷타임즈",
-    "[신규] 보수 야권 ‘창당설’ 솔솔…“장동혁 뺀 신당” “한동훈 신당” — 한겨레",
-    "[정리] 오래된 기록 147건 삭제"
+    "신규 1건, 실패 0건, 13초",
+    "[신규] 대학생·교복부대 이어 넥타이부대까지…거세지는 ‘이재명 압박’ — 일요서울i"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 51964941496,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51964941496",
-  "request_id": "cron-202612261500",
+  "run_id": 51986512682,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51986512682",
+  "request_id": "cron-202612261800",
   "trigger": "schedule",
-  "started_at": "2026-12-27T00:01:41+09:00",
-  "duration_sec": 12,
+  "started_at": "2026-12-27T03:01:32+09:00",
+  "duration_sec": 13,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 21건"
+      "summary": "검색어 5개에서 17건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 2건 (신규 2건) · 인터넷타임즈 1건, 한겨레 1건"
+      "summary": "오늘 3건 (신규 1건) · 인터넷타임즈 1건, 일요서울i 1건, 한겨레 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-27T00:01:54+09:00"
+  "updated_at": "2026-12-27T03:01:46+09:00"
 }
