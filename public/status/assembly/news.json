@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 5건, 실패 0건, 18초",
+  "summary": "신규 9건, 실패 0건, 19초",
   "counts": {
-    "new": 5,
+    "new": 9,
     "failed": 0,
-    "total": 8379
+    "total": 8388
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 5건, 실패 0건, 18초",
-    "[신규] 개혁신당, 대학생 집회 비판한 여권에 “민주화 경력으로 정당화 안 돼” — 재경일보",
-    "[신규] 도의회 의장 출신 박상수 삼척시장 재선, '다시 삼척의 시대' 선언…3603억 원 중입자 의료클러스터로 석탄산업 전환 승부 — CEO저널",
-    "[신규] 깃발은 간데없고 권력의지만 나부낀다 — 한국NGO신문",
-    "[신규] 모교 후배들이 대신 사과하는데...李, 성탄메시지에서도 대학가 규탄 '외면' — 펜앤마이크"
+    "신규 9건, 실패 0건, 19초",
+    "[신규] 라오스국립대학교 한국어학과 장학금 수여식…효종스님, 학생 10명에 장학금 전달 — 시민행정신문",
+    "[신규] 이준석, 테크볼 초대 금메달⋯생업 포 — 이투데이",
+    "[신규] 대학가 때린 범여 운동권에... 野 \"민주화 경력이 평생 벼슬이냐\" — 조선일보",
+    "[신규] [오늘의 주요일정] 정치·정부 (26일, 토) — 뉴스1"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 51847342097,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51847342097",
-  "request_id": "cron-202612252100",
+  "run_id": 51867844868,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51867844868",
+  "request_id": "cron-202612260000",
   "trigger": "schedule",
-  "started_at": "2026-12-26T06:01:37+09:00",
-  "duration_sec": 18,
+  "started_at": "2026-12-26T09:01:22+09:00",
+  "duration_sec": 19,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 26건"
+      "summary": "검색어 5개에서 30건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 12건 (신규 5건) · CEO저널 1건, KBS 뉴스 1건, 뉴시스 1건"
+      "summary": "오늘 21건 (신규 9건) · 재경일보 2건, 펜앤마이크 2건, CEO저널 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-26T06:01:55+09:00"
+  "updated_at": "2026-12-26T09:01:42+09:00"
 }
