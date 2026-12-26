@@ -3,7 +3,7 @@
   "dept": "review",
   "ok": true,
   "running": false,
-  "summary": "신규 0건, 전송 0건, 실패 0건, 17초",
+  "summary": "신규 0건, 전송 0건, 실패 0건, 14초",
   "counts": {
     "new": 0,
     "sent": 0,
@@ -11,15 +11,15 @@
   },
   "next_run": "매일 09:00",
   "log": [
-    "신규 0건, 전송 0건, 실패 0건, 17초"
+    "신규 0건, 전송 0건, 실패 0건, 14초"
   ],
   "link": "",
-  "run_id": 51690504876,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51690504876",
-  "request_id": "cron-202612250000",
+  "run_id": 51867848095,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51867848095",
+  "request_id": "cron-202612260000",
   "trigger": "schedule",
-  "started_at": "2026-12-25T09:01:37+09:00",
-  "duration_sec": 17,
+  "started_at": "2026-12-26T09:01:24+09:00",
+  "duration_sec": 14,
   "tasks": [
     {
       "id": "collect",
@@ -33,5 +33,5 @@
     }
   ],
   "id": "hscity",
-  "updated_at": "2026-12-25T09:01:55+09:00"
+  "updated_at": "2026-12-26T09:01:39+09:00"
 }
