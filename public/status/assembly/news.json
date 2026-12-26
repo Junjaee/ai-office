@@ -3,39 +3,38 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 7건, 실패 0건, 17초",
+  "summary": "신규 3건, 실패 0건, 15초",
   "counts": {
-    "new": 7,
+    "new": 3,
     "failed": 0,
-    "total": 8401
+    "total": 8404
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 7건, 실패 0건, 17초",
-    "[신규] '진영'은 거부, '연대'는 확대…대학집회 새 문법 — 연합뉴스",
-    "[신규] 장동혁에 ‘지도부 일괄 사퇴’ 요구한 배현진… 4년 전엔 본인이, 2년 전엔 장동혁이 물러났다 — 세계일보",
-    "[신규] 역시 김재원 최고는 정치 심판이자 현자다!!! 김무성·이재오를 \"존경 못 받는 할배\"라 칭하며 점잖게 한 방.... : 양영태박사 TV — 인터넷타임즈",
-    "[신규] 성탄 휴전 중에도…푸틴, 내년 28만 6천 명 징집령 서명 — news.sbs.co.kr"
+    "신규 3건, 실패 0건, 15초",
+    "[신규] 한동훈 \"李, 끌려 내려오기 싫으면 曺탄핵 취소하라\"…국회 규탄 집회 — 뉴시스",
+    "[신규] 한동훈 \"86세대 끝, 이제 26세대 열려\"... 제2차 만민공동회 발언 — OBC 뉴스",
+    "[신규] 한동훈, '이 대통령, 끌려내려오기 싫으면 탄핵 취소하라'[뉴시스Pic] — 뉴시스"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 51906350844,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51906350844",
-  "request_id": "cron-202612260600",
+  "run_id": 51925248922,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/51925248922",
+  "request_id": "cron-202612260900",
   "trigger": "schedule",
-  "started_at": "2026-12-26T15:01:33+09:00",
-  "duration_sec": 17,
+  "started_at": "2026-12-26T18:01:30+09:00",
+  "duration_sec": 15,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 34건"
+      "summary": "검색어 5개에서 32건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 34건 (신규 7건) · news.sbs.co.kr 4건, 인터넷타임즈 2건, 재경일보 2건"
+      "summary": "오늘 37건 (신규 3건) · news.sbs.co.kr 4건, 뉴시스 3건, 인터넷타임즈 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-26T15:01:51+09:00"
+  "updated_at": "2026-12-26T18:01:46+09:00"
 }
