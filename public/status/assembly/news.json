@@ -3,27 +3,25 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 7건, 실패 0건, 11초",
+  "summary": "신규 2건, 실패 0건, 15초",
   "counts": {
-    "new": 7,
+    "new": 2,
     "failed": 0,
-    "total": 8215
+    "total": 8217
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 7건, 실패 0건, 11초",
-    "[신규] 대법원장 탄핵 '규탄' 빼버렸던 제주대 총학생회장, 결국 탄핵되나? : 양영태박사 TV — 인터넷타임즈",
-    "[신규] 국토지리정보원, 새로 제작한 세계지도·대한민국전도, 국내외 교육 현장으로 보급 확대 — 시민행정신문",
-    "[신규] 경남지역 정당, 제2차 공공기관 이전 발표에 일제히 반발 — 경남신문",
-    "[신규] 김정철 “李정권, 스스로 내려놓지 못하면 끌어내릴 수밖에” — 문화일보"
+    "신규 2건, 실패 0건, 15초",
+    "[신규] [연말특집/되돌아보는 2026년] 충남방송 선정 서산시 5대 뉴스 — LG헬로비전",
+    "[신규] 이 대통령 '권한' 발언…야권 \"독재 선언\" 반발 — 재경일보"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 52126775121,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52126775121",
-  "request_id": "cron-202612271500",
+  "run_id": 52149052522,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52149052522",
+  "request_id": "cron-202612271800",
   "trigger": "schedule",
-  "started_at": "2026-12-28T00:01:30+09:00",
-  "duration_sec": 11,
+  "started_at": "2026-12-28T03:01:32+09:00",
+  "duration_sec": 15,
   "tasks": [
     {
       "id": "collect",
@@ -33,9 +31,9 @@
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 7건 (신규 7건) · 경남신문 1건, 대전일보 1건, 더코리아 1건"
+      "summary": "오늘 9건 (신규 2건) · LG헬로비전 1건, 경남신문 1건, 대전일보 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-28T00:01:41+09:00"
+  "updated_at": "2026-12-28T03:01:47+09:00"
 }
