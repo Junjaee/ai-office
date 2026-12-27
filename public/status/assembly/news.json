@@ -3,38 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 3건, 실패 0건, 13초",
+  "summary": "신규 5건, 실패 0건, 18초",
   "counts": {
-    "new": 3,
+    "new": 5,
     "failed": 0,
-    "total": 8267
+    "total": 8272
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 3건, 실패 0건, 13초",
-    "[신규] [오늘의 주요일정] 정치·정부 (27일, 일) — 뉴스1",
-    "[신규] 총선 1년 앞…“세금 풀고 靑인사 쇄신하면 승부 안갯속” — 에너지경제신문",
-    "[신규] DMZ 사고 못 막은 지뢰제거장비… 48억 들여 또 산다는 軍 — 조선일보"
+    "신규 5건, 실패 0건, 18초",
+    "[신규] [용인 지역신문 톱뉴스] 12월 27일(일) — 경기매일",
+    "[신규] 김어준 그 극좌언론인 몰락의 시그널!! : 양영태박사 TV — 인터넷타임즈",
+    "[신규] 국민의힘, 李대통령 필버 중단·한은 이전 요구에 반발 — 재경일보",
+    "[신규] [기 기자의 2028년 총선 추적④] 중차대한 시기, 국힘은 어디로? 보수 대통합인가? 당권 재편인가? — 독립신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 52007998287,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52007998287",
-  "request_id": "cron-202612262100",
+  "run_id": 52028535658,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52028535658",
+  "request_id": "cron-202612270000",
   "trigger": "schedule",
-  "started_at": "2026-12-27T06:01:31+09:00",
-  "duration_sec": 13,
+  "started_at": "2026-12-27T09:01:25+09:00",
+  "duration_sec": 18,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 23건"
+      "summary": "검색어 5개에서 26건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 6건 (신규 3건) · 뉴스1 1건, 에너지경제신문 1건, 인터넷타임즈 1건"
+      "summary": "오늘 11건 (신규 5건) · 인터넷타임즈 2건, 경기매일 1건, 글로벌뉴스통신GNA 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-27T06:01:45+09:00"
+  "updated_at": "2026-12-27T09:01:43+09:00"
 }
