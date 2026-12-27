@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 5건, 실패 0건, 18초",
+  "summary": "신규 9건, 실패 0건, 10초",
   "counts": {
-    "new": 5,
+    "new": 9,
     "failed": 0,
-    "total": 8272
+    "total": 8281
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 5건, 실패 0건, 18초",
-    "[신규] [용인 지역신문 톱뉴스] 12월 27일(일) — 경기매일",
-    "[신규] 김어준 그 극좌언론인 몰락의 시그널!! : 양영태박사 TV — 인터넷타임즈",
-    "[신규] 국민의힘, 李대통령 필버 중단·한은 이전 요구에 반발 — 재경일보",
-    "[신규] [기 기자의 2028년 총선 추적④] 중차대한 시기, 국힘은 어디로? 보수 대통합인가? 당권 재편인가? — 독립신문"
+    "신규 9건, 실패 0건, 10초",
+    "[신규] 이준석 \"이재명-한동훈, 맨날 '조작 타령'...자기 살 궁리만, 좀생이 '법비'들, 하는 것 보면 딱 尹\"[KBC 뉴스메이커] — KBC광주방송",
+    "[신규] 지지율 30% 이준석 ‘돌풍’에…나경원 \"당대표, 스포츠카가 이끌 자리 아냐\" — JTBC",
+    "[신규] '박근혜 키즈' 이준석 \"발탁했던 분이 '좋은 선택' 느끼도록 정치하겠다\" — 뉴스1",
+    "[신규] 여야, 연말 일몰법안·한국은행 이전 놓고 공방...대법원장 탄핵 갈등 지속 — M이코노미뉴스"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 52028535658,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52028535658",
-  "request_id": "cron-202612270000",
+  "run_id": 52047787965,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52047787965",
+  "request_id": "cron-202612270300",
   "trigger": "schedule",
-  "started_at": "2026-12-27T09:01:25+09:00",
-  "duration_sec": 18,
+  "started_at": "2026-12-27T12:01:33+09:00",
+  "duration_sec": 10,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 26건"
+      "summary": "검색어 5개에서 34건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 11건 (신규 5건) · 인터넷타임즈 2건, 경기매일 1건, 글로벌뉴스통신GNA 1건"
+      "summary": "오늘 20건 (신규 9건) · 뉴스1 2건, 인터넷타임즈 2건, 재경일보 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-27T09:01:43+09:00"
+  "updated_at": "2026-12-27T12:01:43+09:00"
 }
