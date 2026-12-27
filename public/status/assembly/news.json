@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": true,
+  "ok": false,
   "running": false,
-  "summary": "신규 14건, 실패 0건, 14초",
+  "summary": "신규 14건, 실패 1건, 20초",
   "counts": {
     "new": 14,
-    "failed": 0,
-    "total": 8310
+    "failed": 1,
+    "total": 8324
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 14건, 실패 0건, 14초",
-    "[신규] 이준석 \"李대통령-한동훈, 맨날 '조작 타령'...자기 살 궁리만, 좀생이 '법비'들, 하는 것 보면 딱 尹\"[KBC 뉴스메이커] — KBC광주방송",
-    "[신규] 이재명 대통령 부부, 명동대성당 성탄 미사 및 새문안교회 성탄 예배 — 시민행정신문",
-    "[신규] 이재명 “권한은 맡겨진 힘”…국민의힘·개혁신당 일제히 반발 — 재경일보",
-    "[신규] 野, 李대통령 '권한' 발언에 맹공…\"국민 무시한 독재 선언\"(종합) — 연합뉴스"
+    "신규 14건, 실패 1건, 20초",
+    "[신규] 외교부, 한일 외교장관 통화 — 시민행정신문",
+    "[신규] 제주도, 주말 긴급 회의… “최선의 결과 얻을 때까지 총력 투쟁” — 외교저널",
+    "[신규] [포토] 안철수 기자회견 '이준석 제명하라' — 일요시사",
+    "[신규] 행정안전부 장관, 전남광주시 진도군 선박(석유제품운반선) 충돌, 해양오염 사고 관련 긴급지시 — 시민행정신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 52085002180,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52085002180",
-  "request_id": "cron-202612270900",
+  "run_id": 52105324294,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52105324294",
+  "request_id": "cron-202612271200",
   "trigger": "schedule",
-  "started_at": "2026-12-27T18:01:33+09:00",
-  "duration_sec": 14,
+  "started_at": "2026-12-27T21:01:33+09:00",
+  "duration_sec": 20,
   "tasks": [
     {
       "id": "collect",
-      "status": "done",
-      "summary": "검색어 5개에서 58건"
+      "status": "error",
+      "summary": "검색어 5개에서 64건, 실패 1개"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 49건 (신규 14건) · 재경일보 5건, KBC광주방송 3건, 시민행정신문 3건"
+      "summary": "오늘 63건 (신규 14건) · 시민행정신문 5건, 재경일보 5건, 조선일보 4건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-27T18:01:48+09:00"
+  "updated_at": "2026-12-27T21:01:54+09:00"
 }
