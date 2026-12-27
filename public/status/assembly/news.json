@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": false,
+  "ok": true,
   "running": false,
-  "summary": "신규 14건, 실패 1건, 20초",
+  "summary": "신규 7건, 실패 0건, 11초",
   "counts": {
-    "new": 14,
-    "failed": 1,
-    "total": 8324
+    "new": 7,
+    "failed": 0,
+    "total": 8215
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 14건, 실패 1건, 20초",
-    "[신규] 외교부, 한일 외교장관 통화 — 시민행정신문",
-    "[신규] 제주도, 주말 긴급 회의… “최선의 결과 얻을 때까지 총력 투쟁” — 외교저널",
-    "[신규] [포토] 안철수 기자회견 '이준석 제명하라' — 일요시사",
-    "[신규] 행정안전부 장관, 전남광주시 진도군 선박(석유제품운반선) 충돌, 해양오염 사고 관련 긴급지시 — 시민행정신문"
+    "신규 7건, 실패 0건, 11초",
+    "[신규] 대법원장 탄핵 '규탄' 빼버렸던 제주대 총학생회장, 결국 탄핵되나? : 양영태박사 TV — 인터넷타임즈",
+    "[신규] 국토지리정보원, 새로 제작한 세계지도·대한민국전도, 국내외 교육 현장으로 보급 확대 — 시민행정신문",
+    "[신규] 경남지역 정당, 제2차 공공기관 이전 발표에 일제히 반발 — 경남신문",
+    "[신규] 김정철 “李정권, 스스로 내려놓지 못하면 끌어내릴 수밖에” — 문화일보"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 52105324294,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52105324294",
-  "request_id": "cron-202612271200",
+  "run_id": 52126775121,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52126775121",
+  "request_id": "cron-202612271500",
   "trigger": "schedule",
-  "started_at": "2026-12-27T21:01:33+09:00",
-  "duration_sec": 20,
+  "started_at": "2026-12-28T00:01:30+09:00",
+  "duration_sec": 11,
   "tasks": [
     {
       "id": "collect",
-      "status": "error",
-      "summary": "검색어 5개에서 64건, 실패 1개"
+      "status": "done",
+      "summary": "검색어 5개에서 63건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 63건 (신규 14건) · 시민행정신문 5건, 재경일보 5건, 조선일보 4건"
+      "summary": "오늘 7건 (신규 7건) · 경남신문 1건, 대전일보 1건, 더코리아 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-27T21:01:54+09:00"
+  "updated_at": "2026-12-28T00:01:41+09:00"
 }
