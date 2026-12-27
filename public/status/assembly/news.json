@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 9건, 실패 0건, 10초",
+  "summary": "신규 15건, 실패 0건, 13초",
   "counts": {
-    "new": 9,
+    "new": 15,
     "failed": 0,
-    "total": 8281
+    "total": 8296
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 9건, 실패 0건, 10초",
-    "[신규] 이준석 \"이재명-한동훈, 맨날 '조작 타령'...자기 살 궁리만, 좀생이 '법비'들, 하는 것 보면 딱 尹\"[KBC 뉴스메이커] — KBC광주방송",
-    "[신규] 지지율 30% 이준석 ‘돌풍’에…나경원 \"당대표, 스포츠카가 이끌 자리 아냐\" — JTBC",
-    "[신규] '박근혜 키즈' 이준석 \"발탁했던 분이 '좋은 선택' 느끼도록 정치하겠다\" — 뉴스1",
-    "[신규] 여야, 연말 일몰법안·한국은행 이전 놓고 공방...대법원장 탄핵 갈등 지속 — M이코노미뉴스"
+    "신규 15건, 실패 0건, 13초",
+    "[신규] ‘정치 입문 15년’ 이준석 “朴, 좋은 선택이었다고 느끼도록 정치할 것” — 인디포커스",
+    "[신규] '박근혜 키즈' 이준석, 발탁 15년…\"좋은 선택이었다는 것 느끼도록 정치하겠다\" — 뉴시스",
+    "[신규] 중소벤처기업부, 가산금리는 낮추고 경영회복에 힘을 — 시민행정신문",
+    "[신규] 김승원 의원, 장안구 전통시장·골목형 상점가 3곳 중기부 공모사업 선정 — 시민행정신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 52047787965,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52047787965",
-  "request_id": "cron-202612270300",
+  "run_id": 52066089922,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52066089922",
+  "request_id": "cron-202612270600",
   "trigger": "schedule",
-  "started_at": "2026-12-27T12:01:33+09:00",
-  "duration_sec": 10,
+  "started_at": "2026-12-27T15:01:30+09:00",
+  "duration_sec": 13,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 34건"
+      "summary": "검색어 5개에서 48건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 20건 (신규 9건) · 뉴스1 2건, 인터넷타임즈 2건, 재경일보 2건"
+      "summary": "오늘 35건 (신규 15건) · 재경일보 4건, KBC광주방송 2건, 뉴스1 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-27T12:01:43+09:00"
+  "updated_at": "2026-12-27T15:01:44+09:00"
 }
