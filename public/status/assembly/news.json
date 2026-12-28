@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 34건, 실패 0건, 12초",
+  "summary": "신규 28건, 실패 0건, 16초",
   "counts": {
-    "new": 34,
+    "new": 28,
     "failed": 0,
-    "total": 8266
+    "total": 8294
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 34건, 실패 0건, 12초",
-    "[신규] 김무성 \"張, 대사면령 내려야…부당제명 韓·이준석 복당돼야\" — 연합뉴스",
-    "[신규] 김무성 \"장동혁, 대사면령 내려야…부당제명 한동훈·이준석 복당돼야\" — 부산일보",
-    "[신규] 이준석, 박근혜 영입 15년에 '좋은 선택 느끼게 할 것' — 기독일보",
-    "[신규] 김무성, 장동혁에 \"극우 유튜버 손아귀서 벗어나야…한동훈·이준석 다 만나라\" — 폴리뉴스 Polinews"
+    "신규 28건, 실패 0건, 16초",
+    "[신규] 김무성 \"장동혁, 한동훈·이준석 복당 '대사면령' 내려야\" — www.hidomin.com",
+    "[신규] 김무성 “장동혁, 대사면령 내려라…한동훈·이준석 부당하게 제명 당해” — 시사저널",
+    "[신규] 김무성 “장동혁 ‘대사면령’ 내려라…한동훈·이준석 복당시켜야” — 매일경제",
+    "[신규] 김무성, 보수 대통합 재차 촉구… 장동혁에 ‘대사면령’ 주문하며 한동훈·이준석엔 복당 필요성 강조 — 로이슈"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 52213642456,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52213642456",
-  "request_id": "cron-202612280300",
+  "run_id": 52235968985,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52235968985",
+  "request_id": "cron-202612280600",
   "trigger": "schedule",
-  "started_at": "2026-12-28T12:01:26+09:00",
-  "duration_sec": 12,
+  "started_at": "2026-12-28T15:01:23+09:00",
+  "duration_sec": 16,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 80건"
+      "summary": "검색어 5개에서 89건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 58건 (신규 34건) · 뉴시스 4건, 뉴스핌 3건, 부산일보 3건"
+      "summary": "오늘 86건 (신규 28건) · 뉴시스 7건, 시민행정신문 7건, 재경일보 4건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-28T12:01:39+09:00"
+  "updated_at": "2026-12-28T15:01:39+09:00"
 }
