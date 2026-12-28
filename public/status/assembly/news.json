@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 28건, 실패 0건, 16초",
+  "summary": "신규 32건, 실패 0건, 14초",
   "counts": {
-    "new": 28,
+    "new": 32,
     "failed": 0,
-    "total": 8294
+    "total": 8326
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 28건, 실패 0건, 16초",
-    "[신규] 김무성 \"장동혁, 한동훈·이준석 복당 '대사면령' 내려야\" — www.hidomin.com",
-    "[신규] 김무성 “장동혁, 대사면령 내려라…한동훈·이준석 부당하게 제명 당해” — 시사저널",
-    "[신규] 김무성 “장동혁 ‘대사면령’ 내려라…한동훈·이준석 복당시켜야” — 매일경제",
-    "[신규] 김무성, 보수 대통합 재차 촉구… 장동혁에 ‘대사면령’ 주문하며 한동훈·이준석엔 복당 필요성 강조 — 로이슈"
+    "신규 32건, 실패 0건, 14초",
+    "[신규] 김무성 \"장동혁, 대사면 내려 대통합해야…한동훈·이준석 복당시켜야 정의\" — 한국일보",
+    "[신규] 백봉신사상 국힘 5명·민주당 4명…이성권 대상, 우원식·한병도·이준석 연속 수상 — 매일신문",
+    "[신규] 원로도 갈라진 국힘?…홍준표 “배신자 집단 안돼” vs 김무성 “한동훈·이준석 복당시켜야” — 매일경제",
+    "[신규] 민주당·국민의힘, 징계 파고 못 넘고 새해 맞나 — 인천일보"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 52235968985,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52235968985",
-  "request_id": "cron-202612280600",
+  "run_id": 52261777485,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52261777485",
+  "request_id": "cron-202612280900",
   "trigger": "schedule",
-  "started_at": "2026-12-28T15:01:23+09:00",
-  "duration_sec": 16,
+  "started_at": "2026-12-28T18:01:36+09:00",
+  "duration_sec": 14,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 89건"
+      "summary": "검색어 5개에서 125건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 86건 (신규 28건) · 뉴시스 7건, 시민행정신문 7건, 재경일보 4건"
+      "summary": "오늘 118건 (신규 32건) · 시민행정신문 14건, 뉴시스 9건, 경남미디어 4건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-28T15:01:39+09:00"
+  "updated_at": "2026-12-28T18:01:51+09:00"
 }
