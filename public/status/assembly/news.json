@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 10건, 실패 0건, 17초",
+  "summary": "신규 5건, 실패 0건, 11초",
   "counts": {
-    "new": 10,
+    "new": 5,
     "failed": 0,
-    "total": 8169
+    "total": 8174
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 10건, 실패 0건, 17초",
-    "[신규] 김무성, 장동혁에 대사면 요구…“한동훈 이준석 복당시켜야” — 서울경제",
-    "[신규] \"장동혁, 한동훈·이준석 복당시켜라\"... '대사면' 주문한 김무성 — 한국일보",
-    "[신규] 김무성 “총선승리 위해 '대사면' 내려 대통합 하자\" — 울산신문",
-    "[신규] 홍준표 “이준석 다시 받아들여야”…한동훈 복귀엔 반대 — 재경일보"
+    "신규 5건, 실패 0건, 11초",
+    "[신규] 김무성 “부당 제명 한동훈·이준석 모두 복당시켜야” — 대구신문",
+    "[신규] 김무성 \"장동혁, '대사면령' 내려 대통합하라... 유승민 이준석 공천줘야\" — YTN",
+    "[신규] 반향 미미했던 야당 대표의 200km 행진…내부선 “편협해선 지도자 못 돼” — 부산일보",
+    "[신규] 김무성, 한동훈 복당 촉구…\"장동혁, 대사면령 내려야\" — 프레시안"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 52353351854,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52353351854",
-  "request_id": "cron-202612281800",
+  "run_id": 52384633472,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52384633472",
+  "request_id": "cron-202612282100",
   "trigger": "schedule",
-  "started_at": "2026-12-29T03:01:30+09:00",
-  "duration_sec": 17,
+  "started_at": "2026-12-29T06:01:33+09:00",
+  "duration_sec": 11,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 142건"
+      "summary": "검색어 5개에서 144건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 20건 (신규 10건) · 인터넷타임즈 4건, 재경일보 2건, GIB 거제인터넷방송 1건"
+      "summary": "오늘 25건 (신규 5건) · 인터넷타임즈 4건, 뉴시스 2건, 재경일보 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-29T03:01:48+09:00"
+  "updated_at": "2026-12-29T06:01:45+09:00"
 }
