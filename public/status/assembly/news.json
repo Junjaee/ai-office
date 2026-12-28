@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": true,
+  "ok": false,
   "running": false,
-  "summary": "신규 5건, 실패 0건, 13초",
+  "summary": "신규 10건, 실패 1건, 23초",
   "counts": {
-    "new": 5,
-    "failed": 0,
-    "total": 8222
+    "new": 10,
+    "failed": 1,
+    "total": 8232
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 5건, 실패 0건, 13초",
-    "[신규] [오늘의 정치일정] 12월 28일(월) — 뉴스핌",
-    "[신규] “비난·반발해도 약속 지킨다” 이 대통령 발언에 野 “독재 선언”…한은 이전·조희대 탄핵 충돌 — 데일리25",
-    "[신규] [오늘의 국회일정] 국회의장·세미나·기자회견·주요 정당 - 12월 28일 — 뉴스핌",
-    "[신규] 국민과의 약속입니까, 피고인의 다짐입니까 — 한국NGO신문"
+    "신규 10건, 실패 1건, 23초",
+    "[신규] 국토교통부, 서울~홍성 40분대… 서해안 고속철도 시대 열린다 — 시민행정신문",
+    "[신규] 이 대통령 \"해야 할 일은 한다\"…국힘 \"독재 선언\" — news.sbs.co.kr",
+    "[신규] [속보] 이 대통령 지지율, 5주 만에 반등해 31.6%… 정당은 7주 연속 국힘이 앞서 — 부산일보",
+    "[신규] 민주 31.7% 국힘 45.7%…민주 0.4%p↑ 국힘 1.0%p↑[리얼미터] — 뉴시스"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 52170805037,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52170805037",
-  "request_id": "cron-202612272100",
+  "run_id": 52191782383,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52191782383",
+  "request_id": "cron-202612280000",
   "trigger": "schedule",
-  "started_at": "2026-12-28T06:01:32+09:00",
-  "duration_sec": 13,
+  "started_at": "2026-12-28T09:01:28+09:00",
+  "duration_sec": 23,
   "tasks": [
     {
       "id": "collect",
-      "status": "done",
-      "summary": "검색어 5개에서 65건"
+      "status": "error",
+      "summary": "검색어 5개에서 64건, 실패 1개"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 14건 (신규 5건) · 뉴스핌 2건, 인터넷타임즈 2건, LG헬로비전 1건"
+      "summary": "오늘 24건 (신규 10건) · 인터넷타임즈 3건, 뉴스핌 2건, 시민행정신문 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-28T06:01:46+09:00"
+  "updated_at": "2026-12-28T09:01:52+09:00"
 }
