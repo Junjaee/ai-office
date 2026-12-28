@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": false,
+  "ok": true,
   "running": false,
-  "summary": "신규 10건, 실패 1건, 23초",
+  "summary": "신규 34건, 실패 0건, 12초",
   "counts": {
-    "new": 10,
-    "failed": 1,
-    "total": 8232
+    "new": 34,
+    "failed": 0,
+    "total": 8266
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 10건, 실패 1건, 23초",
-    "[신규] 국토교통부, 서울~홍성 40분대… 서해안 고속철도 시대 열린다 — 시민행정신문",
-    "[신규] 이 대통령 \"해야 할 일은 한다\"…국힘 \"독재 선언\" — news.sbs.co.kr",
-    "[신규] [속보] 이 대통령 지지율, 5주 만에 반등해 31.6%… 정당은 7주 연속 국힘이 앞서 — 부산일보",
-    "[신규] 민주 31.7% 국힘 45.7%…민주 0.4%p↑ 국힘 1.0%p↑[리얼미터] — 뉴시스"
+    "신규 34건, 실패 0건, 12초",
+    "[신규] 김무성 \"張, 대사면령 내려야…부당제명 韓·이준석 복당돼야\" — 연합뉴스",
+    "[신규] 김무성 \"장동혁, 대사면령 내려야…부당제명 한동훈·이준석 복당돼야\" — 부산일보",
+    "[신규] 이준석, 박근혜 영입 15년에 '좋은 선택 느끼게 할 것' — 기독일보",
+    "[신규] 김무성, 장동혁에 \"극우 유튜버 손아귀서 벗어나야…한동훈·이준석 다 만나라\" — 폴리뉴스 Polinews"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 52191782383,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52191782383",
-  "request_id": "cron-202612280000",
+  "run_id": 52213642456,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52213642456",
+  "request_id": "cron-202612280300",
   "trigger": "schedule",
-  "started_at": "2026-12-28T09:01:28+09:00",
-  "duration_sec": 23,
+  "started_at": "2026-12-28T12:01:26+09:00",
+  "duration_sec": 12,
   "tasks": [
     {
       "id": "collect",
-      "status": "error",
-      "summary": "검색어 5개에서 64건, 실패 1개"
+      "status": "done",
+      "summary": "검색어 5개에서 80건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 24건 (신규 10건) · 인터넷타임즈 3건, 뉴스핌 2건, 시민행정신문 2건"
+      "summary": "오늘 58건 (신규 34건) · 뉴시스 4건, 뉴스핌 3건, 부산일보 3건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-28T09:01:52+09:00"
+  "updated_at": "2026-12-28T12:01:39+09:00"
 }
