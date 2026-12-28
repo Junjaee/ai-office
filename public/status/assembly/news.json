@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 11건, 실패 0건, 16초",
+  "summary": "신규 10건, 실패 0건, 14초",
   "counts": {
-    "new": 11,
+    "new": 10,
     "failed": 0,
-    "total": 8337
+    "total": 8159
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 11건, 실패 0건, 16초",
-    "[신규] 김무성 \"한동훈·이준석 부당하게 제명…복원시키는 게 정의\" — 한국경제",
-    "[신규] 김무성, 장동혁에 '대사면령' 촉구…\"한동훈·이준석 복당시켜야\" — 경북도민일보",
-    "[신규] 이준석, 백봉신사상 수상…'올해의 신사의원' 선정 — 이데일리",
-    "[신규] 경기 의원 4명 ‘백봉신사상’ 수상...신사의원 선정 — 경기신문"
+    "신규 10건, 실패 0건, 14초",
+    "[신규] 홍준표 “이준석은 누명 씌워 쫓아내…사과하고 다시 영입해야” — 중앙일보",
+    "[신규] 홍준표 \"이준석에 사과하고 재영입해야…한동훈 같은 者는 지옥 호수에\" — 매일신문",
+    "[신규] 홍준표 \"이준석, 누명 씌워 쫓아내\"…국민의힘에 재영입 촉구 — 뉴시스",
+    "[신규] '강제할 수 있는 힘'이라는 오만과 착각 ㅡ\"민주주의에서 투표로 얻은 권력은 '백지수표'가 결코 아니다!!\" : 양영태박사 TV — 인터넷타임즈"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 52290505231,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52290505231",
-  "request_id": "cron-202612281200",
+  "run_id": 52321063629,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52321063629",
+  "request_id": "cron-202612281500",
   "trigger": "schedule",
-  "started_at": "2026-12-28T21:01:27+09:00",
-  "duration_sec": 16,
+  "started_at": "2026-12-29T00:01:32+09:00",
+  "duration_sec": 14,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 129건"
+      "summary": "검색어 5개에서 132건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 129건 (신규 11건) · 시민행정신문 15건, 뉴시스 9건, 경남미디어 4건"
+      "summary": "오늘 10건 (신규 10건) · KBC광주방송 1건, 뉴시스 1건, 데일리안 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-28T21:01:45+09:00"
+  "updated_at": "2026-12-29T00:01:46+09:00"
 }
