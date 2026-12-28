@@ -3,40 +3,40 @@
   "dept": "research",
   "ok": false,
   "running": false,
-  "summary": "신규 106건, 교체 0건, 실패 2건, 200.1분",
+  "summary": "신규 4건, 교체 0건, 실패 3건, 193.8분",
   "counts": {
-    "new": 106,
+    "new": 4,
     "replaced": 0,
-    "failed": 2,
-    "total": 12797
+    "failed": 3,
+    "total": 7266
   },
   "next_run": "매일 02:00",
   "log": [
-    "신규 106건, 교체 0건, 실패 2건, 200.1분",
+    "신규 4건, 교체 0건, 실패 3건, 193.8분",
     "[실패] 서울특별시의회: 국회 사이트에 연결할 수 없어요 (요청 실패(3회): https://ms.smc.seoul.kr/record/orderList.do — HTTPSConnectionPool(host='ms.smc.seoul.kr',)",
     "[실패] 경상남도의회: 실행 중 문제가 생겼어요 ([SSL: UNEXPECTED_EOF_WHILE_READING] unexpected eof while reading (_ssl.c:2663))",
-    "[신규] 인천광역시의회 제10대/제314회/본회의_제5차_2026-12-15.txt",
-    "[신규] 인천광역시의회 제10대/제314회/문화복지위원회_제3차_2026-11-30.txt"
+    "[실패] 인천광역시의회: 국회 사이트에 연결할 수 없어요 (요청 실패(3회): https://record.icouncil.go.kr/assem/search/simple/LoadingList.json — HTTPSConnectionPool()",
+    "[신규] 전남광주통합특별시의회 제1대/제2026회/교육위원회인사청문회_제1차_2026-12-02.txt"
   ],
   "link": "https://drive.google.com/drive/folders/10Pf9m4v1R08Znthq4wrhw5g-yv4szs3S",
-  "run_id": 52141673059,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52141673059",
-  "request_id": "cron-202612271700",
+  "run_id": 52342738235,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52342738235",
+  "request_id": "cron-202612281700",
   "trigger": "schedule",
-  "started_at": "2026-12-28T02:01:29+09:00",
-  "duration_sec": 12008,
+  "started_at": "2026-12-29T02:01:36+09:00",
+  "duration_sec": 11628,
   "tasks": [
     {
       "id": "scan",
       "status": "error",
-      "summary": "의회 3/5곳 확인, 회의록 12315건"
+      "summary": "의회 2/5곳 확인, 회의록 7108건"
     },
     {
       "id": "fetch",
       "status": "done",
-      "summary": "신규 106건, 교체 0건"
+      "summary": "신규 4건, 교체 0건"
     }
   ],
   "id": "lcouncil",
-  "updated_at": "2026-12-28T05:21:38+09:00"
+  "updated_at": "2026-12-29T05:15:25+09:00"
 }
