@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 5건, 실패 0건, 11초",
+  "summary": "신규 9건, 실패 0건, 11초",
   "counts": {
-    "new": 5,
+    "new": 9,
     "failed": 0,
-    "total": 8174
+    "total": 8183
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 5건, 실패 0건, 11초",
-    "[신규] 김무성 “부당 제명 한동훈·이준석 모두 복당시켜야” — 대구신문",
-    "[신규] 김무성 \"장동혁, '대사면령' 내려 대통합하라... 유승민 이준석 공천줘야\" — YTN",
-    "[신규] 반향 미미했던 야당 대표의 200km 행진…내부선 “편협해선 지도자 못 돼” — 부산일보",
-    "[신규] 김무성, 한동훈 복당 촉구…\"장동혁, 대사면령 내려야\" — 프레시안"
+    "신규 9건, 실패 0건, 11초",
+    "[신규] 홍준표 “이준석, 사과하고 다시 영입해야…한동훈, 코키투스에 보내야” — 경기일보",
+    "[신규] 28회 백봉신사상 받는 개혁신당 이준석 의원 — 연합뉴스",
+    "[신규] 홍준표 “이준석은 누명 씌워 쫓아내, 재영입해야”…한동훈엔 “배신자” — 이데일리",
+    "[신규] “한동훈 뒷구멍 범죄, 이준석은 누명”…홍준표의 극단적 ‘선 긋기’ — 서울신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 52384633472,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52384633472",
-  "request_id": "cron-202612282100",
+  "run_id": 52413178639,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52413178639",
+  "request_id": "cron-202612290000",
   "trigger": "schedule",
-  "started_at": "2026-12-29T06:01:33+09:00",
+  "started_at": "2026-12-29T09:01:33+09:00",
   "duration_sec": 11,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 144건"
+      "summary": "검색어 5개에서 152건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 25건 (신규 5건) · 인터넷타임즈 4건, 뉴시스 2건, 재경일보 2건"
+      "summary": "오늘 34건 (신규 9건) · 인터넷타임즈 4건, 연합뉴스 3건, 뉴시스 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-29T06:01:45+09:00"
+  "updated_at": "2026-12-29T09:01:46+09:00"
 }
