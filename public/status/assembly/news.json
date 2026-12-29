@@ -3,39 +3,36 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 7건, 실패 0건, 13초",
+  "summary": "신규 1건, 실패 0건, 12초",
   "counts": {
-    "new": 7,
+    "new": 1,
     "failed": 0,
-    "total": 8103
+    "total": 8104
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 7건, 실패 0건, 13초",
-    "[신규] 방송미디어통신위원회, 보편적 시청권 보장 위해 각계 전문가 머리 맞댄다 — 시민행정신문",
-    "[신규] 장동혁에 잇따른 당내 직격탄…김무성 ‘대사면령’, 주호영·배현진 ‘자진 사퇴’ — 경기일보",
-    "[신규] 국가데이터처, ‘고령자 ‧ 사망자 ‧ 주택소유자’ 통계등록부 3종 신규 구축 및 서비스 개시 — 시민행정신문",
-    "[신규] 김민석 “조희대 탄핵, 민주주의에 한 획 그을 것” [정치오늘] — 시사오늘"
+    "신규 1건, 실패 0건, 12초",
+    "[신규] 국힘 '복당'으로 옥신각신, 원로들 의견도 갈렸다 : 김무성 \"대통합\", 홍준표 \"한동훈은 비열\" — 허프포스트코리아"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 52580869222,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52580869222",
-  "request_id": "cron-202612291800",
+  "run_id": 52612822736,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52612822736",
+  "request_id": "cron-202612292100",
   "trigger": "schedule",
-  "started_at": "2026-12-30T03:01:23+09:00",
-  "duration_sec": 13,
+  "started_at": "2026-12-30T06:01:29+09:00",
+  "duration_sec": 12,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 132건"
+      "summary": "검색어 5개에서 130건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 18건 (신규 7건) · 시민행정신문 3건, 인터넷타임즈 3건, KBC광주방송 2건"
+      "summary": "오늘 19건 (신규 1건) · 시민행정신문 3건, 인터넷타임즈 3건, KBC광주방송 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-30T03:01:37+09:00"
+  "updated_at": "2026-12-30T06:01:41+09:00"
 }
