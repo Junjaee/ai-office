@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 9건, 실패 0건, 11초",
+  "summary": "신규 34건, 실패 0건, 14초",
   "counts": {
-    "new": 9,
+    "new": 34,
     "failed": 0,
-    "total": 8183
+    "total": 8217
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 9건, 실패 0건, 11초",
-    "[신규] 홍준표 “이준석, 사과하고 다시 영입해야…한동훈, 코키투스에 보내야” — 경기일보",
-    "[신규] 28회 백봉신사상 받는 개혁신당 이준석 의원 — 연합뉴스",
-    "[신규] 홍준표 “이준석은 누명 씌워 쫓아내, 재영입해야”…한동훈엔 “배신자” — 이데일리",
-    "[신규] “한동훈 뒷구멍 범죄, 이준석은 누명”…홍준표의 극단적 ‘선 긋기’ — 서울신문"
+    "신규 34건, 실패 0건, 14초",
+    "[신규] 홍준표 “이준석은 누명 쓰고 쫓겨나…한동훈은 ‘배신자의 지옥’에 보낼 자” — 주간조선",
+    "[신규] 홍준표 \"국힘, 이준석 들여야⋯한동훈은 '지옥'으로\" — 아이뉴스24",
+    "[신규] 김무성 “장동혁, 한동훈·이준석 복당시켜야” — 동방일보",
+    "[신규] 손수조, 이준석 겨냥 \"'박근혜 키즈' 필요할 때만 쓰고 싶지 않다\" — 더팩트"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 52413178639,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52413178639",
-  "request_id": "cron-202612290000",
+  "run_id": 52437568173,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52437568173",
+  "request_id": "cron-202612290300",
   "trigger": "schedule",
-  "started_at": "2026-12-29T09:01:33+09:00",
-  "duration_sec": 11,
+  "started_at": "2026-12-29T12:01:30+09:00",
+  "duration_sec": 14,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 152건"
+      "summary": "검색어 5개에서 167건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 34건 (신규 9건) · 인터넷타임즈 4건, 연합뉴스 3건, 뉴시스 2건"
+      "summary": "오늘 68건 (신규 34건) · 인터넷타임즈 12건, 시민행정신문 4건, 연합뉴스 4건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-29T09:01:46+09:00"
+  "updated_at": "2026-12-29T12:01:45+09:00"
 }
