@@ -3,39 +3,38 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 10건, 실패 0건, 12초",
+  "summary": "신규 3건, 실패 0건, 13초",
   "counts": {
-    "new": 10,
+    "new": 3,
     "failed": 0,
-    "total": 8167
+    "total": 8170
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 10건, 실패 0건, 12초",
-    "[신규] 홍준표 “한동훈은 비열한 뒷구멍 범죄자...이준석 재영입해야” — 싱글리스트",
-    "[신규] 방송미디어통신위원회, '연계정보 안전조치 의무 위반' ㈜티빙에 과태료 부과 — 시민행정신문",
-    "[신규] ‘제21회 2026 대한민국사회공헌대상’ 시상식 성료 — 시민행정신문",
-    "[신규] 행정안전부, 유조선 충돌로 유출된 기름 제거를 위한 긴급 재정 지원 — 시민행정신문"
+    "신규 3건, 실패 0건, 13초",
+    "[신규] 제주도, 2027년 새해 해맞이 한라산 야간산행 통제 — 외교저널",
+    "[신규] 행정안전부, 공공분야 AI에이전트 전화상담 '긴급 가이드라인' 마련 — 시민행정신문",
+    "[신규] “무능력·무책임·무기력” 한국 축구를 어찌할꼬…여야 4당 개혁 토론회서 한목소리 “선거인단 2000명으로 확대” — 더게이트"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 52775853006,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52775853006",
-  "request_id": "cron-202612301500",
+  "run_id": 52808309399,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52808309399",
+  "request_id": "cron-202612301800",
   "trigger": "schedule",
-  "started_at": "2026-12-31T00:01:35+09:00",
-  "duration_sec": 12,
+  "started_at": "2026-12-31T03:01:41+09:00",
+  "duration_sec": 13,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 108건"
+      "summary": "검색어 5개에서 110건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 10건 (신규 10건) · 시민행정신문 7건, 기호일보 1건, 독립신문 1건"
+      "summary": "오늘 13건 (신규 3건) · 시민행정신문 8건, 기호일보 1건, 더게이트 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-31T00:01:48+09:00"
+  "updated_at": "2026-12-31T03:01:55+09:00"
 }
