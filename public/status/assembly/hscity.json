@@ -3,39 +3,39 @@
   "dept": "review",
   "ok": true,
   "running": false,
-  "summary": "신규 3건, 전송 2건, 실패 0건, 40초",
+  "summary": "신규 5건, 전송 5건, 실패 0건, 12.2분",
   "counts": {
-    "new": 3,
-    "sent": 2,
+    "new": 5,
+    "sent": 5,
     "failed": 0
   },
   "next_run": "매일 09:00",
   "log": [
-    "신규 3건, 전송 2건, 실패 0건, 40초",
-    "[신규]⭐ [일반공고] 신규 주민등록증 발급통지서 반송에 따른 공고(2009년 12월생)",
-    "[첨부실패] 03건설공사(건축분야) 안전점검 수행기관 세부평가기준안.hwpx: SSLError",
-    "[신규] [일반공고] 건설공사 안전점검 수행기관 모집 공고(동탄구 여울동 1008)",
-    "[신규] [도정소식] [민선 9기 첫해 결산] ① 교통·주거"
+    "신규 5건, 전송 5건, 실패 0건, 12.2분",
+    "[첨부실패] 2026년 화성시 산사태취약지역 지정 및 해제 고시.hwpx: ConnectTimeout",
+    "[첨부실패] 2026년 화성시 산사태취약지역 지정 내역.xlsx: ConnectTimeout",
+    "[첨부실패] 2026년 화성시 산사태취약지역 해제 내역.xlsx: ConnectTimeout",
+    "[첨부실패] 산사태취약지역 지정해제 구역 도면.pdf: ConnectTimeout"
   ],
   "link": "",
-  "run_id": 52413184133,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52413184133",
-  "request_id": "cron-202612290000",
+  "run_id": 52641813108,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52641813108",
+  "request_id": "cron-202612300000",
   "trigger": "schedule",
-  "started_at": "2026-12-29T09:05:54+09:00",
-  "duration_sec": 40,
+  "started_at": "2026-12-30T09:01:29+09:00",
+  "duration_sec": 730,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "신규 3건, 첨부 3건"
+      "summary": "신규 5건, 첨부 11건"
     },
     {
       "id": "notify",
       "status": "done",
-      "summary": "2건 발송, 무음 1건"
+      "summary": "5건 발송, 무음 0건"
     }
   ],
   "id": "hscity",
-  "updated_at": "2026-12-29T09:06:35+09:00"
+  "updated_at": "2026-12-30T09:13:41+09:00"
 }
