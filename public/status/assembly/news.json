@@ -3,36 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 1건, 실패 0건, 12초",
+  "summary": "신규 11건, 실패 0건, 14초",
   "counts": {
-    "new": 1,
+    "new": 11,
     "failed": 0,
-    "total": 8104
+    "total": 8115
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 1건, 실패 0건, 12초",
-    "[신규] 국힘 '복당'으로 옥신각신, 원로들 의견도 갈렸다 : 김무성 \"대통합\", 홍준표 \"한동훈은 비열\" — 허프포스트코리아"
+    "신규 11건, 실패 0건, 14초",
+    "[신규] 올해 '팀 코리아' 메달 160개…최민정, 韓 올림픽사 최다 메달 '7개' — 뉴스1",
+    "[신규] 이기인 \"장동혁 한명 끌어내리면 총선 이깁니까?\"[한판승부] — 노컷뉴스",
+    "[신규] 산은 노조, 지방 이전 막으려 정치후원·당원 가입 독려 — 천지일보",
+    "[신규] 국민의힘 지도체제 개편론 확산…장동혁 “2년 임기 채울 것” — 서울뉴스통신"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 52612822736,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52612822736",
-  "request_id": "cron-202612292100",
+  "run_id": 52641805036,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52641805036",
+  "request_id": "cron-202612300000",
   "trigger": "schedule",
-  "started_at": "2026-12-30T06:01:29+09:00",
-  "duration_sec": 12,
+  "started_at": "2026-12-30T09:01:27+09:00",
+  "duration_sec": 14,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 130건"
+      "summary": "검색어 5개에서 128건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 19건 (신규 1건) · 시민행정신문 3건, 인터넷타임즈 3건, KBC광주방송 2건"
+      "summary": "오늘 30건 (신규 11건) · 시민행정신문 3건, 인터넷타임즈 3건, KBC광주방송 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-30T06:01:41+09:00"
+  "updated_at": "2026-12-30T09:01:42+09:00"
 }
