@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 25건, 실패 0건, 12초",
+  "summary": "신규 24건, 실패 0건, 16초",
   "counts": {
-    "new": 25,
+    "new": 24,
     "failed": 0,
-    "total": 8140
+    "total": 8164
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 25건, 실패 0건, 12초",
-    "[신규] 이기인 “장동혁 끌어내리는 것 능사 아냐…이준석 축출 후 국힘 하향세” — 시사저널",
-    "[신규] 문화체육관광부, 18살 청년 첫 국민연금 보험료 국가가 내드려요! — 시민행정신문",
-    "[신규] 홍준표, 이준석 국민의힘 재영입 요구 — 재경일보",
-    "[신규] [고수다] 김무성 \"한동훈 복당해야\"‥복당 후 조기 전대 가능성은? — MBC 뉴스"
+    "신규 24건, 실패 0건, 16초",
+    "[신규] [속보] 차기 대통령감 물었더니…오세훈 23.2% 오차범위 밖 선두 — 부산일보",
+    "[신규] [사설] 중도 실용주의 정당이 요청된다 — 동방일보",
+    "[신규] 북부지방산림청, 산림복지시설 소나무재선충병 방제 추진 — 시민행정신문",
+    "[신규] 병무청, 2027년 산업지원인력 6,300명 배정 — 외교저널"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 52667420639,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52667420639",
-  "request_id": "cron-202612300300",
+  "run_id": 52691148659,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52691148659",
+  "request_id": "cron-202612300600",
   "trigger": "schedule",
-  "started_at": "2026-12-30T12:01:22+09:00",
-  "duration_sec": 12,
+  "started_at": "2026-12-30T15:01:35+09:00",
+  "duration_sec": 16,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 127건"
+      "summary": "검색어 5개에서 119건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 55건 (신규 25건) · 시민행정신문 9건, 외교저널 3건, 인터넷타임즈 3건"
+      "summary": "오늘 79건 (신규 24건) · 시민행정신문 13건, 여성소비자신문 8건, 외교저널 8건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-30T12:01:35+09:00"
+  "updated_at": "2026-12-30T15:01:52+09:00"
 }
