@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": false,
+  "ok": true,
   "running": false,
-  "summary": "신규 16건, 실패 1건, 17초",
+  "summary": "신규 10건, 실패 0건, 12초",
   "counts": {
-    "new": 16,
-    "failed": 1,
-    "total": 8213
+    "new": 10,
+    "failed": 0,
+    "total": 8167
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 16건, 실패 1건, 17초",
-    "[신규] KR, 한국형 해상풍력 지원선에 AIP — 한국해운신문",
-    "[신규] 제주도, 퇴직 공직자 35명에 감사와 응원 — 외교저널",
-    "[신규] 차기 대통령감 물었더니…오세훈 23.2% 오차범위 밖 선두 — 부산일보",
-    "[신규] 차지호 의원 “분당선 오산 연장 조기 추진에 총력” — 시민행정신문"
+    "신규 10건, 실패 0건, 12초",
+    "[신규] 홍준표 “한동훈은 비열한 뒷구멍 범죄자...이준석 재영입해야” — 싱글리스트",
+    "[신규] 방송미디어통신위원회, '연계정보 안전조치 의무 위반' ㈜티빙에 과태료 부과 — 시민행정신문",
+    "[신규] ‘제21회 2026 대한민국사회공헌대상’ 시상식 성료 — 시민행정신문",
+    "[신규] 행정안전부, 유조선 충돌로 유출된 기름 제거를 위한 긴급 재정 지원 — 시민행정신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 52745573484,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52745573484",
-  "request_id": "cron-202612301200",
+  "run_id": 52775853006,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52775853006",
+  "request_id": "cron-202612301500",
   "trigger": "schedule",
-  "started_at": "2026-12-30T21:01:34+09:00",
-  "duration_sec": 17,
+  "started_at": "2026-12-31T00:01:35+09:00",
+  "duration_sec": 12,
   "tasks": [
     {
       "id": "collect",
-      "status": "error",
-      "summary": "검색어 5개에서 99건, 실패 1개"
+      "status": "done",
+      "summary": "검색어 5개에서 108건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 128건 (신규 16건) · 시민행정신문 25건, 외교저널 13건, 여성소비자신문 8건"
+      "summary": "오늘 10건 (신규 10건) · 시민행정신문 7건, 기호일보 1건, 독립신문 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-30T21:01:52+09:00"
+  "updated_at": "2026-12-31T00:01:48+09:00"
 }
