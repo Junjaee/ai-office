@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 11건, 실패 0건, 14초",
+  "summary": "신규 25건, 실패 0건, 12초",
   "counts": {
-    "new": 11,
+    "new": 25,
     "failed": 0,
-    "total": 8115
+    "total": 8140
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 11건, 실패 0건, 14초",
-    "[신규] 올해 '팀 코리아' 메달 160개…최민정, 韓 올림픽사 최다 메달 '7개' — 뉴스1",
-    "[신규] 이기인 \"장동혁 한명 끌어내리면 총선 이깁니까?\"[한판승부] — 노컷뉴스",
-    "[신규] 산은 노조, 지방 이전 막으려 정치후원·당원 가입 독려 — 천지일보",
-    "[신규] 국민의힘 지도체제 개편론 확산…장동혁 “2년 임기 채울 것” — 서울뉴스통신"
+    "신규 25건, 실패 0건, 12초",
+    "[신규] 이기인 “장동혁 끌어내리는 것 능사 아냐…이준석 축출 후 국힘 하향세” — 시사저널",
+    "[신규] 문화체육관광부, 18살 청년 첫 국민연금 보험료 국가가 내드려요! — 시민행정신문",
+    "[신규] 홍준표, 이준석 국민의힘 재영입 요구 — 재경일보",
+    "[신규] [고수다] 김무성 \"한동훈 복당해야\"‥복당 후 조기 전대 가능성은? — MBC 뉴스"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 52641805036,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52641805036",
-  "request_id": "cron-202612300000",
+  "run_id": 52667420639,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52667420639",
+  "request_id": "cron-202612300300",
   "trigger": "schedule",
-  "started_at": "2026-12-30T09:01:27+09:00",
-  "duration_sec": 14,
+  "started_at": "2026-12-30T12:01:22+09:00",
+  "duration_sec": 12,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 128건"
+      "summary": "검색어 5개에서 127건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 30건 (신규 11건) · 시민행정신문 3건, 인터넷타임즈 3건, KBC광주방송 2건"
+      "summary": "오늘 55건 (신규 25건) · 시민행정신문 9건, 외교저널 3건, 인터넷타임즈 3건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-30T09:01:42+09:00"
+  "updated_at": "2026-12-30T12:01:35+09:00"
 }
