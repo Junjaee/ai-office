@@ -1,41 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": true,
+  "ok": false,
   "running": false,
-  "summary": "신규 33건, 실패 0건, 11초",
+  "summary": "신규 16건, 실패 1건, 17초",
   "counts": {
-    "new": 33,
-    "failed": 0,
-    "total": 8197
+    "new": 16,
+    "failed": 1,
+    "total": 8213
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 33건, 실패 0건, 11초",
-    "[신규] 국힘 내부 커지는 '장동혁 퇴진' 목소리...張 \"1월 당무감사\" 맞불 — 조세일보",
-    "[신규] 방위사업청, 무인수색차량 Block-I 체계개발 완료, 미래 전장 감시·정찰의 새로운 가능성을 열다 — 시민행정신문",
-    "[신규] 차기 대통령 적합도, 오세훈 23.2%, 장동혁 13.0%, 한동훈 12.3%, 김민석 9.5% — 시민일보",
-    "[신규] KR, 말콘·HD한국조선해양 개발 해상풍력 지원선에 AIP 수여 — CNB뉴스"
+    "신규 16건, 실패 1건, 17초",
+    "[신규] KR, 한국형 해상풍력 지원선에 AIP — 한국해운신문",
+    "[신규] 제주도, 퇴직 공직자 35명에 감사와 응원 — 외교저널",
+    "[신규] 차기 대통령감 물었더니…오세훈 23.2% 오차범위 밖 선두 — 부산일보",
+    "[신규] 차지호 의원 “분당선 오산 연장 조기 추진에 총력” — 시민행정신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 52716882920,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52716882920",
-  "request_id": "cron-202612300900",
+  "run_id": 52745573484,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52745573484",
+  "request_id": "cron-202612301200",
   "trigger": "schedule",
-  "started_at": "2026-12-30T18:01:29+09:00",
-  "duration_sec": 11,
+  "started_at": "2026-12-30T21:01:34+09:00",
+  "duration_sec": 17,
   "tasks": [
     {
       "id": "collect",
-      "status": "done",
-      "summary": "검색어 5개에서 117건"
+      "status": "error",
+      "summary": "검색어 5개에서 99건, 실패 1개"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 112건 (신규 33건) · 시민행정신문 18건, 외교저널 12건, 여성소비자신문 8건"
+      "summary": "오늘 128건 (신규 16건) · 시민행정신문 25건, 외교저널 13건, 여성소비자신문 8건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-30T18:01:41+09:00"
+  "updated_at": "2026-12-30T21:01:52+09:00"
 }
