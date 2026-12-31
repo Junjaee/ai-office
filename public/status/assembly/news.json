@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 7건, 실패 0건, 19초",
+  "summary": "신규 4건, 실패 0건, 10초",
   "counts": {
-    "new": 7,
+    "new": 4,
     "failed": 0,
-    "total": 8208
+    "total": 8212
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 7건, 실패 0건, 19초",
-    "[신규] 과학기술정보통신부, 첨단 GPU 약 3천장, 산·학·연 과제 공모 개시 — 시민행정신문",
-    "[신규] [포토] 비례승계 진보당 손솔 의원 \"이준석 징계해달라\" — 일요시사",
-    "[신규] 홍준표 “배신의 DNA 어디 가겠나”…장동혁 흔드는 바른정당 출신 중진들에 직격탄 — 펜앤마이크",
-    "[신규] '장·한·오'의 새해…보수 권력지형 어디로 — 민주신문"
+    "신규 4건, 실패 0건, 10초",
+    "[신규] 이준석 “뉴노멀시대, 선거 역풍 뚫어야 당선” — 일요시사",
+    "[신규] 총선 향해 달리는 2027년…사활 건 주도권 경쟁 — 연합뉴스TV",
+    "[신규] [포토] 개혁신당 '우리는 길을 찾거나, 만들 것이다' — 일요시사",
+    "[신규] 조우석의 헌재 판결 필연성! ㅡ2월 전 9명 전원일치 각하 결정할 것. : 양영태박사 TV — 인터넷타임즈"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 52986553709,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52986553709",
-  "request_id": "cron-202612311500",
+  "run_id": 53013101523,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/53013101523",
+  "request_id": "cron-202612311800",
   "trigger": "schedule",
-  "started_at": "2027-01-01T00:01:28+09:00",
-  "duration_sec": 19,
+  "started_at": "2027-01-01T03:01:23+09:00",
+  "duration_sec": 10,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 105건"
+      "summary": "검색어 5개에서 107건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 7건 (신규 7건) · 일요시사 3건, KBC광주방송 1건, 민주신문 1건"
+      "summary": "오늘 11건 (신규 4건) · 일요시사 5건, KBC광주방송 1건, 민주신문 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2027-01-01T00:01:48+09:00"
+  "updated_at": "2027-01-01T03:01:34+09:00"
 }
