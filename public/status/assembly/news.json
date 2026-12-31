@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 15건, 실패 0건, 13초",
+  "summary": "신규 34건, 실패 0건, 16초",
   "counts": {
-    "new": 15,
+    "new": 34,
     "failed": 0,
-    "total": 8196
+    "total": 8230
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 15건, 실패 0건, 13초",
-    "[신규] 한국선급, ‘52m급 한국형 친환경 해상풍력 지원선’에 개념승인 — 물류신문",
-    "[신규] 송옥주, 어항 유휴공간 재생에너지 패키지법 대표 발의 — 시민행정신문",
-    "[신규] 리더십 위기 맞은 김민석·장동혁…내부 단속·강경 대응으로 정면돌파 — 청주일보",
-    "[신규] 보건복지부, 종합병원·의원 심층진료, 중환자실 재활치료 등 환자에게 필요한 의료서비스 강화 추진 — 시민행정신문"
+    "신규 34건, 실패 0건, 16초",
+    "[신규] 국세청, '소득확인증명서' 주민센터에서도 발급 가능 — 시민행정신문",
+    "[신규] 법제처, 2026년 4분기 필수 자치법규 마련 현황 점검결과 공개 — 외교저널",
+    "[신규] 행정안전부, 유조선 기름유출사고 복구를 위한 재난특교세 지원 — 시민행정신문",
+    "[신규] 병무청, 국외 거주하는 '영주권자 등 입영희망 신청자' 항공운임 지원 — 외교저널"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 52890566508,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52890566508",
-  "request_id": "cron-202612310300",
+  "run_id": 52912579511,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52912579511",
+  "request_id": "cron-202612310600",
   "trigger": "schedule",
-  "started_at": "2026-12-31T12:01:23+09:00",
-  "duration_sec": 13,
+  "started_at": "2026-12-31T15:01:20+09:00",
+  "duration_sec": 16,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 94건"
+      "summary": "검색어 5개에서 109건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 39건 (신규 15건) · 시민행정신문 13건, 연합뉴스 3건, 데일리안 2건"
+      "summary": "오늘 73건 (신규 34건) · 시민행정신문 28건, 외교저널 8건, 연합뉴스 3건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-31T12:01:37+09:00"
+  "updated_at": "2026-12-31T15:01:37+09:00"
 }
