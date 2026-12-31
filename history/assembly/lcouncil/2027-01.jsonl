@@ -1,0 +1,1 @@
+{"automation": "lcouncil", "run_id": 53004411493, "request_id": "cron-202612311700", "trigger": "schedule", "started_at": "2027-01-01T02:01:39+09:00", "duration_sec": 11133, "ok": false, "summary": "신규 20건, 교체 0건, 실패 3건, 185.6분", "url": "https://github.com/Junjaee/ai-office/actions/runs/53004411493", "recorded_at": "2027-01-01T05:07:13+09:00"}
