@@ -1,0 +1,1 @@
+{"automation": "news", "run_id": 52986553709, "request_id": "cron-202612311500", "trigger": "schedule", "started_at": "2027-01-01T00:01:28+09:00", "duration_sec": 19, "ok": true, "summary": "신규 7건, 실패 0건, 19초", "url": "https://github.com/Junjaee/ai-office/actions/runs/52986553709", "recorded_at": "2027-01-01T00:01:48+09:00"}

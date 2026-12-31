@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 12건, 실패 0건, 16초",
+  "summary": "신규 7건, 실패 0건, 19초",
   "counts": {
-    "new": 12,
+    "new": 7,
     "failed": 0,
-    "total": 8262
+    "total": 8208
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 12건, 실패 0건, 16초",
-    "[신규] 임웅순 외교부장관, '조나단 크라이스-톰킨스' 미국 알래스카 주지사 면담 — 시민행정신문",
-    "[신규] 평택갑 홍기원 국회의원·양경석·김명숙 경기도의원, 2026년 하반기 경기도 특별조정교부금 36.58억 원 확정 — 시민행정신문",
-    "[신규] 이재명 대통령 \"양극화 완화에 역량 집중…내수 활성화 대책 신속 추진\" — 시민행정신문",
-    "[신규] 농촌진흥청, 폭설에 축산농가 주의 …'축사 점검·한파 대비 서둘러야' — 시민행정신문"
+    "신규 7건, 실패 0건, 19초",
+    "[신규] 과학기술정보통신부, 첨단 GPU 약 3천장, 산·학·연 과제 공모 개시 — 시민행정신문",
+    "[신규] [포토] 비례승계 진보당 손솔 의원 \"이준석 징계해달라\" — 일요시사",
+    "[신규] 홍준표 “배신의 DNA 어디 가겠나”…장동혁 흔드는 바른정당 출신 중진들에 직격탄 — 펜앤마이크",
+    "[신규] '장·한·오'의 새해…보수 권력지형 어디로 — 민주신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 52960784586,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52960784586",
-  "request_id": "cron-202612311200",
+  "run_id": 52986553709,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52986553709",
+  "request_id": "cron-202612311500",
   "trigger": "schedule",
-  "started_at": "2026-12-31T21:01:38+09:00",
-  "duration_sec": 16,
+  "started_at": "2027-01-01T00:01:28+09:00",
+  "duration_sec": 19,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 107건"
+      "summary": "검색어 5개에서 105건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 105건 (신규 12건) · 시민행정신문 41건, 외교저널 10건, 노컷뉴스 4건"
+      "summary": "오늘 7건 (신규 7건) · 일요시사 3건, KBC광주방송 1건, 민주신문 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-31T21:01:55+09:00"
+  "updated_at": "2027-01-01T00:01:48+09:00"
 }
