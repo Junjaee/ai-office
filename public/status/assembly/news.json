@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 7건, 실패 0건, 19초",
+  "summary": "신규 4건, 실패 0건, 12초",
   "counts": {
-    "new": 7,
+    "new": 4,
     "failed": 0,
-    "total": 8177
+    "total": 8181
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 7건, 실패 0건, 19초",
-    "[신규] 이준석 \"AI가 생산성 1000배 격차 만든다...AI 부가세 논의해야\" — 머니투데이",
-    "[신규] 외교부, 한-UAE 외교장관 통화 — 시민행정신문",
-    "[신규] AI 기자가 이준석을 인터뷰했다…AI가 바꿀 학교와 국회의 미래[AI사피엔스] — 머니투데이",
-    "[신규] 기상청, 산하 공공기관 기상·기후 전문 연구 역량 결집 추진 — 외교저널"
+    "신규 4건, 실패 0건, 12초",
+    "[신규] 이재관 의원, 농어촌 빈집 실태조사 5년 주기 명문화 농어촌빈집정비법 개정안 대표발의! — 시민행정신문",
+    "[신규] 소방서장급 지휘관 교육, 4주에서 6개월로 대폭 확대 — 시민행정신문",
+    "[신규] 국민의힘, 조희대 탄핵 반대 여론전 총력…장동혁 향한 사퇴 압박도 확산:중수청일보 — 중수청일보",
+    "[신규] 李 \"친구들, 돌멩이 도움 필요한 때다\"...지지층 결집 하소연? : 양영태박사 TV — 인터넷타임즈"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 52839029312,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52839029312",
-  "request_id": "cron-202612302100",
+  "run_id": 52866736074,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52866736074",
+  "request_id": "cron-202612310000",
   "trigger": "schedule",
-  "started_at": "2026-12-31T06:01:36+09:00",
-  "duration_sec": 19,
+  "started_at": "2026-12-31T09:01:32+09:00",
+  "duration_sec": 12,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 111건"
+      "summary": "검색어 5개에서 105건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 20건 (신규 7건) · 시민행정신문 9건, 머니투데이 2건, 외교저널 2건"
+      "summary": "오늘 24건 (신규 4건) · 시민행정신문 11건, 머니투데이 2건, 외교저널 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2026-12-31T06:01:56+09:00"
+  "updated_at": "2026-12-31T09:01:45+09:00"
 }
