@@ -3,39 +3,38 @@
   "dept": "review",
   "ok": true,
   "running": false,
-  "summary": "신규 5건, 전송 5건, 실패 0건, 12.2분",
+  "summary": "신규 2건, 전송 1건, 실패 0건, 44초",
   "counts": {
-    "new": 5,
-    "sent": 5,
+    "new": 2,
+    "sent": 1,
     "failed": 0
   },
   "next_run": "매일 09:00",
   "log": [
-    "신규 5건, 전송 5건, 실패 0건, 12.2분",
-    "[첨부실패] 2026년 화성시 산사태취약지역 지정 및 해제 고시.hwpx: ConnectTimeout",
-    "[첨부실패] 2026년 화성시 산사태취약지역 지정 내역.xlsx: ConnectTimeout",
-    "[첨부실패] 2026년 화성시 산사태취약지역 해제 내역.xlsx: ConnectTimeout",
-    "[첨부실패] 산사태취약지역 지정해제 구역 도면.pdf: ConnectTimeout"
+    "신규 2건, 전송 1건, 실패 0건, 44초",
+    "[신규] [일반공고] 재결서 정본 공시송달 공고문(인덕원~동탄 복선전철 건설사업, 화성시 7차",
+    "[첨부실패] 동탄구공고672[2027년 동탄권 터널 및 지하차도 시설관리용역 과업지시서].hwpx: SSLError",
+    "[신규] [입찰공고] (긴급)용역 입찰 공고[2027년 동탄권 터널 및 지하차도 시설관리 용역"
   ],
   "link": "",
-  "run_id": 52641813108,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52641813108",
-  "request_id": "cron-202612300000",
+  "run_id": 52866741347,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/52866741347",
+  "request_id": "cron-202612310000",
   "trigger": "schedule",
-  "started_at": "2026-12-30T09:01:29+09:00",
-  "duration_sec": 730,
+  "started_at": "2026-12-31T09:01:32+09:00",
+  "duration_sec": 44,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "신규 5건, 첨부 11건"
+      "summary": "신규 2건, 첨부 5건"
     },
     {
       "id": "notify",
       "status": "done",
-      "summary": "5건 발송, 무음 0건"
+      "summary": "1건 발송, 무음 1건"
     }
   ],
   "id": "hscity",
-  "updated_at": "2026-12-30T09:13:41+09:00"
+  "updated_at": "2026-12-31T09:02:17+09:00"
 }
