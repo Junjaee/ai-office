@@ -3,27 +3,26 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 4건, 실패 0건, 14초",
+  "summary": "신규 2건, 실패 0건, 13초",
   "counts": {
-    "new": 4,
+    "new": 2,
     "failed": 0,
-    "total": 8256
+    "total": 8112
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 4건, 실패 0건, 14초",
-    "[신규] 차기 대선주자 오세훈 23% 독주…한동훈 10%·장동혁 7%, 범여권은 한 자릿수 — 자치의정브리핑",
-    "[신규] 개혁신당 이기인 \"탄핵정치 멈춰 세워 국민 일상 지킬 것\" — MBC 뉴스",
-    "[신규] [포토] 화기애애한 개혁신당 창당추진위원회의 — 일요시사",
-    "[신규] 이화영 부인, 우회적 李에 강한 불만 토로(?) \"이정권서도 왜 남편 감옥에있나\" \"현상황 모든게...\" : 양영태박사 TV — 인터넷타임즈"
+    "신규 2건, 실패 0건, 13초",
+    "[신규] 성제준, 개혁신당 향해 \"개X신당 할 뻔\" 이준석 원색 비난 — 한국신용신문",
+    "[신규] 차기 대선주자, 오세훈 23%로 1위 — 세계타임즈",
+    "[정리] 오래된 기록 146건 삭제"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 53135459876,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/53135459876",
-  "request_id": "cron-202701011200",
+  "run_id": 53155546045,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/53155546045",
+  "request_id": "cron-202701011500",
   "trigger": "schedule",
-  "started_at": "2027-01-01T21:01:28+09:00",
-  "duration_sec": 14,
+  "started_at": "2027-01-02T00:01:31+09:00",
+  "duration_sec": 13,
   "tasks": [
     {
       "id": "collect",
@@ -33,9 +32,9 @@
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 55건 (신규 4건) · 일요시사 14건, 시민행정신문 6건, 뉴시스 3건"
+      "summary": "오늘 2건 (신규 2건) · 세계타임즈 1건, 한국신용신문 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2027-01-01T21:01:43+09:00"
+  "updated_at": "2027-01-02T00:01:44+09:00"
 }
