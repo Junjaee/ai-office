@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 14건, 실패 0건, 15초",
+  "summary": "신규 10건, 실패 0건, 14초",
   "counts": {
-    "new": 14,
+    "new": 10,
     "failed": 0,
-    "total": 8242
+    "total": 8252
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 14건, 실패 0건, 15초",
-    "[신규] 오세훈, 차기 대통령감 적합도 선두…한동훈 2위·장동혁 3위 — 한국경제",
-    "[신규] [속보] 오세훈 홀로 20%대 유일 진입...한동훈·장동혁 오차범위 밖 따돌려 — 경기일보",
-    "[신규] 2027년 정미년(丁未年) 이상휘 국회의원 신년사 — 시민행정신문",
-    "[신규] 차기 대권 적합도 오세훈 23%·한동훈 10%·장동혁 7%…吳, 전 연령대 1위 — 매일신문"
+    "신규 10건, 실패 0건, 14초",
+    "[신규] 2027년 광명갑 임오경 국회의원 신년사 — 시민행정신문",
+    "[신규] 오세훈, 차기 대통령 국민의힘 지지층 43%…장동혁·한동훈 크게 앞서 — 서울경제",
+    "[신규] 오세훈 홀로 20%대 유일 진입...한동훈·장동혁 오차범위 밖 따돌려 — 경기일보",
+    "[신규] 임오경 국회의원, 경기도 특별조정교부금 107억 7천만 원 확보 밝혀 — 시민행정신문"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 53097795163,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/53097795163",
-  "request_id": "cron-202701010600",
+  "run_id": 53116465564,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/53116465564",
+  "request_id": "cron-202701010900",
   "trigger": "schedule",
-  "started_at": "2027-01-01T15:01:29+09:00",
-  "duration_sec": 15,
+  "started_at": "2027-01-01T18:01:23+09:00",
+  "duration_sec": 14,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 71건"
+      "summary": "검색어 5개에서 60건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 41건 (신규 14건) · 일요시사 12건, 시민행정신문 4건, 뉴시스 3건"
+      "summary": "오늘 51건 (신규 10건) · 일요시사 13건, 시민행정신문 6건, 뉴시스 3건"
     }
   ],
   "id": "news",
-  "updated_at": "2027-01-01T15:01:45+09:00"
+  "updated_at": "2027-01-01T18:01:38+09:00"
 }
