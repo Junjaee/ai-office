@@ -3,11 +3,11 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "방송 2건 중 저장 0건, 대기 1건, 이미 저장 1건, 목록에 없는 방송 일정 1건, 지면 인터뷰 3건 중 저장 0건, 대기 1건, 16초",
+  "summary": "방송 2건 중 저장 0건, 대기 0건, 이미 저장 2건, 목록에 없는 방송 일정 1건, 지면 인터뷰 3건 중 저장 0건, 대기 1건, 3초",
   "counts": {
     "airings": 2,
     "saved": 0,
-    "waiting": 1,
+    "waiting": 0,
     "failed": 0,
     "unknown": 1,
     "press": 3,
@@ -16,18 +16,18 @@
   },
   "next_run": "하루 4번 (10·13·18·22시)",
   "log": [
-    "방송 2건 중 저장 0건, 대기 1건, 이미 저장 1건, 목록에 없는 방송 일정 1건, 지면 인터뷰 3건 중 저장 0건, 대기 1건, 16초",
-    "방송 2건 중 저장 0건, 대기 1건, 이미 저장 1건",
+    "방송 2건 중 저장 0건, 대기 0건, 이미 저장 2건, 목록에 없는 방송 일정 1건, 지면 인터뷰 3건 중 저장 0건, 대기 1건, 3초",
+    "방송 2건 중 저장 0건, 대기 0건, 이미 저장 2건",
     "목록에 없는 방송 일정 1건",
     "지면 인터뷰 3건 중 저장 0건, 대기 1건"
   ],
   "link": "https://drive.google.com/drive/folders/1PVgzeaP9jFuxt_4IpcnvOt2gQneLtneF",
-  "run_id": 53087724657,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/53087724657",
-  "request_id": "cron-202701010420",
+  "run_id": 53118581538,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/53118581538",
+  "request_id": "cron-202701010920",
   "trigger": "schedule",
-  "started_at": "2027-01-01T13:21:22+09:00",
-  "duration_sec": 16,
+  "started_at": "2027-01-01T18:21:34+09:00",
+  "duration_sec": 3,
   "tasks": [
     {
       "id": "find",
@@ -37,7 +37,7 @@
     {
       "id": "caption",
       "status": "done",
-      "summary": "자막 0건 받음, 1건 대기 (영상 못 찾음 1건)"
+      "summary": "자막 0건 받음, 0건 대기"
     },
     {
       "id": "polish",
@@ -56,5 +56,5 @@
     }
   ],
   "id": "broadcast",
-  "updated_at": "2027-01-01T13:21:39+09:00"
+  "updated_at": "2027-01-01T18:21:38+09:00"
 }
