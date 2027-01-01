@@ -3,7 +3,7 @@
   "dept": "research",
   "ok": true,
   "running": false,
-  "summary": "신규 1건, 취소 0건, 건너뜀 0건, 대기 0건, 실패 0건, 1초",
+  "summary": "신규 1건, 취소 0건, 건너뜀 0건, 대기 0건, 실패 0건, 2초",
   "counts": {
     "new": 1,
     "replaced": 0,
@@ -13,16 +13,16 @@
   },
   "next_run": "6시간마다",
   "log": [
-    "신규 1건, 취소 0건, 건너뜀 0건, 대기 0건, 실패 0건, 1초",
+    "신규 1건, 취소 0건, 건너뜀 0건, 대기 0건, 실패 0건, 2초",
     "[추가] 2027년 1월 1건"
   ],
   "link": "https://docs.google.com/spreadsheets/d/1A36RI04614y4ZPGE01gRVy_aIIoblg1XPVErcfNtzkg/edit",
-  "run_id": 53067002055,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/53067002055",
-  "request_id": "cron-202701010108",
+  "run_id": 53074779943,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/53074779943",
+  "request_id": "cron-202701010217",
   "trigger": "schedule",
-  "started_at": "2027-01-01T10:09:26+09:00",
-  "duration_sec": 1,
+  "started_at": "2027-01-01T11:18:30+09:00",
+  "duration_sec": 2,
   "tasks": [
     {
       "id": "collect",
@@ -36,5 +36,5 @@
     }
   ],
   "id": "ledger",
-  "updated_at": "2027-01-01T10:09:28+09:00"
+  "updated_at": "2027-01-01T11:18:32+09:00"
 }
