@@ -1,0 +1,1 @@
+{"automation": "broadcast", "run_id": 53068398642, "request_id": "cron-202701010120", "trigger": "schedule", "started_at": "2027-01-01T10:21:35+09:00", "duration_sec": 8, "ok": true, "summary": "방송 2건 중 저장 0건, 대기 1건, 이미 저장 1건, 지면 인터뷰 3건 중 저장 0건, 대기 1건, 8초", "url": "https://github.com/Junjaee/ai-office/actions/runs/53068398642", "recorded_at": "2027-01-01T10:21:43+09:00"}
