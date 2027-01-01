@@ -3,38 +3,35 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 2건, 실패 0건, 13초",
+  "summary": "신규 0건, 실패 0건, 16초",
   "counts": {
-    "new": 2,
+    "new": 0,
     "failed": 0,
     "total": 8112
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 2건, 실패 0건, 13초",
-    "[신규] 성제준, 개혁신당 향해 \"개X신당 할 뻔\" 이준석 원색 비난 — 한국신용신문",
-    "[신규] 차기 대선주자, 오세훈 23%로 1위 — 세계타임즈",
-    "[정리] 오래된 기록 146건 삭제"
+    "신규 0건, 실패 0건, 16초"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 53155546045,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/53155546045",
-  "request_id": "cron-202701011500",
+  "run_id": 53177215476,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/53177215476",
+  "request_id": "cron-202701011800",
   "trigger": "schedule",
-  "started_at": "2027-01-02T00:01:31+09:00",
-  "duration_sec": 13,
+  "started_at": "2027-01-02T03:01:44+09:00",
+  "duration_sec": 16,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 51건"
+      "summary": "검색어 5개에서 49건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 2건 (신규 2건) · 세계타임즈 1건, 한국신용신문 1건"
+      "summary": "오늘 2건 (신규 0건) · 세계타임즈 1건, 한국신용신문 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2027-01-02T00:01:44+09:00"
+  "updated_at": "2027-01-02T03:02:02+09:00"
 }
