@@ -17,11 +17,11 @@
     "[추가] 2027년 1월 1건"
   ],
   "link": "https://docs.google.com/spreadsheets/d/1A36RI04614y4ZPGE01gRVy_aIIoblg1XPVErcfNtzkg/edit",
-  "run_id": 53060348210,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/53060348210",
-  "request_id": "cron-202701010011",
+  "run_id": 53067002055,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/53067002055",
+  "request_id": "cron-202701010108",
   "trigger": "schedule",
-  "started_at": "2027-01-01T09:12:35+09:00",
+  "started_at": "2027-01-01T10:09:26+09:00",
   "duration_sec": 1,
   "tasks": [
     {
@@ -36,5 +36,5 @@
     }
   ],
   "id": "ledger",
-  "updated_at": "2027-01-01T09:12:37+09:00"
+  "updated_at": "2027-01-01T10:09:28+09:00"
 }
