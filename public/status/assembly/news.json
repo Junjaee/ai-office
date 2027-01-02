@@ -3,39 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 22건, 실패 0건, 14초",
+  "summary": "신규 11건, 실패 0건, 16초",
   "counts": {
-    "new": 22,
+    "new": 11,
     "failed": 0,
-    "total": 8152
+    "total": 7958
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 22건, 실패 0건, 14초",
-    "[신규] 개혁신당 \"건보공단 5200억원 인건비 과다 집행, 낱낱이 밝혀 전액 환수하라\" — 이데일리",
-    "[신규] 개혁신당 \"건보공단 초과 집행 인건비 5192억원 전액 환수해야\" — MEDI:GATE NEWS",
-    "[신규] 민주당, 이 대통령 ‘가상 탄핵소추안’ 공개에 “탄핵은 희화화 대상 아냐” 비판 — KBS 뉴스",
-    "[신규] 민주당, ‘이재명 가상 탄핵소추안’에 반발…“탄핵, 희화화의 대상 아니다” — 경기일보"
+    "신규 11건, 실패 0건, 16초",
+    "[신규] 움츠러든 개혁신당, 다시 기지개…합당이냐 독자노선이냐 — 더팩트",
+    "[신규] [포토] 꽃다발 든 개혁신당 당선자들...이준석 \"의정활동으로 100배, 1000배 보답\" — 일요시사",
+    "[신규] 탄핵안 32건 발의한 민주당, 李 ‘가상 탄핵안’에 발끈…“탄핵은 최후의 수단” — 주간조선",
+    "[신규] ‘李 가상 탄핵안’에 與 발칵…“최후 수단인데 대통령을 희화화” — 동아일보"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 53294373394,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/53294373394",
-  "request_id": "cron-202701021200",
+  "run_id": 53314328778,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/53314328778",
+  "request_id": "cron-202701021500",
   "trigger": "schedule",
-  "started_at": "2027-01-02T21:01:32+09:00",
-  "duration_sec": 14,
+  "started_at": "2027-01-03T00:01:25+09:00",
+  "duration_sec": 16,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 43건"
+      "summary": "검색어 5개에서 54건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 42건 (신규 22건) · 일요시사 5건, 시민행정신문 4건, 재경일보 4건"
+      "summary": "오늘 11건 (신규 11건) · 일요시사 2건, 한국사회복지저널 2건, www.ppss.kr 1건"
     }
   ],
   "id": "news",
-  "updated_at": "2027-01-02T21:01:46+09:00"
+  "updated_at": "2027-01-03T00:01:42+09:00"
 }
