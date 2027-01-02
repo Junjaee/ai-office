@@ -1,22 +1,41 @@
 {
   "name": "기사 수집",
   "dept": "brand",
-  "ok": false,
+  "ok": true,
   "running": false,
-  "summary": "뉴스 목록을 받아오지 못했어요",
-  "counts": {},
+  "summary": "신규 22건, 실패 0건, 14초",
+  "counts": {
+    "new": 22,
+    "failed": 0,
+    "total": 8152
+  },
   "next_run": "3시간마다",
   "log": [
-    "뉴스 목록을 받아오지 못했어요",
-    "RuntimeError: [실패] 이준석: 뉴스 요청 실패: '이준석' 기사 목록을 받지 못했습니다 (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%9D%B4%EC%A4%80%EC%84%9D%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko)"
+    "신규 22건, 실패 0건, 14초",
+    "[신규] 개혁신당 \"건보공단 5200억원 인건비 과다 집행, 낱낱이 밝혀 전액 환수하라\" — 이데일리",
+    "[신규] 개혁신당 \"건보공단 초과 집행 인건비 5192억원 전액 환수해야\" — MEDI:GATE NEWS",
+    "[신규] 민주당, 이 대통령 ‘가상 탄핵소추안’ 공개에 “탄핵은 희화화 대상 아냐” 비판 — KBS 뉴스",
+    "[신규] 민주당, ‘이재명 가상 탄핵소추안’에 반발…“탄핵, 희화화의 대상 아니다” — 경기일보"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 53275560485,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/53275560485",
-  "request_id": "cron-202701020900",
+  "run_id": 53294373394,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/53294373394",
+  "request_id": "cron-202701021200",
   "trigger": "schedule",
-  "started_at": "2027-01-02T18:01:42+09:00",
-  "duration_sec": 124,
+  "started_at": "2027-01-02T21:01:32+09:00",
+  "duration_sec": 14,
+  "tasks": [
+    {
+      "id": "collect",
+      "status": "done",
+      "summary": "검색어 5개에서 43건"
+    },
+    {
+      "id": "digest",
+      "status": "done",
+      "summary": "오늘 42건 (신규 22건) · 일요시사 5건, 시민행정신문 4건, 재경일보 4건"
+    }
+  ],
   "id": "news",
-  "updated_at": "2027-01-02T18:03:46+09:00"
+  "updated_at": "2027-01-02T21:01:46+09:00"
 }
