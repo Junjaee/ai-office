@@ -3,38 +3,39 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 3건, 실패 0건, 15초",
+  "summary": "신규 5건, 실패 0건, 12초",
   "counts": {
-    "new": 3,
+    "new": 5,
     "failed": 0,
-    "total": 8122
+    "total": 8127
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 3건, 실패 0건, 15초",
-    "[신규] 차기 대권 꿈꾸는 잠룡들의 2027년…생존·연임·복귀 저마다 시험대 — 뉴스1",
-    "[신규] [포토] 이준석 기자회견 \"'민주파출소' 철회해야\" — 일요시사",
-    "[신규] 자유민주당 전한길 \"장동혁 지지, 한동훈은 가짜 보수\" 직격 — 한국신용신문"
+    "신규 5건, 실패 0건, 12초",
+    "[신규] 이준석 \"조희대 탄핵 대학가 규탄, 이재명 정부 입장서는 뼈아픈 대목\" — 뉴스1",
+    "[신규] 대학생 22곳 조희대 탄핵 규탄…이준석 발언은 별도 확인 안 돼 — 재경일보",
+    "[신규] 2028년 총선 앞둔 여야 대권주자들…오세훈 선두 속 당권·세력 확장 경쟁 — 더시사법률",
+    "[신규] 차기 대통령 적합도 조사 오세훈 20.3% 선두 — 기독일보"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 53219942890,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/53219942890",
-  "request_id": "cron-202701020000",
+  "run_id": 53239214339,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/53239214339",
+  "request_id": "cron-202701020300",
   "trigger": "schedule",
-  "started_at": "2027-01-02T09:01:27+09:00",
-  "duration_sec": 15,
+  "started_at": "2027-01-02T12:01:34+09:00",
+  "duration_sec": 12,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 52건"
+      "summary": "검색어 5개에서 47건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 12건 (신규 3건) · 시민행정신문 4건, 외교저널 2건, 일요시사 2건"
+      "summary": "오늘 17건 (신규 5건) · 시민행정신문 4건, 일요시사 3건, 뉴스1 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2027-01-02T09:01:43+09:00"
+  "updated_at": "2027-01-02T12:01:47+09:00"
 }
