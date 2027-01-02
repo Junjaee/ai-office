@@ -3,39 +3,38 @@
   "dept": "brand",
   "ok": true,
   "running": false,
-  "summary": "신규 5건, 실패 0건, 12초",
+  "summary": "신규 3건, 실패 0건, 13초",
   "counts": {
-    "new": 5,
+    "new": 3,
     "failed": 0,
-    "total": 8127
+    "total": 8130
   },
   "next_run": "3시간마다",
   "log": [
-    "신규 5건, 실패 0건, 12초",
-    "[신규] 이준석 \"조희대 탄핵 대학가 규탄, 이재명 정부 입장서는 뼈아픈 대목\" — 뉴스1",
-    "[신규] 대학생 22곳 조희대 탄핵 규탄…이준석 발언은 별도 확인 안 돼 — 재경일보",
-    "[신규] 2028년 총선 앞둔 여야 대권주자들…오세훈 선두 속 당권·세력 확장 경쟁 — 더시사법률",
-    "[신규] 차기 대통령 적합도 조사 오세훈 20.3% 선두 — 기독일보"
+    "신규 3건, 실패 0건, 13초",
+    "[신규] 가상 `李 탄핵소추안` 등장…김정철 변호사, 曺 탄핵사유 6개 중 `격려금`으로 쓴 `거울소추안` — 매일신문",
+    "[신규] 이기인 “건보공단 초과 인건비 5천192억 환수해야” — 경인일보",
+    "[신규] 개혁신당 당명 바뀌나…전 당원투표로 결정 — 일요시사"
   ],
   "link": "https://drive.google.com/drive/folders/1-yG62NnwC2ALLaysRNoEzpbyfJ32f7CX",
-  "run_id": 53239214339,
-  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/53239214339",
-  "request_id": "cron-202701020300",
+  "run_id": 53257399895,
+  "run_url": "https://github.com/Junjaee/ai-office/actions/runs/53257399895",
+  "request_id": "cron-202701020600",
   "trigger": "schedule",
-  "started_at": "2027-01-02T12:01:34+09:00",
-  "duration_sec": 12,
+  "started_at": "2027-01-02T15:01:27+09:00",
+  "duration_sec": 13,
   "tasks": [
     {
       "id": "collect",
       "status": "done",
-      "summary": "검색어 5개에서 47건"
+      "summary": "검색어 5개에서 36건"
     },
     {
       "id": "digest",
       "status": "done",
-      "summary": "오늘 17건 (신규 5건) · 시민행정신문 4건, 일요시사 3건, 뉴스1 2건"
+      "summary": "오늘 20건 (신규 3건) · 시민행정신문 4건, 일요시사 4건, 뉴스1 2건"
     }
   ],
   "id": "news",
-  "updated_at": "2027-01-02T12:01:47+09:00"
+  "updated_at": "2027-01-02T15:01:41+09:00"
 }
